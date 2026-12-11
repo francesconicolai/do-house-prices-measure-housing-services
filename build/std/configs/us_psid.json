@@ -1,0 +1,48 @@
+{
+  "slug": "us_psid",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_state",
+    "geo_national"
+  ],
+  "cluster": "cluster",
+  "admin_levels": [
+    "geo_state",
+    "geo_national"
+  ],
+  "type_values": [
+    "house"
+  ],
+  "controls": {
+    "C1": [
+      "rooms"
+    ],
+    "C2": [
+      "rooms"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": true,
+    "split_half": false
+  },
+  "pair_window_days": 365,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "yes: same-dwelling owner hypothetical rent (A20A1) on self-reported house value (A20) across PSID waves 2017-2023 within state x wave cells, with other-wave house value IV on non-moving owner dwellings",
+    "E2": "yes: reverse elasticity and both-way product on the same panel with other-wave rent and value IVs",
+    "E3": "yes: state-level aggregation",
+    "E4": "yes: within-dwelling panel changes across 2017-2023",
+    "E5": "partial: value quintiles"
+  },
+  "notes": "PSID 2017-2023 biennial Family Files linked to Cross-Year Individual File (1968-2023) on Reference Person ID. Object ID increments whenever a household reports moving (A49 moved == 1) so other-wave IV only pairs observations of the exact same physical dwelling.",
+  "weight_variable": "weight"
+}

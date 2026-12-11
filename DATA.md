@@ -60,9 +60,9 @@ Access categories:
 | `iceland_hms` | Iceland | Open (HMS attribution; LMI map terms open) | Purchases: https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/kaupskra-fasteigna ; Leases: https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/leiguskra-thinglystra-leigusamninga-ibudarhusnaedis | `is_hms_kaupskra/`, `is_hms_kaupskra_20261114/` |
 | `slovenia_gurs_etn` | Slovenia | Open (CC BY 4.0) | https://ipi.eprostor.gov.si/jgp/ | `si_gurs_etn/raw/` |
 | `hist_paris_amsterdam` | Paris & Amsterdam | Open (Korevaar CC BY 4.0) | https://sites.google.com/view/matthijskorevaar/data ; Mendeley Data https://doi.org/10.17632/db9nz3yhdr.1 | `worldwide_rent_price_20261113/raw/RP258/`, `korevaar_reaching_for_yield/raw/` |
-| `us_sec_absee` | United States (CMBS Multifamily) | Open (SEC EDGAR, contact `User-Agent` required) | https://efts.sec.gov/LATEST/search-index (`ABS-EE`, `EX-102` XML asset tapes across 110 CMBS trusts) | `us_sec_absee/raw/` |
+| `us_sec_absee` | United States (CMBS Multifamily) | Open (SEC EDGAR, contact `User-Agent` required) | https://efts.sec.gov/LATEST/search-index (`ABS-EE`, `EX-102` XML asset tapes across all 327 CMBS trusts, 2016-2026) | `us_sec_absee/raw/` |
 
-### Tier 2: Household and Landlord Surveys on the Same Dwelling (18 Datasets, Appendix Table A.3)
+### Tier 2: Household and Landlord Surveys on the Same Dwelling (19 Datasets, Appendix Table A.3)
 
 | Slug | Market | Access | Official Download / Portal Link(s) | Raw Folder |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Access categories:
 | `us_ce` | United States | Open (browser download) | https://www.bls.gov/cex/pumd_data.htm | `us_bls_ce/raw/` |
 | `us_rhfs2024` | United States | Open (public domain) | https://www.census.gov/data-tools/demo/rhfs/ and https://www.census.gov/programs-surveys/rhfs/data/puf.html | `us_census_rhfs/raw/` |
 | `us_scf_hist` | United States | Open (public domain) | https://www.federalreserve.gov/econres/scfindex.htm (1989-2025 public files) | `us_fed_scf_historical_20261115/raw/` |
+| `us_psid` | United States (PSID) | **Registration** (University of Michigan ISR) | https://simba.isr.umich.edu/Zips/ZipMain.aspx (`ind2023er.zip` + `fam1999er.zip`..`fam2023er.zip`; 2017-2023 same-dwelling owner hypothetical rent `A20A1` + 1999-2023 tenure switchers) | `us_psid/raw/` |
 | `italy_shiw` | Italy | Open (research use, cite BdI) | https://www.bancaditalia.it/statistiche/tematiche/indagini-famiglie-imprese/bilanci-famiglie/distribuzione-microdati/index.html (v12.2, 1989-2022) | `it_shiw/raw/` |
 | `es_bde_eff` | Spain | **Registration** (Banco de Espana) | https://www.bde.es/wbe/en/estadisticas/encuestas/encuesta-financiera-de-las-familias/ (waves 2002-2022) | `es_bde_eff/raw/` |
 | `chile_efh` | Chile | **Registration** (Banco Central de Chile) | https://www.efhweb.cl (waves 2007-2024) | `cl_bcch_efh/raw/` |
@@ -124,3 +125,4 @@ Access categories:
 | US HUD LIHTC Public Database | United States | Open (public domain) | https://lihtc.huduser.gov/ (`lihtcpub.zip`) | `us_hud_lihtc/raw/` |
 | Statistics Denmark StatBank | Denmark | Open (StatBank API) | https://api.statbank.dk/v1/data (`EJEN5`, `HUS1`, `EJEN77`, `EJEN88`; regional rent and sale-price indices 2021Q1-2026Q3) | `dk_statbank/raw/` |
 | German BORIS Land Values | Germany (Berlin & NRW) | Open (dl-zero-de/2.0) | Berlin WFS 2025: https://gdi.berlin.de/services/wfs/brw2025 ; NRW OpenGeodata: https://www.opengeodata.nrw.de/produkte/infrastruktur_bauen_wohnen/boris/BRW/BRW_EPSG25832_Shape.zip | `de_boris/raw/` |
+| India MoSPI NSS 76, HCES 2023-24 & NSS 77 AIDIS | India (~650 districts) | **Registration** (MoSPI NADA) | https://microdata.gov.in/NADA/index.php/catalog (`catalog/153` NSS 76 2018 rents; `catalog/237` HCES 2023-24; `catalog/156` NSS 77 AIDIS June 2018 structure + homestead land values) | `in_mospi/raw/` |
