@@ -43,9 +43,9 @@ Access categories:
 
 ---
 
-## 2. Global Standardized Corpus (48 Datasets Across 3 Tiers)
+## 2. Global Standardized Corpus (54 Datasets Across 3 Tiers)
 
-### Tier 1: Unit-Level and Block or Project Microdata (11 Datasets, Appendix Table A.2)
+### Tier 1: Unit-Level and Block or Project Microdata (12 Datasets, Appendix Table A.2)
 
 | Slug | Market | Access | Official Download / Portal Link(s) | Raw Folder |
 |---|---|---|---|---|
@@ -60,8 +60,9 @@ Access categories:
 | `iceland_hms` | Iceland | Open (HMS attribution; LMI map terms open) | Purchases: https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/kaupskra-fasteigna ; Leases: https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/leiguskra-thinglystra-leigusamninga-ibudarhusnaedis | `is_hms_kaupskra/`, `is_hms_kaupskra_20261114/` |
 | `slovenia_gurs_etn` | Slovenia | Open (CC BY 4.0) | https://ipi.eprostor.gov.si/jgp/ | `si_gurs_etn/raw/` |
 | `hist_paris_amsterdam` | Paris & Amsterdam | Open (Korevaar CC BY 4.0) | https://sites.google.com/view/matthijskorevaar/data ; Mendeley Data https://doi.org/10.17632/db9nz3yhdr.1 | `worldwide_rent_price_20261113/raw/RP258/`, `korevaar_reaching_for_yield/raw/` |
+| `us_sec_absee` | United States (CMBS Multifamily) | Open (SEC EDGAR, contact `User-Agent` required) | https://efts.sec.gov/LATEST/search-index (`ABS-EE`, `EX-102` XML asset tapes across 110 CMBS trusts) | `us_sec_absee/raw/` |
 
-### Tier 2: Household and Landlord Surveys on the Same Dwelling (13 Datasets, Appendix Table A.3)
+### Tier 2: Household and Landlord Surveys on the Same Dwelling (18 Datasets, Appendix Table A.3)
 
 | Slug | Market | Access | Official Download / Portal Link(s) | Raw Folder |
 |---|---|---|---|---|
@@ -78,6 +79,11 @@ Access categories:
 | `indonesia_ifls` | Indonesia | **Registration** (RAND) | https://www.rand.org/well-being/social-and-behavioral-policy/data/FLS/IFLS.html (waves 1-5) | `id_rand_ifls/raw/` |
 | `south_africa_nids` | South Africa | **Registration** (DataFirst) | https://www.datafirst.uct.ac.za/dataportal/ (waves 1-5) | `za_datafirst_nids/raw/` |
 | `uy_efhu` | Uruguay | Open (INE / COPAB) | ECH 2012: https://www.gub.uy/instituto-nacional-estadistica ; EFHU 1: https://copab.org.uy | `uy_bcu_efhu_20261115/raw/2012/` |
+| `georgia_ihs` | Georgia | Open (GeoStat) | https://www.geostat.ge/en/modules/categories/128/databases-of-2009-2016-integrated-household-survey | `ge_ihs/raw/` |
+| `bulgaria_ihs` | Bulgaria | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (BIHS 1995-2007 panel) | `bg_ihs/raw/` |
+| `gambia_ihs` | Gambia | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (IHS 2020-21) | `gm_ihs/raw/` |
+| `palestine_pecs` | Palestine | **Registration** (PCBS / World Bank) | https://microdata.worldbank.org (PECS 2016-17) | `ps_pecs/raw/` |
+| `tajikistan_tlss` | Tajikistan | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (TLSS 2007-09) | `tj_tlss/raw/` |
 
 ### Tier 3: Area Aggregates and Spatial Grids (24 Datasets, Appendix Table A.4)
 
@@ -107,3 +113,14 @@ Access categories:
 | `us_safmr_uad_zip` | United States (ZCTAs) | Open (public domain; history via browser) | HUD SAFMR: https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html ; FHFA UAD: https://www.fhfa.gov/data/uad-aggregate-statistics | `us_indices/raw/hud_safmr/`, `us_indices/raw/fhfa_uad_aggregates/` |
 | `us_sf_rentboard` | United States (San Francisco) | Open (ODC PDDL) | DataSF Rent Board Inventory: https://data.sf.gov/d/gdc7-dmcn ; Assessor Secured Roll: https://data.sf.gov/d/wv5m-vpq2 | `us_sf_rentboard_inventory/raw/`, `us_ca_sf_assessor_roll/raw/` |
 | `us_zillow_metro` | United States (metros) | Open (academic non-commercial, cite Zillow) | Zillow ZORI & ZHVI: https://www.zillow.com/research/data/ ; HUD FMR: https://www.huduser.gov/portal/datasets/fmr.html | `us_zillow_20261114/raw/`, `worldwide_rent_price_20261113/raw/RP114/` |
+
+---
+
+## 3. Auxiliary Open Downloads (Mechanism & Robustness Supplements)
+
+| Dataset | Market | Access | Official Download / Portal Link(s) | Raw Folder |
+|---|---|---|---|---|
+| NYCHVS 2021 & 2023 PUFs | New York City | Open (NYC HPD) | https://www.nyc.gov/assets/hpd/data/ (`{allunits,occupied,vacant}_puf_{21,23}.csv`; rents, owner costs, rent regulation, physical condition; no self-reported value column in 2021+ redesign) | `nyc_hvs/raw/` |
+| US HUD LIHTC Public Database | United States | Open (public domain) | https://lihtc.huduser.gov/ (`lihtcpub.zip`) | `us_hud_lihtc/raw/` |
+| Statistics Denmark StatBank | Denmark | Open (StatBank API) | https://api.statbank.dk/v1/data (`EJEN5`, `HUS1`, `EJEN77`, `EJEN88`; regional rent and sale-price indices 2021Q1-2026Q3) | `dk_statbank/raw/` |
+| German BORIS Land Values | Germany (Berlin & NRW) | Open (dl-zero-de/2.0) | Berlin WFS 2025: https://gdi.berlin.de/services/wfs/brw2025 ; NRW OpenGeodata: https://www.opengeodata.nrw.de/produkte/infrastruktur_bauen_wohnen/boris/BRW/BRW_EPSG25832_Shape.zip | `de_boris/raw/` |

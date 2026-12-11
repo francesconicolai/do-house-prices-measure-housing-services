@@ -1,0 +1,50 @@
+{
+  "slug": "us_sec_absee",
+  "tier": 1,
+  "record_type": "micro",
+  "object_level": "dwelling",
+  "cell_levels": [
+    "geo_zip3",
+    "geo_state"
+  ],
+  "cluster": "geo_zip3",
+  "admin_levels": [
+    "geo_zip3",
+    "geo_state"
+  ],
+  "type_values": [
+    "flat"
+  ],
+  "controls": {
+    "C1": [
+      "x_log_units"
+    ],
+    "C2": [
+      "x_log_units",
+      "year_built",
+      "x_occ_sec"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": false
+  },
+  "pair_window_days": 365,
+  "rent_concepts_main": [
+    "landlord_reported"
+  ],
+  "price_concepts_main": [
+    "appraisal"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-property descriptive OLS of annual gross rental revenue per unit on appraised valuation per unit within ZIP3 x year and state x year cells (SEC EDGAR CMBS ABS-EE EX-102 multifamily loan tapes; commercial investor-priced benchmark)",
+    "E2": "partial: reverse OLS on the same sample",
+    "E3": "yes: ZIP3 and state aggregations",
+    "E4": "no: cross-section of securitization snapshots",
+    "E5": "no"
+  },
+  "notes": "SEC EDGAR Form ABS-EE EX-102 CMBS asset-level XML tapes across 110 distinct trusts (2021-2026 filings). Unique Multifamily (MF) properties with positive securitization revenue (rev_sec), appraised value (val_sec), and units. Per-unit annual gross revenue (landlord_reported) and per-unit appraised valuation (appraisal). Note: commercial appraisals incorporate income-approach cap rates alongside sales comparables, making this an institutional-investor benchmark.",
+  "weight_variable": null
+}

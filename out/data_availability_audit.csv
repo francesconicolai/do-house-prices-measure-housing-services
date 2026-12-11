@@ -3,7 +3,7 @@ uk_core_built,q1_pairs_365_ext,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS
 uk_core_built,q1_same_lr,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/q1_same_lr.parquet,TRUE,13.13,175282
 uk_core_built,ms_stock,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/ms_stock.parquet,TRUE,154.43,10784399
 uk_core_built,r_full_A,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/r_full_A.parquet,TRUE,30.59,1223951
-uk_auxiliary_built,combined_council_tax_bands,1,FOI + scraped public lookups,C:/Users/A2110141/Dropbox/Work/Research/Projects/council-tax-bands-ew/combined_council_tax_bands.parquet,TRUE,1216.12,22293867
+uk_auxiliary_built,combined_council_tax_bands,1,FOI + scraped public lookups,C:/Users/A2110141/Dropbox/Work/Research/Projects/council-tax-bands-ew/combined_council_tax_bands.parquet,TRUE,1217.05,22303299
 standardized_record,anz_area_nsw,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_nsw.parquet,TRUE,97.04,3378058
 standardized_record,anz_area_nz,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_nz.parquet,TRUE,30.32,1340854
 standardized_record,anz_area_sa,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_sa.parquet,TRUE,3.16,158913
