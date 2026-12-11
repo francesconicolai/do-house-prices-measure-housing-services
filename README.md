@@ -5,50 +5,114 @@
 
 Self-contained replication package for Tables 1-15, Appendix Tables A.1-C.6, Figures 1-5, and all empirical statistics in the paper.
 
-## 1. Quick Start
+---
 
-The core analysis and exhibit pipeline uses R (`data.table`, `fixest`, `arrow`, `duckdb`, `collapse`, `ggplot2`) over built Parquet files and the standardized engine ledger; raw-to-built construction (`Stage 1`) and Section 7 economic-consequences microdata scripts (`Stage 3`) use Python. Run `code/run_all.R` from `replication_package/`:
+## 1. Quick Start and Environment Setup
+
+All scripts read external data directories from environment variables so no local paths or credentials are hardcoded. Set these variables in your shell (or in a local `.Rprofile` inside `replication_package/`) before running.
+
+### macOS / Linux (`bash` / `zsh`)
 
 ```bash
-Rscript code/run_all.R --dry-run            # Preview execution plan
-Rscript code/run_all.R                      # Default: analysis + exhibits + paper PDF
-Rscript code/run_all.R --stage=build        # Stage 1: raw-to-built Python pipeline
-Rscript code/run_all.R --stage=analysis     # Stage 2: R analyses (Sections 3-6, App A-C)
-Rscript code/run_all.R --stage=consequences # Stage 3: Python Section 7 Consequences
-Rscript code/run_all.R --stage=exhibits     # Stage 4: Figures 1-5 + all LaTeX tables
-Rscript code/run_all.R --stage=paper        # Stage 5: compile paper PDF
-python check_paper_sync.py                  # Verify figures & table fragments vs. manuscript
+export HPM_RAW="/path/to/Housing_Data"
+export HPM_ZOOPLA_RAW="/path/to/Zoopla/Dataset"
+export HPM_LINK="/path/to/LISTING_TRANSACTION_MECHANISMS_20261031"
+export HPM_BUILT="/path/to/HOUSING_YIELDS_20261104/data"
+export HPM_STD="/path/to/STD_20261114/records"
+export HPM_CTBANDS="/path/to/combined_council_tax_bands.parquet"
+
+# Optional compute overrides (defaults work out of the box)
+export HPM_THREADS=8
+export HPM_DUCKDB_THREADS=12
+export HPM_DUCKDB_MEM="16GB"
+export HPM_PYTHON="python3"
 ```
 
-Add `--skip-existing` to resume after completed steps, or `--from=N` to start at step `N`. All paths and compute limits are centralized in `code/00_config.R` and `code/00_config.py` and can be overridden via environment variables or `.Rprofile`.
+### Windows (`PowerShell`)
 
-## 2. Data Sources and Included Outputs
+```powershell
+$env:HPM_RAW        = "D:\Housing Data"
+$env:HPM_ZOOPLA_RAW = "C:\Path\To\Zoopla\Dataset"
+$env:HPM_LINK       = "D:\Housing Analysis\LISTING_TRANSACTION_MECHANISMS_20261031"
+$env:HPM_BUILT      = "D:\Housing Analysis\HOUSING_YIELDS_20261104\data"
+$env:HPM_STD        = "D:\Housing Analysis\STD_20261114\records"
+$env:HPM_CTBANDS    = "C:\Path\To\council-tax-bands-ew\combined_council_tax_bands.parquet"
 
-See [DATA.md](DATA.md) for download URLs, folder locations, licences, and publication conditions for all England and Wales sources and all 48 standardized global datasets across Tiers 1-3.
-
-- **No restricted unit-record microdata are stored in this package.** Safeguarded or registration-gated files (CDRC/Zoopla, UKDS EUL surveys, Digimap Verisk UKBuildings, HMLR Registered Leases/CCOD/OCOD, property-level Council Tax bands, and gated international surveys) must be obtained under their respective licences and placed in the directories pointed to by `HPM_RAW`, `HPM_BUILT`, `HPM_STD`, and `HPM_CTBANDS`.
-- **Included non-confidential aggregate outputs (`out/`):** `out/ALL_STD.csv` (standardized engine aggregate ledger), `out/REGISTRY_TABLE.csv` (dataset metadata), `out/upstream/` (non-confidential aggregate summary CSVs produced by auxiliary Python scripts), and `out/consequences/` (Section 7 aggregate summary CSVs produced by `code/03_consequences/`).
-
-## 3. Computational Environment and Configuration
-
-- **Reference machine:** Windows 11 Enterprise, R 4.5.3 (`2026-03-11 ucrt`), Python 3.12+, MiKTeX (`pdflatex` + `bibtex`).
-- **R packages:** `arrow`, `bit64`, `collapse`, `data.table`, `DBI`, `duckdb`, `fixest`, `ggplot2`, `jsonlite`, `scales`.
-- **Python packages:** see `requirements.txt` (`duckdb`, `numpy`, `pandas`, `pyarrow`, `pyfixest`, `scipy`, `statsmodels`, `openpyxl`, `pyyaml`).
-
-```r
-install.packages(c("arrow", "bit64", "collapse", "data.table", "DBI", "duckdb", "fixest", "ggplot2", "jsonlite", "scales"))
+# Optional compute overrides
+$env:HPM_THREADS        = "8"
+$env:HPM_DUCKDB_THREADS = "12"
+$env:HPM_DUCKDB_MEM     = "16GB"
+$env:HPM_PYTHON         = "py"
 ```
 
-| Env Variable (`code/00_config.R` & `00_config.py`) | Default | Purpose |
+### Execution Order
+
+Run all commands from the `replication_package/` root directory:
+
+1. **Obtain raw data and build analysis Parquet panels (Python).** Follow [build/README.md](build/README.md) for exact release versions (including the UBDC/CDRC Zoopla `uk-listings-2013to2021` release) and [DATA.md](DATA.md) for download URLs across all 48 global datasets. Then build and verify:
+   ```bash
+   python build/run_build.py --dry-run      # preview raw-to-built steps
+   python build/run_build.py --stage=all    # build England & Wales + 48 standardized datasets
+   python build/verify_build.py             # verify row counts & means against build/DATA_MANIFEST.md
+   ```
+2. **Run core empirical analyses, generate all figures and tables, and compile the PDF (R + LaTeX).**
+   ```bash
+   Rscript code/run_all.R --dry-run            # preview execution plan
+   Rscript code/run_all.R                      # default: analysis + exhibits + paper PDF (~5 min)
+   Rscript code/run_all.R --stage=analysis     # Stage 2: 14 R scripts (Sections 3-6, App A-C)
+   Rscript code/run_all.R --stage=consequences # Stage 3: 16 Python Section 7 Consequences scripts
+   Rscript code/run_all.R --stage=exhibits     # Stage 4: Figures 1-5 + all LaTeX tables
+   Rscript code/run_all.R --stage=paper        # Stage 5: compile paper PDF (pdflatex + bibtex)
+   ```
+   Add `--skip-existing` to resume after completed steps, or `--from=N` to start at step `N`. Each step executes in a fresh process and logs to `logs/<stage>_<script>.log`.
+3. **Verify synchronization with the manuscript.**
+   ```bash
+   python check_paper_sync.py
+   ```
+
+---
+
+## 2. Computational Environment, Hardware, and Runtimes
+
+- **Reference machine:** Microsoft Windows 11 Enterprise (`10.0.26200`), 13th Gen Intel Core i9-13900H (14 cores, 20 threads), 96 GB RAM (configurable down to 16-32 GB via `HPM_DUCKDB_MEM`), ~35 GB disk space for built Parquet stores (`HPM_BUILT` ~10 GB, `HPM_STD` ~2.9 GB, `HPM_CTBANDS` ~1.2 GB, plus DuckDB spill space).
+- **R version:** R 4.5.3 (`2026-03-11 ucrt`). Verified package versions:
+  `arrow` (26.0.1), `bit64` (4.6.0.1), `collapse` (2.1.7), `data.table` (1.18.2.1), `DBI` (1.3.0), `duckdb` (1.5.4.2), `fixest` (0.14.0), `ggplot2` (4.0.2), `jsonlite` (2.0.0), `scales` (1.4.0).
+  ```r
+  install.packages(c("arrow", "bit64", "collapse", "data.table", "DBI", "duckdb", "fixest", "ggplot2", "jsonlite", "scales"))
+  ```
+- **Python version:** Python 3.12.8 (Python >= 3.11 required for `build/` and `code/03_consequences/`). Install dependencies with `pip install -r requirements.txt`.
+- **LaTeX:** MiKTeX 24.1 (`pdflatex` 4.18 + `bibtex`); TeX Live 2024+ on macOS/Linux works identically.
+- **Verified runtimes (reference machine):**
+  - Stage 2 (`analysis`, 14 R scripts): ~4.6 minutes total (13 scripts take 1.5-28 seconds each; `13_mechanisms_uk.R` takes ~185 seconds).
+  - Stage 4 (`exhibits`, 4 figure scripts + 2 table export scripts): ~15 seconds total.
+  - Stage 5 (`paper`, `pdflatex + bibtex + pdflatex x2`): ~4 seconds (zero errors, zero undefined references, zero overfull boxes).
+  - Stage 1 (`build`) and Stage 3 (`consequences`) depend on raw file I/O and take ~30-60 minutes from raw CSVs.
+
+### Environment Variable Reference (`code/00_config.R` and `code/00_config.py`)
+
+| Variable | Default | Purpose |
 |---|---|---|
 | `HPM_RAW` | `D:/Housing Data` | Raw source downloads |
+| `HPM_ZOOPLA_RAW` | `Dropbox/Work/Datasets/Zoopla/Dataset` | Raw Zoopla 139 CSV chunks (safeguarded) |
+| `HPM_LINK` | `D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031` | Frozen listing-to-UPRN linkage directory |
 | `HPM_BUILT` | `D:/Housing Analysis/HOUSING_YIELDS_20261104/data` | Built England and Wales Parquet files |
-| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Standardized engine Parquet records |
-| `HPM_CTBANDS` | `../council-tax-bands-ew/combined_council_tax_bands.parquet` | Property-level Council Tax bands Parquet |
+| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Standardized engine Parquet records (48 files) |
+| `HPM_CTBANDS` | `../council-tax-bands-ew/combined_council_tax_bands.parquet` | Property-level England and Wales Council Tax bands |
 | `HPM_THREADS` | `min(8, cores - 2)` | `data.table`, `fixest`, and `collapse` threads |
 | `HPM_DUCKDB_THREADS` | `min(12, cores)` | DuckDB worker threads |
 | `HPM_DUCKDB_MEM` | `16GB` | DuckDB memory limit |
 | `HPM_PYTHON` | `py` (Win) / `python3` | Python executable for Stages 1 and 3 |
+
+---
+
+## 3. Data Sources and Included Outputs
+
+See [build/README.md](build/README.md) for the Data Availability Statement (including exact Zoopla release details, UK administrative vintages, and UKDS study numbers) and [DATA.md](DATA.md) for direct download URLs and licence terms for every England and Wales source and all 48 global datasets across Tiers 1-3.
+
+- **No restricted unit-record microdata are stored in this repository.** Safeguarded or registration-gated files (CDRC/UBDC Zoopla listings, UKDS EUL surveys, Digimap Verisk UKBuildings, HMLR Registered Leases/CCOD/OCOD, property-level Council Tax bands, and gated international surveys) must be obtained under their respective licences and placed in the directories pointed to by `HPM_RAW`, `HPM_BUILT`, `HPM_STD`, and `HPM_CTBANDS`.
+- **Included non-confidential aggregate outputs (`out/`):** `out/ALL_STD.csv` (standardized engine aggregate ledger), `out/REGISTRY_TABLE.csv` (dataset metadata), `out/upstream/` (non-confidential aggregate summary CSVs), and `out/consequences/` (Section 7 aggregate summary CSVs produced by `code/03_consequences/`).
+
+---
 
 ## 4. Exhibit-to-Script Mapping
 
@@ -96,12 +160,14 @@ install.packages(c("arrow", "bit64", "collapse", "data.table", "DBI", "duckdb", 
 | Table C.5 | `tab:app_sorting_pricing` | Household sorting, clientele segmentation, and marginal price setting | `02_analysis/13_mechanisms_uk.R`, `14_mechanisms_intl_surveys.R` |
 | Table C.6 | `tab:app_qol_cities` | US city quality-of-life rankings under pooled housing costs vs. contract rents | `03_consequences/14_us_albouy_qol.py` -> `04_exhibits/06_export_consequences_tables.R` |
 
+---
+
 ## 5. Directory Layout
 
 ```text
 replication_package/
 |-- README.md                 # This guide
-|-- DATA.md                   # Complete global + UK Data Availability table
+|-- DATA.md                   # Complete UK and global (Tiers 1-3) Data Availability table with URLs
 |-- requirements.txt          # Python dependencies (build/ and Stage 3)
 |-- check_paper_sync.py       # Verifies figures and table fragments against the manuscript
 |-- build/                    # Stage 1 (Python): data acquisition, linking, and panel construction
