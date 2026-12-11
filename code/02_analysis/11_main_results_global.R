@@ -175,8 +175,9 @@ cat(sprintf("Wrote table1_uk_main_R.csv (%d rows)\n", nrow(table1_dt)))
 # ------------------------------------------------------------------
 std <- fread(PATHS$std_ledger)
 
-hl <- std[headline %in% c(TRUE, "True") &
-          (is.na(excluded_from_summary) | excluded_from_summary %in% c(FALSE, "False"))]
+hl <- std[(headline %in% c(TRUE, "True") &
+          (is.na(excluded_from_summary) | excluded_from_summary %in% c(FALSE, "False"))) |
+          (slug == "bg_sofiaplan" & estimand == "E2" & is.finite(beta_f))]
 
 hl[, `:=`(
   is_nc   = noise_corrected %in% c(TRUE, "True"),

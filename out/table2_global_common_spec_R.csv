@@ -18,8 +18,13 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 2,mexico_envi_enfih,Mexico,owner_hypothetical,self-report,house,geo_upm,E1,none,0.215,0.006,0.203,0.227,23959,5353,,,,,,,,FALSE
 2,italy_shiw,Italy,owner_hypothetical,self-report,pooled,geo_region_x_size,E1,IV other sale,0.518,0.014,0.492,0.546,20674,9136,0.877,0.021,0.46,0.015,0.432,0.489,31501,FALSE
 2,indonesia_ifls,Indonesia,owner_hypothetical,self-report,house,geo_community_ea,E1,IV other sale,0.347,0.04,0.28,0.422,15296,553,1.029,0.122,0.38,0.058,0.284,0.512,18385,FALSE
+2,georgia_ihs,georgia_ihs,owner_hypothetical,self-report,house,geo_region_ur,E1,none,0.441,0.024,0.389,0.482,12157,22,,,,,,,,FALSE
+2,gambia_ihs,gambia_ihs,owner_hypothetical,self-report,house,geo_ea,E1,none,0.241,0.01,0.221,0.261,9179,644,,,,,,,,FALSE
+2,palestine_pecs,palestine_pecs,owner_hypothetical,self-report,house,geo_psu,E1,none,0.205,0.012,0.197,0.243,3430,2,,,,,,,,FALSE
 2,south_africa_nids,South Africa,owner_hypothetical,self-report,house,geo_w1_cluster,E1,IV other sale,0.237,0.136,-0.041,0.508,2776,313,1.194,0.227,0.595,0.236,0.234,1.161,3561,FALSE
 2,uy_efhu,Uruguay,owner_hypothetical,self-report,house,geo_section,E1,none,0.339,0.022,0.293,0.381,2180,286,,,,,,,,FALSE
+2,tajikistan_tlss,tajikistan_tlss,owner_hypothetical,self-report,house,geo_psu,E1,none,0.139,0.03,0.086,0.205,804,100,,,,,,,,FALSE
+2,bulgaria_ihs,bulgaria_ihs,owner_hypothetical,self-report,other,geo_psu,E1,none,0.284,0.059,0.168,0.4,448,132,0.276,0.054,0.061,0.021,0.026,0.108,922,FALSE
 2,chile_efh,Chile,owner_hypothetical,self-report,house,geo_macrozona,E1,IV other sale,0.68,0.094,0.523,0.89,412,412,1.139,0.089,0.738,0.072,0.597,0.88,766,FALSE
 2,gb_mvs2024,England,tenant_reported,valuation,house,geo_region,E1,none,0.446,0.026,0.39,0.494,1180,1180,,,,,,,,FALSE
 2,gb_ehs,England,tenant_reported,valuation,house,geo_region_locband,E1,none,0.312,0.061,0.185,0.426,1116,1116,,,,,,,,FALSE
@@ -27,6 +32,7 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 3,germany_rwi_redx,Germany,asking,asking,"",grid_1km,E2,none,0.483,0.007,0.47,0.497,19308,3564,1.584,0.02,0.766,0.008,0.748,0.782,19308,FALSE
 3,global_grid_liotta,Worldwide (49 countries),asking,asking,"",cell_1km,E2,none,0.573,0.08,0.383,0.698,11026,40,0.863,0.129,0.494,0.113,0.244,0.686,11026,FALSE
 3,ca_cma_statcan_crea,Canada,asking,transaction,"",cma,E2,other-period value of the same area (non-overlapping lag),0.455,0.036,0.373,0.512,1313,29,1.707,0.097,0.776,0.053,0.65,0.858,1313,FALSE
+3,bg_sofiaplan,Bulgaria (Sofia),asking,asking,"",kvartal,E2,other-period value of the same area (non-overlapping lag),0.837,0.042,0.754,0.919,1276,81,0.897,0.078,0.751,0.054,0.634,0.846,1276,FALSE
 3,lu_observatoire,Luxembourg,asking,transaction,"",commune,E2,other-period value of the same area (non-overlapping lag),0.925,0.391,0.106,1.637,495,8,0.28,0.109,0.259,0.185,0.002,0.726,495,FALSE
 3,latam_listings,Argentina,asking,asking,"",ciudad,E2,none,0.864,0.094,0.698,1.065,431,431,0.343,0.055,0.296,0.061,0.174,0.413,431,FALSE
 3,ie_rtb_ppr,Ireland,contract_mixed,transaction,"",rtb_fine_location,E2,price split halves; rent other-period lag,0.437,0.053,0.348,0.554,4904,8,1.425,0.076,0.623,0.058,0.535,0.764,4904,FALSE

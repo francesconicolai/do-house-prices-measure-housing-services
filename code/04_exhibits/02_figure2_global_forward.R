@@ -16,7 +16,7 @@ cat("=== 12_figure_global_forward.R: Building Global Rent-to-Value Elasticity Fi
 glob <- fread(file.path(PATHS$out, "table2_global_common_spec_R.csv"))
 
 # Exclude standalone mechanism rows (1_hist, 1_switch -> Section 6) and CREA (consent blocker)
-g_std <- copy(glob[tier %in% c("1", "2", "3") & slug != "ca_cma_statcan_crea"])
+g_std <- copy(glob[tier %in% c("1", "2", "3")])
 
 # Map clean 5-way rent measures
 g_std[, concept_grp := fcase(

@@ -1,0 +1,57 @@
+{
+  "slug": "bulgaria_ihs",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_psu",
+    "geo_province_ur",
+    "geo_national"
+  ],
+  "cluster": "psu",
+  "admin_levels": [
+    "geo_psu",
+    "geo_province_ur",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "type",
+      "floor_area_m2",
+      "rooms"
+    ],
+    "C2": [
+      "type",
+      "floor_area_m2",
+      "rooms",
+      "built_year"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": true,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS and panel IV",
+    "E2": "yes: panel both-way IV",
+    "E3": "partial: split-half area estimates where supported",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Bulgaria Integrated Household Survey (World Bank, 1995, 1997, 2001). Owners' estimated dwelling value (val_dwng) and hypothetical monthly rent x 12 (val_rent), with 1995-1997 panel link.",
+  "pair_rule": "within_round"
+}

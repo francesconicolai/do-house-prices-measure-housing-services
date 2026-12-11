@@ -80,10 +80,10 @@ def main() -> int:
         con.execute(f"SELECT COUNT(*) FROM read_parquet('{p.as_posix()}')").fetchone()[0]
         for p in std_files
     )
-    std_ok = (len(std_files) == 48 and tot_std == 73_884_231)
+    std_ok = (len(std_files) == 53 and tot_std == 73_946_139)
     if not std_ok:
         ok = False
-    print(f"\nChecking HPM_STD: {len(std_files)}/48 files, {tot_std:,d} rows (expected 73,884,231) -> {'OK' if std_ok else 'DIFF'}")
+    print(f"\nChecking HPM_STD: {len(std_files)}/53 files, {tot_std:,d} rows (expected 73,946,139) -> {'OK' if std_ok else 'DIFF'}")
 
     if cfg.CTBANDS_PARQUET.exists():
         n_ct = con.execute(f"SELECT COUNT(*) FROM read_parquet('{cfg.CTBANDS_PARQUET.as_posix()}')").fetchone()[0]

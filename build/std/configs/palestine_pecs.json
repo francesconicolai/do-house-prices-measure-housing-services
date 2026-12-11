@@ -1,0 +1,52 @@
+{
+  "slug": "palestine_pecs",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_psu",
+    "geo_region",
+    "geo_national"
+  ],
+  "cluster": "psu",
+  "admin_levels": [
+    "geo_psu",
+    "geo_region",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "rooms"
+    ],
+    "C2": [
+      "rooms"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS",
+    "E2": "partial: reverse OLS on same pairs",
+    "E3": "partial: split-half area estimates where supported",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Palestine Expenditure and Consumption Survey (PECS 2023, PCBS / World Bank). Owners' dwelling sale value (s4qh10_1_1) and annualised hypothetical rent (s4qh10_1 x 12), converted to NIS.",
+  "weight_variable": "hhweight"
+}
