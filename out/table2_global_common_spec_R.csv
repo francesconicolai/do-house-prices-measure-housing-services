@@ -9,6 +9,7 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 1,slovenia_gurs_etn,Slovenia,contract_new,transaction,flat,geo_municipality,E1,IV other sale,0.324,0.475,-0.403,1.196,309,23,0.065,0.013,0.028,0.014,0.017,0.073,581,FALSE
 1,hist_paris_amsterdam,France (Paris); Netherlands (Amsterdam),contract_new/contract_stock/landlord_reported,transaction,other,geo_neighbourhood,E1,IV other sale,0.634,0.029,0.575,0.683,800,43,1.481,0.065,0.856,0.033,0.788,0.917,1529,FALSE
 1,iceland_hms,Iceland,contract_stock,transaction,flat,geo_larger_area_tlsv,E1,IV other sale,0.154,0.065,0.041,0.291,4308,41,0.351,0.054,0.049,0.021,0.011,0.093,4364,FALSE
+1,us_sec_absee,us_sec_absee,landlord_reported,valuation,flat,geo_zip3,E1,none,0.686,0.017,0.647,0.712,1718,176,,,,,,,,FALSE
 1,us_ahs,United States,tenant_reported,self-report,house,geo_metro,E1b,IV other sale,0.417,0.022,0.379,0.46,15310,183,,,,,,,,FALSE
 2,es_bde_eff,Spain,landlord_reported,self-report,pooled,geo_national,E1,IV other sale,0.67,0.022,0.625,0.713,1067,687,1.072,0.038,0.731,0.028,0.676,0.784,1563,FALSE
 2,us_scf_hist,United States,landlord_reported,self-report,house,geo_national,E1,none,0.529,0.035,0.465,0.603,797,696,,,,,,,,FALSE
@@ -19,6 +20,7 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 2,italy_shiw,Italy,owner_hypothetical,self-report,pooled,geo_region_x_size,E1,IV other sale,0.518,0.014,0.492,0.546,20674,9136,0.877,0.021,0.46,0.015,0.432,0.489,31501,FALSE
 2,indonesia_ifls,Indonesia,owner_hypothetical,self-report,house,geo_community_ea,E1,IV other sale,0.347,0.04,0.28,0.422,15296,553,1.029,0.122,0.38,0.058,0.284,0.512,18385,FALSE
 2,georgia_ihs,georgia_ihs,owner_hypothetical,self-report,house,geo_region_ur,E1,none,0.441,0.024,0.389,0.482,12157,22,,,,,,,,FALSE
+2,us_psid,us_psid,owner_hypothetical,self-report,house,geo_state,E1,IV other sale,0.55,0.008,0.533,0.566,9705,4599,1.266,0.017,0.699,0.011,0.676,0.72,14379,FALSE
 2,gambia_ihs,gambia_ihs,owner_hypothetical,self-report,house,geo_ea,E1,none,0.241,0.01,0.221,0.261,9179,644,,,,,,,,FALSE
 2,palestine_pecs,palestine_pecs,owner_hypothetical,self-report,house,geo_psu,E1,none,0.205,0.012,0.197,0.243,3430,2,,,,,,,,FALSE
 2,south_africa_nids,South Africa,owner_hypothetical,self-report,house,geo_w1_cluster,E1,IV other sale,0.237,0.136,-0.041,0.508,2776,313,1.194,0.227,0.595,0.236,0.234,1.161,3561,FALSE

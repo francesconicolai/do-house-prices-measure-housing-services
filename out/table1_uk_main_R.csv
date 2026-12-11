@@ -13,7 +13,7 @@ C_AltIV,Common sample: previous sale IV,flat,0.4823,0.0913,,,816,,Both prev and 
 C_AltIV,Common sample: next sale IV,flat,0.5394,0.083,,,816,,Sargan p=0.2984
 C_AltIV,OLS on VOA-band sample,house,0.2727,,,,29340,,Attenuated OLS benchmark
 C_AltIV,IV: VOA council tax band (21.2M dataset),house,0.3824,0.0158,,,29340,1448.9,Unrelated to post-1991 sale noise
-C_AltIV,IV: VOA council tax band (21.2M dataset),flat,0.463,0.0565,,,2858,64.5,Unrelated to post-1991 sale noise
+C_AltIV,IV: VOA council tax band (21.2M dataset),flat,0.4644,0.0562,,,2862,64.9,Unrelated to post-1991 sale noise
 C_AltIV,IV: nearest-neighbour sale price,house,0.3972,0.008,,,55114,,Spatial instrument (within sector)
 D_StdLets,Standard lets: both-way IV (inst trim),house,0.4182,0.0223,0.3765,0.463,5733,510.5,beta_r=1.279 (0.076); prod=0.535 (0.037)
 D_StdLets,Standard lets: both-way IV (inst trim),flat,0.4178,0.0681,0.2927,0.5632,1109,64.6,beta_r=1.138 (0.142); prod=0.475 (0.111)

@@ -9,9 +9,9 @@ tier,slug,market,stage_id,product,se_prod,beta_f,rung_label
 1,korea_seoul,"South Korea, Seoul (RTMS)",2,0.67535,0.044970214093339,0.52398,Legal neighbourhoods (dong)
 1,korea_seoul,"South Korea, Seoul (RTMS)",3,0.86513,0.0333985728902878,0.59557,Districts (gu)
 1,sg_hdb,"Singapore, public (HDB)",1,0.18802,0.0238065599001044,0.37234,Block-type cell
-1,sg_hdb,"Singapore, public (HDB)",2,0.339575436248288,0.0851419156114563,0.302902302428556,Streets within town
-1,sg_hdb,"Singapore, public (HDB)",3,0.690440438643552,0.0881160561464981,0.423399779002659,Streets nationally
-1,sg_hdb,"Singapore, public (HDB)",4,0.812109594107133,0.0569753063914788,0.420281400741101,Towns nationally
+1,sg_hdb,"Singapore, public (HDB)",2,0.339575436248311,0.0851419156114675,0.302902302428572,Streets within town
+1,sg_hdb,"Singapore, public (HDB)",3,0.69044043864361,0.0881160561464834,0.4233997790027,Streets nationally
+1,sg_hdb,"Singapore, public (HDB)",4,0.81210959410715,0.0569753063914731,0.420281400741141,Towns nationally
 1,sg_ura,"Singapore, private (URA)",1,0.53596,0.0317072152805826,0.6595,Project-area cell
 1,sg_ura,"Singapore, private (URA)",3,0.83634,0.0381052920304178,0.8546,Towns within region
 1,sg_ura,"Singapore, private (URA)",4,0.97246,0.0336715370897426,0.93878,Regions nationally
@@ -22,14 +22,14 @@ tier,slug,market,stage_id,product,se_prod,beta_f,rung_label
 1,us_ahs,United States (AHS),1,0.401802006629222,0.0245234668068878,0.474290578957496,Same house (different-HH waves)
 1,us_ahs,United States (AHS),3,0.64214,0.109435684375769,0.93395,Metros within Census region
 1,us_ahs,United States (AHS),4,0.77996,0.0870679264241922,0.9142,Metros nationally
-1,us_nyc_firstmover,New York City (FirstMover x DOF),2,0.338782737055296,0.064669190778373,0.284307334334287,Census tracts within borough
-1,us_nyc_firstmover,New York City (FirstMover x DOF),3,0.600985444819069,0.0736507777473837,0.431151638358992,DOF neighbourhoods within borough
-1,us_nyc_firstmover,New York City (FirstMover x DOF),4,0.85329960019432,0.0419921824575737,0.507891792765749,Community districts citywide
+1,us_nyc_firstmover,New York City (FirstMover x DOF),2,0.338782737055305,0.0646691907783727,0.284307334334289,Census tracts within borough
+1,us_nyc_firstmover,New York City (FirstMover x DOF),3,0.600985444819072,0.0736507777473837,0.431151638358989,DOF neighbourhoods within borough
+1,us_nyc_firstmover,New York City (FirstMover x DOF),4,0.853299600194311,0.0419921824575779,0.507891792765735,Community districts citywide
 2,indonesia_ifls,Indonesia (IFLS),1,0.38028,0.0582689278480801,0.36963,Same dwelling
 2,indonesia_ifls,Indonesia (IFLS),4,0.45398,0.14240567796224,0.62752,Kabupaten nationally
 2,italy_shiw,Italy (SHIW),1,0.46041,0.0145206749840757,0.52501,Same dwelling
-2,italy_shiw,Italy (SHIW),3,0.681181111435823,0.0667520742905843,0.619849687238125,Regions within macro-area
-2,italy_shiw,Italy (SHIW),4,0.801995228953896,0.0440013031136161,0.883876673691144,Regions nationally
+2,italy_shiw,Italy (SHIW),3,0.681181111435823,0.0667520742905841,0.619849687238125,Regions within macro-area
+2,italy_shiw,Italy (SHIW),4,0.801995228953896,0.0440013031136162,0.883876673691142,Regions nationally
 2,us_ce,United States (CE survey),1,0.53167,0.00730880777044569,0.51053,Same dwelling
 2,us_ce,United States (CE survey),3,0.84156,0.0455671638379409,0.68855,States within Census region
 2,us_ce,United States (CE survey),4,0.97097,0.0149696628261694,0.59481,Census regions nationally
