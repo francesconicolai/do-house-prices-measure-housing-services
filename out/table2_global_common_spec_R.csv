@@ -1,0 +1,46 @@
+tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_f,beta_f,beta_f_se,beta_f_lo,beta_f_hi,N_f,clusters_f,beta_r,beta_r_se,product,product_se,product_lo,product_hi,N_e2,weak_iv
+1,gb_zoopla_lr,United Kingdom (England and Wales),asking,transaction,house,geo_sector,E1,IV other sale,0.392,0.01,0.374,0.412,29657,3985,1.21,0.098,0.496,0.04,0.419,0.575,5880,FALSE
+1,us_nyc_firstmover,United States (New York City),asking,transaction,flat,geo_dof_neighbourhood,E1,IV other sale,0.589,0.048,0.492,0.681,841,60,,,,,,,,FALSE
+1,sg_hdb,Singapore,contract_mixed,transaction,flat,geo_town,E1,IV other sale,0.37,0.017,0.338,0.404,80114,26,0.505,0.059,0.188,0.024,0.144,0.237,81199,FALSE
+1,sg_ura,Singapore,contract_mixed,transaction,flat,geo_town,E1,IV other sale,0.656,0.035,0.589,0.708,30299,26,0.813,0.041,0.536,0.032,0.473,0.597,42689,FALSE
+1,korea_seoul,South Korea,contract_new,transaction,flat,geo_dong,E1,IV other sale,0.537,0.018,0.504,0.568,117202,302,0.986,0.05,0.485,0.038,0.413,0.562,100793,FALSE
+1,ae_dubai,United Arab Emirates (Dubai),contract_new,transaction,flat,geo_area,E1,IV other sale,0.661,0.038,0.585,0.715,53257,49,1.156,0.041,0.775,0.045,0.672,0.847,68008,FALSE
+1,taiwan,Taiwan,contract_new,transaction,flat,geo_township,E1,IV other sale,0.537,0.045,0.452,0.609,2914,88,0.841,0.072,0.464,0.071,0.311,0.587,1292,FALSE
+1,slovenia_gurs_etn,Slovenia,contract_new,transaction,flat,geo_municipality,E1,IV other sale,0.324,0.475,-0.403,1.196,309,23,0.065,0.013,0.028,0.014,0.017,0.073,581,FALSE
+1,hist_paris_amsterdam,France (Paris); Netherlands (Amsterdam),contract_new/contract_stock/landlord_reported,transaction,other,geo_neighbourhood,E1,IV other sale,0.634,0.029,0.575,0.683,800,43,1.481,0.065,0.856,0.033,0.788,0.917,1529,FALSE
+1,iceland_hms,Iceland,contract_stock,transaction,flat,geo_larger_area_tlsv,E1,IV other sale,0.154,0.065,0.041,0.291,4308,41,0.351,0.054,0.049,0.021,0.011,0.093,4364,FALSE
+1,us_ahs,United States,tenant_reported,self-report,house,geo_metro,E1b,IV other sale,0.417,0.022,0.379,0.46,15310,183,,,,,,,,FALSE
+2,es_bde_eff,Spain,landlord_reported,self-report,pooled,geo_national,E1,IV other sale,0.67,0.022,0.625,0.713,1067,687,1.072,0.038,0.731,0.028,0.676,0.784,1563,FALSE
+2,us_scf_hist,United States,landlord_reported,self-report,house,geo_national,E1,none,0.529,0.035,0.465,0.603,797,696,,,,,,,,FALSE
+2,gb_was,"GB (England, Wales, Scotland south of the Caledonian Canal)",landlord_reported,self-report,pooled,geo_region,E1,IV other sale,0.75,0.064,0.627,0.893,517,388,1.106,0.088,0.759,0.083,0.597,0.921,832,FALSE
+2,us_rhfs2024,US,landlord_reported,self-report,house,geo_national,E1,none,0.368,0.034,0.298,0.43,305,305,,,,,,,,FALSE
+2,us_ce,US,owner_hypothetical,self-report,house,geo_psu,E1,IV other sale,0.51,0.005,0.5,0.52,45389,20707,1.041,0.011,0.532,0.007,0.517,0.546,62866,FALSE
+2,mexico_envi_enfih,Mexico,owner_hypothetical,self-report,house,geo_upm,E1,none,0.215,0.006,0.203,0.227,23959,5353,,,,,,,,FALSE
+2,italy_shiw,Italy,owner_hypothetical,self-report,pooled,geo_region_x_size,E1,IV other sale,0.518,0.014,0.492,0.546,20674,9136,0.877,0.021,0.46,0.015,0.432,0.489,31501,FALSE
+2,indonesia_ifls,Indonesia,owner_hypothetical,self-report,house,geo_community_ea,E1,IV other sale,0.347,0.04,0.28,0.422,15296,553,1.029,0.122,0.38,0.058,0.284,0.512,18385,FALSE
+2,south_africa_nids,South Africa,owner_hypothetical,self-report,house,geo_w1_cluster,E1,IV other sale,0.237,0.136,-0.041,0.508,2776,313,1.194,0.227,0.595,0.236,0.234,1.161,3561,FALSE
+2,uy_efhu,Uruguay,owner_hypothetical,self-report,house,geo_section,E1,none,0.339,0.022,0.293,0.381,2180,286,,,,,,,,FALSE
+2,chile_efh,Chile,owner_hypothetical,self-report,house,geo_macrozona,E1,IV other sale,0.68,0.094,0.523,0.89,412,412,1.139,0.089,0.738,0.072,0.597,0.88,766,FALSE
+2,gb_mvs2024,England,tenant_reported,valuation,house,geo_region,E1,none,0.446,0.026,0.39,0.494,1180,1180,,,,,,,,FALSE
+2,gb_ehs,England,tenant_reported,valuation,house,geo_region_locband,E1,none,0.312,0.061,0.185,0.426,1116,1116,,,,,,,,FALSE
+3,fr_carte_loyers,France,asking,transaction,"",commune,E2,price split halves; rent not instrumented (reverse not identified),0.423,0.019,0.384,0.459,40370,13,,,,,,,,FALSE
+3,germany_rwi_redx,Germany,asking,asking,"",grid_1km,E2,none,0.483,0.007,0.47,0.497,19308,3564,1.584,0.02,0.766,0.008,0.748,0.782,19308,FALSE
+3,global_grid_liotta,Worldwide (49 countries),asking,asking,"",cell_1km,E2,none,0.573,0.08,0.383,0.698,11026,40,0.863,0.129,0.494,0.113,0.244,0.686,11026,FALSE
+3,ca_cma_statcan_crea,Canada,asking,transaction,"",cma,E2,other-period value of the same area (non-overlapping lag),0.455,0.036,0.373,0.512,1313,29,1.707,0.097,0.776,0.053,0.65,0.858,1313,FALSE
+3,lu_observatoire,Luxembourg,asking,transaction,"",commune,E2,other-period value of the same area (non-overlapping lag),0.925,0.391,0.106,1.637,495,8,0.28,0.109,0.259,0.185,0.002,0.726,495,FALSE
+3,latam_listings,Argentina,asking,asking,"",ciudad,E2,none,0.864,0.094,0.698,1.065,431,431,0.343,0.055,0.296,0.061,0.174,0.413,431,FALSE
+3,ie_rtb_ppr,Ireland,contract_mixed,transaction,"",rtb_fine_location,E2,price split halves; rent other-period lag,0.437,0.053,0.348,0.554,4904,8,1.425,0.076,0.623,0.058,0.535,0.764,4904,FALSE
+3,hk_rvd,Hong Kong,contract_mixed,transaction,"",region,E2,none,0.908,0.05,0.776,0.971,1348,3,0.915,0.015,0.831,0.055,0.675,0.89,1348,FALSE
+3,anz_area_nz,New Zealand,contract_new,transaction,"",ta,E2,rent split halves; price other-period lag,0.639,0.034,0.546,0.678,6217,59,1.419,0.072,0.906,0.023,0.84,0.929,6217,FALSE
+3,anz_area_sa,Australia (South Australia),contract_new,transaction,"",suburb,E2,other-period value of the same area (non-overlapping lag),0.387,0.015,0.353,0.414,4608,211,2.266,0.075,0.876,0.019,0.832,0.908,4608,FALSE
+3,pt_ine,Portugal,contract_new,transaction,"",parish,E2,other-period value of the same area (non-overlapping lag),0.789,0.067,0.655,0.917,3934,3,1.074,0.059,0.847,0.059,0.669,0.902,3934,FALSE
+3,anz_area_nsw,Australia (NSW),contract_new,transaction,house,geo_postcode,E3,split-half,0.406,0.013,0.377,0.429,2600,74,1.978,0.067,0.803,0.033,0.728,0.857,2600,FALSE
+3,spain_area,Spain,contract_new,transaction,"",barcelona_barri,E2,"time halves (other-period values, 11.2)",0.462,0.044,0.378,0.55,68,68,1.723,0.195,0.797,0.053,0.703,0.909,68,FALSE
+3,us_sf_rentboard,United States (San Francisco),contract_new,transaction,flat,geo_analysis_neighbourhood,E3,split-half,0.691,0.081,0.576,0.893,60,8,0.978,0.168,0.676,0.072,0.554,0.836,60,FALSE
+3,fi_statfin,Finland,contract_stock,transaction,"",postal_code,E2,none,0.285,0.01,0.263,0.302,8356,18,2.585,0.101,0.737,0.012,0.713,0.76,8356,FALSE
+3,israel_cbs,Israel,contract_stock,transaction,"",big_city,E2,other-period value of the same area (non-overlapping lag),0.631,0.036,0.565,0.706,894,18,1.489,0.082,0.94,0.021,0.888,0.97,894,FALSE
+3,no_ssb,Norway,contract_stock,transaction,"",municipality,E2,other-period value of the same area (non-overlapping lag),0.558,0.057,0.49,0.713,67,10,1.668,0.163,0.93,0.029,0.855,0.969,67,FALSE
+3,us_acs_puma,United States,tenant_reported,self-report,flat,geo_puma,E3,split-half,0.562,0.049,0.424,0.616,2044,34,1.265,0.069,0.712,0.086,0.469,0.806,2044,FALSE
+1_hist,hist_amsterdam_1900_79,Netherlands (Amsterdam 1900-79),contract,transaction,building,street x decade,E1,IV other sale,0.754,0.06,0.637,0.871,1481,230,1.193,0.061,1.036,0.153,0.862,1.461,1329,False
+1_switch,us_ahs_same_hh,United States (AHS same-HH),paid,self_report,same_strict,metro x wave,E1b,IV other wave,0.512,0.063,0.389,0.635,933,,,,,,,,,False
+1_switch,us_ahs_diff_hh,United States (AHS diff-HH),paid,self_report,different,metro x wave,E1b,IV other wave,0.431,0.03,0.372,0.49,3033,,,,,,,,,False

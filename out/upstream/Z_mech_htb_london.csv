@@ -1,0 +1,13 @@
+market,outcome,band_m,term,estimate,se,N,n_newbuild_inside_post,n_new_inside_post
+price,ln sale price,5000,new build x London x post,0.061270154895961666,0.028204693179012794,351104,23254.0,
+price,ln sale price,2000,new build x London x post,0.05543547782155275,0.045390629353314636,110572,6436.0,
+rent,ln asking rent,5000,built 2012+ x London x post,0.01604333828863201,0.020614211517433985,83994,,2591.0
+rent,ln asking rent,2000,built 2012+ x London x post,0.015112124734380521,0.027007432857432626,25109,,657.0
+price,"ln sale price, by year (base 2015)",5000,new build x London x 2014,-0.06826010192440186,0.04507226566333075,351104,,
+price,"ln sale price, by year (base 2015)",5000,new build x London x 2016,0.003561623263985231,0.03965149177457286,351104,,
+price,"ln sale price, by year (base 2015)",5000,new build x London x 2017,0.05590528267638876,0.04482016063299625,351104,,
+price,"ln sale price, by year (base 2015)",5000,new build x London x 2018,0.11688615106654875,0.05000444721782438,351104,,
+rent,"ln asking rent, by year (base 2015)",5000,built 2012+ x London x 2014,-0.010118240579782152,0.0347248600058045,83994,,
+rent,"ln asking rent, by year (base 2015)",5000,built 2012+ x London x 2016,0.07167927812447566,0.033593028743565456,83994,,
+rent,"ln asking rent, by year (base 2015)",5000,built 2012+ x London x 2017,-0.009024267605972277,0.03570208834899085,83994,,
+rent,"ln asking rent, by year (base 2015)",5000,built 2012+ x London x 2018,0.012692656698808117,0.03826924964779303,83994,,

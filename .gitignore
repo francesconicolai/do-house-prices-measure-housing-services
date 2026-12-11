@@ -1,0 +1,30 @@
+# Never commit microdata, caches, or binary data stores
+*.parquet
+*.rds
+*.duckdb
+*.sqlite
+*.db
+out/*_cache*
+
+# Logs and LaTeX build artifacts
+logs/*.log
+logs/*.csv
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+
+# Python caches
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local overrides and temporary work files
+.Rprofile
+.Rhistory
+.RData
+work/
+tmp/

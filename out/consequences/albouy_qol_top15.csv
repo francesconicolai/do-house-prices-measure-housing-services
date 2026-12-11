@@ -1,0 +1,181 @@
+housing_share,index,part,rank,area,q,rank_value,rank_pooled,rank_contract
+0.18,value,top,1.0,"Kahului-Wailuku, HI",0.1829420954153324,1.0,1.0,18.0
+0.18,value,top,2.0,"Urban Honolulu, HI",0.170899084051253,2.0,2.0,3.0
+0.18,value,top,3.0,"Bozeman, MT",0.12627128604557478,3.0,3.0,6.0
+0.18,value,top,4.0,"Missoula, MT",0.125514415999139,4.0,4.0,17.0
+0.18,value,top,5.0,"Los Angeles-Long Beach-Anaheim, CA",0.12227468094521352,5.0,17.0,49.0
+0.18,value,top,6.0,non-metro 15,0.12153503782677402,6.0,5.0,47.0
+0.18,value,top,7.0,"Eugene-Springfield, OR",0.11464777035770497,7.0,7.0,35.0
+0.18,value,top,8.0,"Santa Cruz-Watsonville, CA",0.11353635284003437,8.0,30.0,170.0
+0.18,value,top,9.0,"San Luis Obispo-Paso Robles, CA",0.11215702944820793,9.0,11.0,91.0
+0.18,value,top,10.0,"Santa Maria-Santa Barbara, CA",0.10598366434344682,10.0,34.0,80.0
+0.18,value,top,11.0,"Asheville, NC",0.10444138855318015,11.0,6.0,1.0
+0.18,value,top,12.0,"San Diego-Chula Vista-Carlsbad, CA",0.10113623410820023,12.0,26.0,61.0
+0.18,value,top,13.0,"Chico, CA",0.09928600177810466,13.0,15.0,86.0
+0.18,value,top,14.0,"Prescott Valley-Prescott, AZ",0.0957043455988057,14.0,8.0,25.0
+0.18,value,top,15.0,"Oxnard-Thousand Oaks-Ventura, CA",0.09496633330574372,15.0,25.0,65.0
+0.18,value,bottom,403.0,"McAllen-Edinburg-Mission, TX",-0.06369070308630374,403.0,398.0,286.0
+0.18,value,bottom,404.0,"Elmira, NY",-0.06828288077010293,404.0,401.0,284.0
+0.18,value,bottom,405.0,"Minot, ND",-0.07055855150415397,405.0,407.0,400.0
+0.18,value,bottom,406.0,non-metro 38,-0.07350459312655425,406.0,408.0,411.0
+0.18,value,bottom,407.0,"Kankakee, IL",-0.07561138887063745,407.0,409.0,367.0
+0.18,value,bottom,408.0,"Bloomington, IL",-0.07570537088314408,408.0,406.0,355.0
+0.18,value,bottom,409.0,"Rockford, IL",-0.07633821181832794,409.0,405.0,369.0
+0.18,value,bottom,410.0,"Sioux City, IA-NE-SD",-0.07870763777679586,410.0,413.0,402.0
+0.18,value,bottom,411.0,"Peoria, IL",-0.07979962951148226,411.0,411.0,393.0
+0.18,value,bottom,412.0,non-metro 02,-0.08045813393132005,412.0,410.0,379.0
+0.18,value,bottom,413.0,"Beaumont-Port Arthur, TX",-0.08357477709453176,413.0,412.0,398.0
+0.18,value,bottom,414.0,"Midland, TX",-0.08427688135193165,414.0,414.0,414.0
+0.18,value,bottom,415.0,"Lexington Park, MD",-0.09737211284243484,415.0,417.0,415.0
+0.18,value,bottom,416.0,"Odessa, TX",-0.10263317880933953,416.0,415.0,406.0
+0.18,value,bottom,417.0,"Decatur, IL",-0.1058938539714589,417.0,416.0,412.0
+0.18,pooled,top,1.0,"Kahului-Wailuku, HI",0.14309985375766418,1.0,1.0,18.0
+0.18,pooled,top,2.0,"Urban Honolulu, HI",0.13413965566060768,2.0,2.0,3.0
+0.18,pooled,top,3.0,"Bozeman, MT",0.10950149887227308,3.0,3.0,6.0
+0.18,pooled,top,4.0,"Missoula, MT",0.10848043055196499,4.0,4.0,17.0
+0.18,pooled,top,5.0,non-metro 15,0.10567118883972687,6.0,5.0,47.0
+0.18,pooled,top,6.0,"Asheville, NC",0.1017733418569433,11.0,6.0,1.0
+0.18,pooled,top,7.0,"Eugene-Springfield, OR",0.08995232153776721,7.0,7.0,35.0
+0.18,pooled,top,8.0,"Prescott Valley-Prescott, AZ",0.08632034134510964,14.0,8.0,25.0
+0.18,pooled,top,9.0,"Naples-Marco Island, FL",0.08017497223694514,18.0,9.0,10.0
+0.18,pooled,top,10.0,"St. George, UT",0.07956391174017988,17.0,10.0,34.0
+0.18,pooled,top,11.0,"San Luis Obispo-Paso Robles, CA",0.07881603262218234,9.0,11.0,91.0
+0.18,pooled,top,12.0,"Corvallis, OR",0.07547361539113712,16.0,12.0,45.0
+0.18,pooled,top,13.0,non-metro 30,0.07355052096310967,23.0,13.0,64.0
+0.18,pooled,top,14.0,"State College, PA",0.0725229521323437,47.0,14.0,2.0
+0.18,pooled,top,15.0,"Chico, CA",0.07181115548649078,13.0,15.0,86.0
+0.18,pooled,bottom,403.0,non-metro 17,-0.049200545459662404,402.0,403.0,390.0
+0.18,pooled,bottom,404.0,"Monroe, MI",-0.055785324016844266,401.0,404.0,410.0
+0.18,pooled,bottom,405.0,"Rockford, IL",-0.05792454289453926,409.0,405.0,369.0
+0.18,pooled,bottom,406.0,"Bloomington, IL",-0.05884288076187891,408.0,406.0,355.0
+0.18,pooled,bottom,407.0,"Minot, ND",-0.05913483873717308,405.0,407.0,400.0
+0.18,pooled,bottom,408.0,non-metro 38,-0.061534838051801447,406.0,408.0,411.0
+0.18,pooled,bottom,409.0,"Kankakee, IL",-0.06269265442567047,407.0,409.0,367.0
+0.18,pooled,bottom,410.0,non-metro 02,-0.06360037405949151,412.0,410.0,379.0
+0.18,pooled,bottom,411.0,"Peoria, IL",-0.06419474458402014,411.0,411.0,393.0
+0.18,pooled,bottom,412.0,"Beaumont-Port Arthur, TX",-0.06600219977607727,413.0,412.0,398.0
+0.18,pooled,bottom,413.0,"Sioux City, IA-NE-SD",-0.06888716534826686,410.0,413.0,402.0
+0.18,pooled,bottom,414.0,"Midland, TX",-0.07362169724249593,414.0,414.0,414.0
+0.18,pooled,bottom,415.0,"Odessa, TX",-0.08251156942085298,416.0,415.0,406.0
+0.18,pooled,bottom,416.0,"Decatur, IL",-0.08698889724555742,417.0,416.0,412.0
+0.18,pooled,bottom,417.0,"Lexington Park, MD",-0.09003641211807742,415.0,417.0,415.0
+0.18,contract,top,1.0,"Asheville, NC",0.1056817198043594,11.0,6.0,1.0
+0.18,contract,top,2.0,"State College, PA",0.09137236821113942,47.0,14.0,2.0
+0.18,contract,top,3.0,"Urban Honolulu, HI",0.085640649443466,2.0,2.0,3.0
+0.18,contract,top,4.0,"Myrtle Beach-Conway-North Myrtle Beach, SC",0.08302467233976414,34.0,20.0,4.0
+0.18,contract,top,5.0,"Crestview-Fort Walton Beach-Destin, FL",0.07625605687372697,50.0,29.0,5.0
+0.18,contract,top,6.0,"Bozeman, MT",0.07436111213431398,3.0,3.0,6.0
+0.18,contract,top,7.0,"North Port-Bradenton-Sarasota, FL",0.07392877581961482,27.0,18.0,7.0
+0.18,contract,top,8.0,"Miami-Fort Lauderdale-West Palm Beach, FL",0.07300950894400975,37.0,22.0,8.0
+0.18,contract,top,9.0,"Bloomington, IN",0.07227389867156173,56.0,21.0,9.0
+0.18,contract,top,10.0,"Naples-Marco Island, FL",0.06765742227962859,18.0,9.0,10.0
+0.18,contract,top,11.0,"Palm Bay-Melbourne-Titusville, FL",0.0671322762245854,66.0,48.0,11.0
+0.18,contract,top,12.0,"Deltona-Daytona Beach-Ormond Beach, FL",0.06586799656478913,54.0,39.0,12.0
+0.18,contract,top,13.0,"Gainesville, FL",0.06577731867655208,44.0,19.0,13.0
+0.18,contract,top,14.0,"Orlando-Kissimmee-Sanford, FL",0.06496710480944726,84.0,55.0,14.0
+0.18,contract,top,15.0,"Jacksonville, NC",0.06441525667041745,58.0,36.0,15.0
+0.18,contract,bottom,403.0,non-metro 32,-0.052901607651026535,339.0,381.0,403.0
+0.18,contract,bottom,404.0,"Yakima, WA",-0.05468630762905167,210.0,328.0,404.0
+0.18,contract,bottom,405.0,"Springfield, MA",-0.05502190012168357,200.0,325.0,405.0
+0.18,contract,bottom,406.0,"Odessa, TX",-0.05643074479693812,416.0,415.0,406.0
+0.18,contract,bottom,407.0,"Longview-Kelso, WA",-0.059668941003599846,171.0,237.0,407.0
+0.18,contract,bottom,408.0,"Seattle-Tacoma-Bellevue, WA",-0.062499744309627445,197.0,348.0,408.0
+0.18,contract,bottom,409.0,"Rocky Mount, NC",-0.06272630688602135,382.0,388.0,409.0
+0.18,contract,bottom,410.0,"Monroe, MI",-0.06626215443297839,401.0,404.0,410.0
+0.18,contract,bottom,411.0,non-metro 38,-0.06703881991890843,406.0,408.0,411.0
+0.18,contract,bottom,412.0,"Decatur, IL",-0.06735219831074235,417.0,416.0,412.0
+0.18,contract,bottom,413.0,"Merced, CA",-0.06748759562189813,182.0,329.0,413.0
+0.18,contract,bottom,414.0,"Midland, TX",-0.06764304944256991,414.0,414.0,414.0
+0.18,contract,bottom,415.0,"Lexington Park, MD",-0.07244532355136996,415.0,417.0,415.0
+0.18,contract,bottom,416.0,"San Jose-Sunnyvale-Santa Clara, CA",-0.07315236129687014,94.0,312.0,416.0
+0.18,contract,bottom,417.0,"El Centro, CA",-0.07683086897596246,205.0,346.0,417.0
+0.33,value,top,1.0,"Kahului-Wailuku, HI",0.3220323240246755,1.0,1.0,10.0
+0.33,value,top,2.0,"Urban Honolulu, HI",0.31005923365966975,2.0,2.0,1.0
+0.33,value,top,3.0,"Santa Cruz-Watsonville, CA",0.2896354876195265,3.0,3.0,11.0
+0.33,value,top,4.0,"Los Angeles-Long Beach-Anaheim, CA",0.27435759879964206,4.0,5.0,2.0
+0.33,value,top,5.0,"Santa Maria-Santa Barbara, CA",0.24696322198316145,5.0,8.0,7.0
+0.33,value,top,6.0,"San Luis Obispo-Paso Robles, CA",0.24136305090941668,6.0,4.0,17.0
+0.33,value,top,7.0,"San Diego-Chula Vista-Carlsbad, CA",0.2411230943246439,7.0,6.0,4.0
+0.33,value,top,8.0,"San Jose-Sunnyvale-Santa Clara, CA",0.2361477580198564,8.0,15.0,66.0
+0.33,value,top,9.0,"Napa, CA",0.23380614505395553,9.0,9.0,62.0
+0.33,value,top,10.0,"San Francisco-Oakland-Fremont, CA",0.2316692762503521,10.0,12.0,28.0
+0.33,value,top,11.0,"Oxnard-Thousand Oaks-Ventura, CA",0.22628740553170582,11.0,7.0,5.0
+0.33,value,top,12.0,"Salinas, CA",0.2024135377838674,12.0,14.0,12.0
+0.33,value,top,13.0,"Santa Rosa-Petaluma, CA",0.20121304582028604,13.0,13.0,61.0
+0.33,value,top,14.0,non-metro 15,0.19206707810112406,14.0,10.0,57.0
+0.33,value,top,15.0,"Bozeman, MT",0.18840257138670527,15.0,11.0,13.0
+0.33,value,bottom,403.0,"Elmira, NY",-0.1558483389863211,403.0,393.0,285.0
+0.33,value,bottom,404.0,"Sioux City, IA-NE-SD",-0.15719660169474528,404.0,412.0,389.0
+0.33,value,bottom,405.0,non-metro 38,-0.16112541897771404,405.0,411.0,414.0
+0.33,value,bottom,406.0,"Johnstown, PA",-0.16368890384482737,406.0,413.0,412.0
+0.33,value,bottom,407.0,"Kokomo, IN",-0.16398846874538542,407.0,410.0,398.0
+0.33,value,bottom,408.0,non-metro 20,-0.16477307686949247,408.0,403.0,396.0
+0.33,value,bottom,409.0,non-metro 54,-0.16477977710586306,409.0,409.0,397.0
+0.33,value,bottom,410.0,"Odessa, TX",-0.16601072478722398,410.0,405.0,334.0
+0.33,value,bottom,411.0,"Beaumont-Port Arthur, TX",-0.16685083617775823,411.0,406.0,378.0
+0.33,value,bottom,412.0,"Rockford, IL",-0.16874192594833412,412.0,408.0,355.0
+0.33,value,bottom,413.0,"Saginaw, MI",-0.16907541352084338,413.0,407.0,303.0
+0.33,value,bottom,414.0,"Peoria, IL",-0.17451241340613854,414.0,414.0,380.0
+0.33,value,bottom,415.0,non-metro 17,-0.17745038918572564,415.0,416.0,410.0
+0.33,value,bottom,416.0,"McAllen-Edinburg-Mission, TX",-0.18281056330051304,416.0,415.0,365.0
+0.33,value,bottom,417.0,"Decatur, IL",-0.2292828242749332,417.0,417.0,416.0
+0.33,pooled,top,1.0,"Kahului-Wailuku, HI",0.2489882143189505,1.0,1.0,10.0
+0.33,pooled,top,2.0,"Urban Honolulu, HI",0.24266694827681998,2.0,2.0,1.0
+0.33,pooled,top,3.0,"Santa Cruz-Watsonville, CA",0.19654403906419976,3.0,3.0,11.0
+0.33,pooled,top,4.0,"San Luis Obispo-Paso Robles, CA",0.1802378900617031,6.0,4.0,17.0
+0.33,pooled,top,5.0,"Los Angeles-Long Beach-Anaheim, CA",0.17996386794972358,4.0,5.0,2.0
+0.33,pooled,top,6.0,"San Diego-Chula Vista-Carlsbad, CA",0.17628807805161606,7.0,6.0,4.0
+0.33,pooled,top,7.0,"Oxnard-Thousand Oaks-Ventura, CA",0.1749887401913258,11.0,7.0,5.0
+0.33,pooled,top,8.0,"Santa Maria-Santa Barbara, CA",0.16584461182657856,5.0,8.0,7.0
+0.33,pooled,top,9.0,"Napa, CA",0.1632831053445677,9.0,9.0,62.0
+0.33,pooled,top,10.0,non-metro 15,0.16298335495820426,14.0,10.0,57.0
+0.33,pooled,top,11.0,"Bozeman, MT",0.15765796156898548,15.0,11.0,13.0
+0.33,pooled,top,12.0,"San Francisco-Oakland-Fremont, CA",0.13960715143425617,10.0,12.0,28.0
+0.33,pooled,top,13.0,"Santa Rosa-Petaluma, CA",0.13439458951871391,13.0,13.0,61.0
+0.33,pooled,top,14.0,"Salinas, CA",0.13342945628402403,12.0,14.0,12.0
+0.33,pooled,top,15.0,"San Jose-Sunnyvale-Santa Clara, CA",0.13309392236455955,8.0,15.0,66.0
+0.33,pooled,bottom,403.0,non-metro 20,-0.12776755347612498,408.0,403.0,396.0
+0.33,pooled,bottom,404.0,"Springfield, OH",-0.12784756697022712,396.0,404.0,394.0
+0.33,pooled,bottom,405.0,"Odessa, TX",-0.12912110757499862,410.0,405.0,334.0
+0.33,pooled,bottom,406.0,"Beaumont-Port Arthur, TX",-0.1346344444272583,411.0,406.0,378.0
+0.33,pooled,bottom,407.0,"Saginaw, MI",-0.13470594396941135,413.0,407.0,303.0
+0.33,pooled,bottom,408.0,"Rockford, IL",-0.1349835329213882,412.0,408.0,355.0
+0.33,pooled,bottom,409.0,non-metro 54,-0.13524726404616724,409.0,409.0,397.0
+0.33,pooled,bottom,410.0,"Kokomo, IN",-0.13835297393616086,407.0,410.0,398.0
+0.33,pooled,bottom,411.0,non-metro 38,-0.13918086800733392,405.0,411.0,414.0
+0.33,pooled,bottom,412.0,"Sioux City, IA-NE-SD",-0.1391924022424421,404.0,412.0,389.0
+0.33,pooled,bottom,413.0,"Johnstown, PA",-0.1448566040655499,406.0,413.0,412.0
+0.33,pooled,bottom,414.0,"Peoria, IL",-0.14590345770579136,414.0,414.0,380.0
+0.33,pooled,bottom,415.0,"McAllen-Edinburg-Mission, TX",-0.1481792281648443,416.0,415.0,365.0
+0.33,pooled,bottom,416.0,non-metro 17,-0.1509556948625435,415.0,416.0,410.0
+0.33,pooled,bottom,417.0,"Decatur, IL",-0.19462373694411383,417.0,417.0,416.0
+0.33,contract,top,1.0,"Urban Honolulu, HI",0.1537521035453936,2.0,2.0,1.0
+0.33,contract,top,2.0,"Los Angeles-Long Beach-Anaheim, CA",0.12471124383593021,4.0,5.0,2.0
+0.33,contract,top,3.0,"Miami-Fort Lauderdale-West Palm Beach, FL",0.12314525027750599,35.0,22.0,3.0
+0.33,contract,top,4.0,"San Diego-Chula Vista-Carlsbad, CA",0.12253385696181075,7.0,6.0,4.0
+0.33,contract,top,5.0,"Oxnard-Thousand Oaks-Ventura, CA",0.1171706199250867,11.0,7.0,5.0
+0.33,contract,top,6.0,"Asheville, NC",0.11144024415679384,36.0,26.0,6.0
+0.33,contract,top,7.0,"Santa Maria-Santa Barbara, CA",0.11025137235318046,5.0,8.0,7.0
+0.33,contract,top,8.0,"Naples-Marco Island, FL",0.10834109262687852,23.0,16.0,8.0
+0.33,contract,top,9.0,"North Port-Bradenton-Sarasota, FL",0.10525671834471301,40.0,29.0,9.0
+0.33,contract,top,10.0,"Kahului-Wailuku, HI",0.10097792877886533,1.0,1.0,10.0
+0.33,contract,top,11.0,"Santa Cruz-Watsonville, CA",0.09559758287002683,3.0,3.0,11.0
+0.33,contract,top,12.0,"Salinas, CA",0.09483664557951406,12.0,14.0,12.0
+0.33,contract,top,13.0,"Bozeman, MT",0.0932339192160605,15.0,11.0,13.0
+0.33,contract,top,14.0,"Burlington-South Burlington, VT",0.09057914531492942,72.0,45.0,14.0
+0.33,contract,top,15.0,"State College, PA",0.09023365913251508,102.0,67.0,15.0
+0.33,contract,bottom,403.0,non-metro 01,-0.12287588541698992,347.0,356.0,403.0
+0.33,contract,bottom,404.0,non-metro 39,-0.12309314185455664,371.0,384.0,404.0
+0.33,contract,bottom,405.0,"Parkersburg-Vienna, WV",-0.1259811598654228,385.0,395.0,405.0
+0.33,contract,bottom,406.0,"Monroe, MI",-0.12624899342718449,349.0,371.0,406.0
+0.33,contract,bottom,407.0,non-metro 19,-0.12733033756476567,397.0,402.0,407.0
+0.33,contract,bottom,408.0,non-metro 18,-0.129949493781713,384.0,396.0,408.0
+0.33,contract,bottom,409.0,"El Centro, CA",-0.1345630831729502,149.0,231.0,409.0
+0.33,contract,bottom,410.0,non-metro 17,-0.1347913336017984,415.0,416.0,410.0
+0.33,contract,bottom,411.0,"Florence-Muscle Shoals, AL",-0.13566577543530356,350.0,362.0,411.0
+0.33,contract,bottom,412.0,"Johnstown, PA",-0.13603019174960324,406.0,413.0,412.0
+0.33,contract,bottom,413.0,non-metro 05,-0.14463923870711398,392.0,388.0,413.0
+0.33,contract,bottom,414.0,non-metro 38,-0.14927150143036338,405.0,411.0,414.0
+0.33,contract,bottom,415.0,"Rocky Mount, NC",-0.15595273233130785,374.0,390.0,415.0
+0.33,contract,bottom,416.0,"Decatur, IL",-0.15862312223028616,417.0,417.0,416.0
+0.33,contract,bottom,417.0,non-metro 22,-0.16586801468593865,387.0,397.0,417.0

@@ -1,0 +1,11 @@
+panel,spec,beta,se,N,extra_stat,extra_lbl
+INSPIRE plot (35 LAs),Baseline controls (matched plot sample),0.354018925073664,0.0252022663163198,8449,35,LAs
+INSPIRE plot (35 LAs),+ Log cadastral plot area,0.344910594785635,0.0273973140057021,8449,35,LAs
+Verisk UKBuildings,Baseline controls (Verisk-matched houses),0.399500266311953,0.0137082178105962,26769,,""
+Verisk UKBuildings,"+ 15 Verisk structural, garden & water traits",0.394967279221641,0.0144036287072303,26769,,""
+EPC priced works,Baseline controls (EPC-cost-matched houses),0.399796791609604,0.0195146069523404,14692,0.0339541961711748,works_val_share
+EPC priced works,+ Log(1 + recommended works cost),0.399616743561164,0.019536103063298,14692,,""
+EPC priced works,+ Deciles of works share of sector price,0.403301147145132,0.0198858381400293,14692,,""
+EPC priced works,Fewest-works tercile (mean works 1.4% of price),0.496841666593268,0.0438603918732117,2548,0.00767589042621108,mean_ws
+Condition text & EPC defects,Baseline controls (dual-text house sample),0.419537323820847,0.0184178665901884,13786,0.0451924166088395,cond_val_share
+Condition text & EPC defects,+ 19 sale/rent condition flags & EPC defects,0.435671840382156,0.0185840591030323,13786,0.0721896693565428,rent_share_b_c

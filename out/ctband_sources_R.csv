@@ -1,0 +1,6 @@
+channel,total_rows,banded_rows,distinct_uprns,distinct_councils
+Council portal lookup scrape,12653627,12653627,5115101,170
+FOI disclosure,5135224,5135224,3338588,106
+Council open / FOI extract,2839405,2832019,1958323,173
+GOV.UK / VOA lookup scrape,1665044,1665044,682380,241
+Council GIS / map layer,567,567,551,2

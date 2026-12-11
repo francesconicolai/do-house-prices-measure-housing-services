@@ -1,0 +1,32 @@
+module,sample,spec,est,se,N,ci_lo,ci_hi,extra
+US AHS operating costs,2015-2023 same-unit pairs,Gross contract rent IV,0.482441277110286,0.0322906656435337,4171,,,
+US AHS operating costs,2015-2023 same-unit pairs,Cost elasticity: ins,0.29232746157355,0.0424038403599484,3873,,,0.0529807692307693
+US AHS operating costs,2015-2023 same-unit pairs,Cost elasticity: tax,0.724309617513799,0.0492739520985456,4067,,,0.150614035087719
+US AHS operating costs,2015-2023 same-unit pairs,Cost elasticity: hoa,0.537267329382615,0.166835611703728,1223,,,0
+US AHS operating costs,2015-2023 same-unit pairs,Cost elasticity: mnt,0.318121601693268,0.0705466205906747,3637,,,0.0314194577352472
+US AHS operating costs,2015-2023 same-unit pairs,Implied beta from all 4 measured costs alone,0.905739967823384,,4243,,,0.0942600321766156
+US AHS operating costs,2015-2023 same-unit pairs,Implied beta from non-tax running costs alone,0.946264616500545,,4243,,,0.0537353834994551
+US AHS operating costs,2015-2023 same-unit pairs,"Net rent IV (ex insurance, HOA & maintenance)",0.513597162246443,0.0357915877964804,4039,,,
+US AHS operating costs,2015-2023 same-unit pairs,Net rent IV (ex all 4 costs incl. property tax),0.514800032417887,0.0347883497082914,3845,,,
+US AHS same-household flips,Exact same household (strict),Baseline panel IV,0.511840323996889,0.0627611572526648,933,,,226.809753470504
+US AHS same-household flips,Exact same household (strict),Panel IV + residence-duration controls,0.504085802636995,0.0630402280954643,933,,,230.977335413227
+US AHS same-household flips,Exact same household (strict),Single-family homes only,0.48716755653406,0.0557167016079676,793,,,188.917056529441
+US AHS same-household flips,Same household (loose),Baseline panel IV,0.465083764625541,0.0442707264614434,1920,,,296.962946998103
+US AHS same-household flips,Different household (same unit),Baseline panel IV,0.431125203645059,0.0302638718426885,3033,,,608.683813668622
+US AHS same-household flips,Different household (same unit),Single-family homes only,0.44961282379007,0.0323548336111797,2622,,,564.142565144808
+Amsterdam 1900-1979,No ground lease,Forward IV (all properties),0.753877342781889,0.059756027199534,1481,,,74.0806767192064
+Amsterdam 1900-1979,No ground lease,Forward IV (residential dwellings only),0.752918273381698,0.103756885030149,512,,,38.7571845330439
+Amsterdam 1900-1979,No ground lease,Forward IV (public auctions only),0.743751720482094,0.0619663834979431,1447,,,75.7761075045689
+Amsterdam 1900-1979,No ground lease,Reverse IV (all properties),1.19287953876881,0.0609994606131448,2346,,,100.630656302631
+Amsterdam 1900-1979,Common sample (street x decade),Forward IV,0.882548273979188,0.0976556498810536,1329,0.737746084382524,1.12206246132479,
+Amsterdam 1900-1979,Common sample (street x decade),Reverse IV,1.17333030375284,0.164017604345531,1329,0.944234558688975,1.52847969607137,
+Amsterdam 1900-1979,Common sample (street x decade),Shared permanent variance (beta_f * beta_r),1.03552063438454,0.134348529143245,1329,0.879702058612073,1.36878344075751,772
+UK buyer finance,EHS 2013-14 (all owners),Gradient of ltv0 on log value,-0.209982362770759,0.0183015555463189,3495,,,0.517441973440739
+UK buyer finance,EHS 2013-14 (all owners),Gradient of cash on log value,0.0897341453382813,0.0143192620838862,6049,,,0.176685584126816
+UK buyer finance,EHS 2013-14 (all owners),Gradient of higher_rate on log value,0.159272864967621,0.0130642386834141,6049,,,0.0773224784689639
+UK buyer finance,WAS Round 7 (recent buyers),Gradient of ltv on log value,-0.141926132538027,0.0260766236313126,2374,,,0.446221410062895
+UK buyer finance,WAS Round 7 (recent buyers),Gradient of outright on log value,0.148221855128985,0.0330646073138443,2374,,,0.290193161853199
+UK buyer finance,WAS Round 7 (recent buyers),Gradient of higher_rate on log value,0.179860690577762,0.02327170646075,2374,,,0.112855926896356
+UK buyer finance calibration,"u = 5%, dLTV = -0.16",1.0% savings benchmark,0.17759851034342,,,,,-0.499
+UK buyer finance calibration,"u = 5%, dLTV = -0.16",2.5% gilt benchmark,0.112986394496,,,,,-0.3235
+UK buyer finance calibration,"u = 5%, dLTV = -0.16",4.5% portfolio benchmark,0.0305103763824468,,,,,-0.0895000000000001

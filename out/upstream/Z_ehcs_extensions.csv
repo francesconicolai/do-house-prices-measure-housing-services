@@ -1,0 +1,26 @@
+part,sample,estimator,estimate,se,N,ols_same_rows,mean
+A1 controls,"private lets, C1 (replication)",2SLS band dummies,0.5462620458316134,0.02608424577013678,6611.0,0.3896105379059469,
+A1 controls,"private lets, C2 (+ IMD decile, nature of area, appearance, repair cost per m2)",2SLS band dummies,0.6722605133472758,0.03591891341871308,6611.0,0.4291892722640023,
+A1 controls,"private lets, C2, price = value after repairs (valwith)",2SLS band dummies,0.6849212931465783,0.03644559453442351,6611.0,0.4385858187178958,
+A1 controls,"private lets, C2 + ln(valwith/valout)",2SLS band dummies,0.6864846244088079,0.036923223636923894,6611.0,0.43593927036723146,
+A1 controls,"private lets, houses, C2",2SLS band dummies,0.7636127655403198,0.0511067751175912,4216.0,0.4600651464350936,
+A1 controls,"private lets, flats, C2",2SLS band dummies,0.6111109781383463,0.05078614732913927,2395.0,0.41439251697021756,
+A2 social rent formula check,"social lets, C1",2SLS band dummies,0.2485964044154333,0.011344187987684823,15979.0,0.12699037275820327,
+A2 social rent formula check,"social lets, C2",2SLS band dummies,0.25707221157072446,0.01603672319980698,15979.0,0.10477520545710248,
+A3 first stage by tenure,"RF ln rent on band, private lets",OLS on ln band midpoint,0.26856417317706094,0.013542087102310595,6611.0,,
+A3 first stage by tenure,"FS ln value on band, private lets",OLS on ln band midpoint,0.5031508681963291,0.011035231364486075,6611.0,,
+A3 first stage by tenure,"FS ln value on band, owner-occupied",OLS on ln band midpoint,0.5213857914329151,0.004270996214201333,31496.0,,
+A3 first stage by tenure,RF private / FS private,ratio (delta-method SE),0.5337647019069981,0.029350294282543047,,,
+A3 first stage by tenure,RF private / FS owner-occupied,ratio (delta-method SE),0.5150968392118452,0.026313762194941786,,,
+A3 first stage by tenure,FS owner minus FS private,difference,0.01823492323658593,0.011832909191296082,,,
+B1 landlord rent,"landlord-reported gross rent, PLS 2010",OLS,0.4160479542384787,0.06516000786190398,344.0,,8.826987307075274
+B1 landlord rent,"landlord-reported gross rent, PLS 2010",2SLS band dummies,0.5765506085163047,0.1136301112225812,344.0,,
+B1 landlord rent,"landlord-reported rent, dwellings with both reports",OLS,0.4273032070865905,0.0641629170047916,340.0,,8.828201334690888
+B1 landlord rent,"landlord-reported rent, dwellings with both reports",2SLS band dummies,0.5477519507848704,0.10346575973846836,340.0,,
+B1 landlord rent,"tenant-reported rent, same dwellings",OLS,0.4629482947092526,0.05618593336456402,340.0,,8.852003085850495
+B1 landlord rent,"tenant-reported rent, same dwellings",2SLS band dummies,0.4847012845753046,0.09231935427858644,340.0,,
+B1 landlord rent,"landlord minus tenant ln rent, same dwellings",mean (SD),-0.023801751159607133,0.3696617501753623,348.0,,
+B2 landlord costs on ln value,repairs spend per GBP of value,OLS,-0.005694483265470866,0.002761732532472315,217.0,,0.01011597129011605
+B2 landlord costs on ln value,any arrears in 12 months,OLS,-0.14364844069512583,0.05523589155732532,354.0,,0.10277777777777777
+B2 landlord costs on ln value,any vacant period in 12 months,OLS,-0.3912889234243787,0.2199989511463964,110.0,,0.4251968503937008
+B2 landlord costs on ln value,outstanding mortgage,OLS,-0.20769825066383912,0.10316182385818637,239.0,,0.488

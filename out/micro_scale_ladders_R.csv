@@ -1,0 +1,58 @@
+slug,market,tier,stage_id,rung_label,admin_level,effects,units,clusters,beta_f,se_f,beta_r,se_r,product,se_prod,prod_lo,prod_hi,fig_pick
+gb_house,England & Wales (houses),1,1,Same house (standard lets),dwelling,Sector x quarter,5733,1481,0.418248815318394,0.0222709434727456,1.27938887281472,0.0757328548953285,0.535102880386291,0.0365215170116123,0.461262054172432,0.604967311345717,TRUE
+gb_house,England & Wales (houses),1,2,Postcode sectors within LA,sector,LA x year,2070,256,0.466,0.016,1.293,0.059,0.603,0.035,0.541,0.675,TRUE
+gb_house,England & Wales (houses),1,2,Postcode districts within LA,district,LA x year,1620,299,0.497,0.015,1.369,0.045,0.681,0.026,0.622,0.729,TRUE
+gb_house,England & Wales (houses),1,3,Local authorities within region,lad,Region x year,313,10,0.734,0.015,1.194,0.028,0.876,0.023,0.824,0.91,TRUE
+gb_house,England & Wales (houses),1,4,Local authorities nationally,lad,Year only,313,10,0.77,0.014,1.256,0.013,0.967,0.013,0.933,0.98,TRUE
+gb_house,England & Wales (houses),1,4,Regions nationally,region,Year only,10,10,0.824,0.019,1.2,0.026,0.989,0.003,0.981,0.992,TRUE
+gb_flat,England & Wales (flats),1,1,Same flat (standard lets),dwelling,Sector x quarter,1109,299,0.417816578796941,0.0681322894133826,1.13760637675864,0.142093023071136,0.475310804354877,0.11135314412538,0.285084401843311,0.734515925525894,TRUE
+gb_flat,England & Wales (flats),1,2,Postcode sectors within LA,sector,LA x year,62,21,0.732,0.095,1.021,0.168,0.747,0.092,0.547,0.886,TRUE
+gb_flat,England & Wales (flats),1,3,Local authorities within region,lad,Region x year,168,9,0.724,0.009,1.272,0.022,0.921,0.017,0.871,0.938,TRUE
+gb_flat,England & Wales (flats),1,4,Regions nationally,region,Year only,10,10,0.829,0.033,1.185,0.043,0.982,0.012,0.94,0.988,TRUE
+taiwan,Taiwan (MOI PLVR),1,1,Same flat,geo_township,Township x quarter,1292,55,0.5512,0.06702,0.841,0.07172,0.46356,0.070559970025395,0.31069,0.58728,TRUE
+taiwan,Taiwan (MOI PLVR),1,2,Roads within township,geo_road,Township x year,240,20,0.42406,0.0256611858160255,1.3268,0.304717333946396,0.56264,0.140941365340866,0.19036,0.74284,TRUE
+taiwan,Taiwan (MOI PLVR),1,3,Townships within county,geo_township,County x year,936,11,0.59833,0.0243295286934521,1.17052,0.0849020702995471,0.70036,0.0691568830188522,0.54346,0.81455,TRUE
+taiwan,Taiwan (MOI PLVR),1,4,Townships nationally,geo_township,Year only,1001,14,0.66574,0.042248225300646,1.37364,0.0552918323269248,0.91449,0.0528045417244171,0.74158,0.94857,TRUE
+taiwan,Taiwan (MOI PLVR),1,4,Counties nationally,geo_county,Year only,195,16,0.67458,0.0666721434836292,1.38578,0.113718926346652,0.93482,0.0512483906807969,0.7811,0.98199,TRUE
+korea_seoul,"South Korea, Seoul (RTMS)",1,1,Parcel-floor-area cell,geo_dong,Dong x quarter,100793,285,0.49157,0.01956,0.98603,0.04958,0.48471,0.0380211068100252,0.41271,0.56175,TRUE
+korea_seoul,"South Korea, Seoul (RTMS)",1,2,Legal neighbourhoods (dong),geo_dong,City x year,711,186,0.52398,0.0269341683910525,1.2889,0.0542765075476447,0.67535,0.044970214093339,0.57606,0.75234,TRUE
+korea_seoul,"South Korea, Seoul (RTMS)",1,3,Districts (gu),geo_gu,City x year,125,25,0.59557,0.0521871834415382,1.4526,0.108507095884166,0.86513,0.0333985728902878,0.78956,0.92048,TRUE
+sg_ura,"Singapore, private (URA)",1,1,Project-area cell,geo_town,Town x quarter,42689,26,0.6595,0.03343,0.81268,0.04086,0.53596,0.0317072152805826,0.47254,0.59683,TRUE
+sg_ura,"Singapore, private (URA)",1,3,Towns within region,geo_town,Region x year,82,5,0.8546,0.020612623659756,0.97864,0.0500009187786161,0.83634,0.0381052920304178,0.71928,0.86865,TRUE
+sg_ura,"Singapore, private (URA)",1,4,Towns nationally,geo_town,Year only,86,5,0.9089,0.0429650752076251,1.00631,0.0429880348131867,0.91464,0.0397940985728384,0.77619,0.93218,TRUE
+sg_ura,"Singapore, private (URA)",1,4,Regions nationally,geo_region,Year only,23,5,0.93878,0.0615342939723979,1.03587,0.0569576792637838,0.97246,0.0336715370897426,0.85688,0.98887,TRUE
+sg_hdb,"Singapore, public (HDB)",1,1,Block-type cell,geo_town,Town x quarter,81199,26,0.37234,0.01662,0.50495,0.05938,0.18802,0.0238065599001044,0.14366,0.23698,TRUE
+sg_hdb,"Singapore, public (HDB)",1,2,Streets within town,geo_street,Town x year,157,22,0.302902302428562,0.0442196968255468,1.12107248286238,0.187725528269263,0.339575436248319,0.0851419156114678,0.195823731356253,0.513404833380851,TRUE
+sg_hdb,"Singapore, public (HDB)",1,3,Streets nationally,geo_street,Year only,158,23,0.423399779002702,0.0418512105341221,1.63070571333298,0.117636228929331,0.690440438643627,0.0881160561464793,0.484321535001311,0.822364736362547,TRUE
+sg_hdb,"Singapore, public (HDB)",1,4,Towns nationally,geo_town,Year only,62,26,0.420281400741137,0.0334579609448004,1.93229962752358,0.111584999722962,0.812109594107189,0.0569753063914623,0.695855947577343,0.90186391137458,TRUE
+us_nyc_firstmover,New York City (FirstMover x DOF),1,2,Census tracts within borough,geo_tract,Borough x year,430,72,0.284307334334287,0.0407054172684472,1.19160744779437,0.12654556636815,0.338782737055302,0.0646691907783731,0.220632699212455,0.468999647677558,TRUE
+us_nyc_firstmover,New York City (FirstMover x DOF),1,3,DOF neighbourhoods within borough,geo_dof_neighbourhood,Borough x year,210,110,0.431151638358997,0.0413026772317464,1.39390736657405,0.112517533598234,0.600985444819076,0.0736507777473813,0.4490519198983,0.737405382121188,TRUE
+us_nyc_firstmover,New York City (FirstMover x DOF),1,3,ZIP codes citywide,geo_zip,Year only,220,119,0.485095511641211,0.0263062164511035,1.64869773025481,0.0758092470587462,0.799775868999661,0.0322281775798011,0.726394932139479,0.855385885457604,FALSE
+us_nyc_firstmover,New York City (FirstMover x DOF),1,4,Community districts citywide,geo_community_district,Year only,102,52,0.507891792765749,0.0371727152884259,1.68008149048371,0.0949640080329462,0.853299600194321,0.041992182457572,0.756652028222228,0.924430560497277,TRUE
+ae_dubai,Dubai (Ejari x DLD),1,1,Project-room-area cell,geo_area,DLD area x quarter,68008,50,0.67048,0.04116,1.1555,0.04072,0.77474,0.0446666370864689,0.67192,0.84701,TRUE
+ae_dubai,Dubai (Ejari x DLD),1,3,DLD areas across emirate,geo_area,Year only,316,47,0.89985,0.0592434355508062,0.98948,0.0310668973921422,0.89039,0.0433860013095879,0.76358,0.93365,TRUE
+us_ahs,United States (AHS),1,1,Same house (different-HH waves),dwelling,Metro x wave,3313,3313,0.474290578957496,0.0231121972732212,0.847164216317336,0.0424205022253514,0.401802006629222,0.0245234668068878,0.358441216794303,0.449581401535973,TRUE
+us_ahs,United States (AHS),1,3,Metros within Census region,geo_metro,Region x year,39,4,0.93395,0.190273904490911,0.68756,0.143382736732251,0.64214,0.109435684375769,0.34467,0.77365,TRUE
+us_ahs,United States (AHS),1,4,Metros nationally,geo_metro,Year only,39,4,0.9142,0.130627400309135,0.85316,0.137492322372056,0.77996,0.0870679264241922,0.51064,0.85194,TRUE
+us_ce,United States (CE survey),2,1,Same dwelling,geo_psu,PSU x wave,62866,20129,0.51053,0.00492,1.0414,0.01074,0.53167,0.00730880777044569,0.51745,0.5461,TRUE
+us_ce,United States (CE survey),2,3,States within Census region,geo_state,Region x year,399,4,0.68855,0.0120869567945451,1.22221,0.0812693504862435,0.84156,0.0455671638379409,0.74197,0.92059,TRUE
+us_ce,United States (CE survey),2,4,PSUs nationally,geo_psu,Year only,255,23,0.54931,0.0323832481110078,1.68412,0.0951012373034709,0.9251,0.0187835084166811,0.88439,0.95802,TRUE
+us_ce,United States (CE survey),2,4,Census regions nationally,geo_census_region,Year only,48,4,0.59481,0.044245710984506,1.6324,0.104042728136075,0.97097,0.0149696628261694,0.93551,0.99419,TRUE
+italy_shiw,Italy (SHIW),2,1,Same dwelling,geo_region_x_size,Region x size x wave,31501,9187,0.52501,0.01183,0.87695,0.02059,0.46041,0.0145206749840757,0.43238,0.4893,TRUE
+italy_shiw,Italy (SHIW),2,3,Regions within macro-area,geo_region,Macro-area x year,309,20,0.619849687238127,0.0800231162397501,1.09894564030672,0.104007780887662,0.681181111435826,0.0667520742905827,0.522852281991936,0.789675563995889,TRUE
+italy_shiw,Italy (SHIW),2,4,Region x city-size cells nationally,geo_region_x_size,Year only,943,79,0.906135147646751,0.032683434496527,0.882709527927976,0.0368774233897172,0.799854128418211,0.0328944640388721,0.730196876248263,0.85383567579336,FALSE
+italy_shiw,Italy (SHIW),2,4,Regions nationally,geo_region,Year only,309,20,0.883876673691142,0.0624739707048943,0.907361007282496,0.0690454174466941,0.801995228953897,0.0440013031136162,0.711007466302548,0.878444468969353,TRUE
+indonesia_ifls,Indonesia (IFLS),2,1,Same dwelling,geo_community_ea,Community EA x wave,18385,596,0.36963,0.03866,1.02879,0.12153,0.38028,0.0582689278480801,0.28352,0.51193,TRUE
+indonesia_ifls,Indonesia (IFLS),2,4,Kabupaten nationally,geo_kabupaten,Year only,81,13,0.62752,0.164122913756238,0.72345,0.10668818491023,0.45398,0.14240567796224,0.1462,0.70442,TRUE
+anz_nsw_flat,"Australia, NSW (flats)",3,2,Postcodes within district (flats),geo_postcode,District x year,1604,51,0.35521,0.0471768872945381,0.88901,0.116991945672823,0.31578,0.0642307720922447,0.20198,0.45376,TRUE
+anz_nsw_flat,"Australia, NSW (flats)",3,3,Postcodes statewide (flats),geo_postcode,Year only,1684,65,0.63849,0.0314393532156972,1.0859,0.0753202615785021,0.69334,0.033722558435435,0.62731,0.7595,TRUE
+anz_nsw_flat,"Australia, NSW (flats)",3,4,Postcode districts statewide (flats),geo_postcode_district,Year only,377,66,0.73067,0.0387532631207121,1.07509,0.0748202523907159,0.78554,0.0340873610571361,0.72152,0.85514,TRUE
+anz_nsw_house,"Australia, NSW (houses)",3,2,Postcodes within district (houses),geo_postcode,District x year,2600,74,0.40587,0.0132578966781871,1.97813,0.0673277677757773,0.80286,0.032781214607409,0.7283,0.8568,TRUE
+anz_nsw_house,"Australia, NSW (houses)",3,4,Postcodes statewide (houses),geo_postcode,Year only,2658,82,0.43318,0.0123548188594305,2.07929,0.0569398217927914,0.9007,0.0170947018742605,0.86366,0.93067,TRUE
+us_acs_flat,United States (ACS flats),3,3,PUMAs within state (flats),geo_puma,State x year,2044,34,0.56236,0.0490366153450285,1.26543,0.0686390163600737,0.71162,0.0859352525498195,0.46934,0.8062,TRUE
+us_acs_flat,United States (ACS flats),3,4,States nationally (flats),geo_state,Year only,249,50,0.55185,0.0322021223337996,1.56313,0.121300698316552,0.86261,0.0427507855557168,0.76074,0.92832,TRUE
+us_acs_house,United States (ACS houses),3,3,PUMAs within state (houses),geo_puma,State x year,1854,41,0.77376,0.0240820751668437,1.08196,0.0452559336292168,0.83717,0.016990108115591,0.79944,0.86604,TRUE
+us_acs_house,United States (ACS houses),3,4,States nationally (houses),geo_state,Year only,255,51,0.65358,0.038388460499011,1.43069,0.0852643218539636,0.93508,0.0251509723591008,0.87176,0.97035,TRUE
+us_sf_rentboard,San Francisco (Rent Board),3,2,Blocks within neighbourhood,blocks within neighbourhood,Neighbourhood,1021,34,0.367,0.039,0.407,0.086,0.149,0.041,0.091,0.25,TRUE
+us_sf_rentboard,San Francisco (Rent Board),3,3,Blocks citywide,"blocks, citywide",Citywide,1014,34,0.468,0.036,0.916,0.147,0.428,0.051,0.325,0.525,TRUE
+us_sf_rentboard,San Francisco (Rent Board),3,4,Neighbourhoods citywide,"neighbourhoods, citywide",Citywide,36,36,0.471,0.029,1.687,0.16,0.795,0.072,0.625,0.907,TRUE

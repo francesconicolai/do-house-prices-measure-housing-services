@@ -1,0 +1,2 @@
+dataset,tier,estimator,N,beta_f,se_cluster,first_stage_F
+italy_shiw,2,"R fixest panel IV (lag wave, C1, sep 1/99 trim)",20374,0.580841783502417,0.0181114326940144,8229.79925670338

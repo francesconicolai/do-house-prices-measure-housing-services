@@ -1,0 +1,17 @@
+panel,ptype,spec,est,se,N,extra
+MSOA clientele segmentation,house,Quintile 1 of owner-renter professional gap,0.429706770829515,0.0343806074616939,5497,0.0413891512906003
+MSOA clientele segmentation,house,Quintile 3 of owner-renter professional gap,0.404413171401758,0.0289970971845092,5340,0.119625689781954
+MSOA clientele segmentation,house,Quintile 5 of owner-renter professional gap,0.416828012561288,0.0388446332919577,5523,0.200570638113782
+MSOA clientele segmentation,flat,Quintile 1 of owner-renter professional gap,0.601856437103698,0.0733906533405095,1091,0.0216004711938896
+MSOA clientele segmentation,flat,Quintile 3 of owner-renter professional gap,0.4079050414565,0.0971976479832871,772,0.121424771130678
+MSOA clientele segmentation,flat,Quintile 5 of owner-renter professional gap,0.343003999283314,0.0693082759325432,1048,0.22793462309399
+MSOA clientele segmentation (long-lease >=100y),flat,Quintile 1 of owner-renter professional gap (>=100y lease),0.940270184633626,0.13212907282608,562,0.0189883380000432
+MSOA clientele segmentation (long-lease >=100y),flat,Quintile 5 of owner-renter professional gap (>=100y lease),0.642002818770842,0.312360166901761,279,0.225811464805187
+Buyer-type pass-through,house,Owner-occupier price pass-through (ref gap 0-3y),0.509795315512703,0.00495123772911061,693351,
+Buyer-type pass-through,house,Buy-to-let landlord price pass-through (ref gap 0-3y),0.510063302806129,0.0104032408097523,30076,1.00052567625726
+Buyer-type pass-through,house,Difference: landlord minus owner slope (z0 x L),0.000267987293425424,0.00920577941959089,723427,
+Buyer-type pass-through,house,Landlord buyer level shift (log points),-0.0537307795389668,0.00133473726515345,723427,
+Buyer-type pass-through,house,Rent response on landlord purchases (z0 -> log rent),0.143420048801954,0.010088118842199,24214,0.28132869102125
+Landlord yield sorting,house,Landlord buyer share in lowest vs highest residual-yield decile,0.0414181577203446,0.102008697452889,241445,0.109146009655429
+Help to Buy London boundary (5 km),all,ln sale price: new build x London x post,0.0612701548959617,0.0282046931790128,351104,
+Help to Buy London boundary (5 km),all,ln asking rent: built 2012+ x London x post,0.016043338288632,0.020614211517434,83994,

@@ -1,0 +1,51 @@
+test,ptype,coef,se,N,note
+"F levels IV dR/dP, all",house,0.03487448431171146,0.0030920034325463024,34990,implied elasticity at medians 0.639; implied R - uP at medians GBP 3139
+"F log IV, all",house,0.40803580820009994,0.012120630143839461,34990,
+"F levels IV dR/dP, excluding the top 1 percent of prices",house,0.026472473650932315,0.0013517361248444357,34680,implied elasticity at medians 0.480; implied R - uP at medians GBP 4515
+"F log IV, excluding the top 1 percent of prices",house,0.3941990994144925,0.01193880241975307,34680,
+"F levels IV dR/dP, excluding the top 5 percent of prices",house,0.02441486385366583,0.0009956989570453316,33553,implied elasticity at medians 0.443; implied R - uP at medians GBP 4689
+"F log IV, excluding the top 5 percent of prices",house,0.3747630826114747,0.011223447074148738,33553,
+F log IV weighted by price,house,0.4910473566561277,0.0201430422237656,34990,
+F log IV weighted by price squared,house,0.6401406929618318,0.04467592535980173,34990,
+F log IV by national quintile of the previous-sale price: 1,house,0.3261028707030825,0.05830295233505127,3497,median price GBP 90000
+F log IV by national quintile of the previous-sale price: 2,house,0.3282258997824368,0.06474391019244463,3134,median price GBP 111000
+F log IV by national quintile of the previous-sale price: 3,house,0.3833205719796964,0.08076148123344146,3021,median price GBP 141000
+F log IV by national quintile of the previous-sale price: 4,house,0.4501221328356496,0.07483407624515333,3117,median price GBP 195000
+F log IV by national quintile of the previous-sale price: 5,house,0.5820331449905819,0.03994703608236189,2937,median price GBP 335000
+F log IV by sector price tier: 1,house,0.3491590286844778,0.024076332577420007,6996,median price GBP 80000
+F levels IV by sector price tier: 1,house,0.026249228727853124,0.0018106158029523522,6996,implied elasticity at medians 0.334
+F log IV by sector price tier: 2,house,0.40355175358587836,0.026800879477180732,8437,median price GBP 121000
+F levels IV by sector price tier: 2,house,0.028060027804226603,0.0028027863908161987,8437,implied elasticity at medians 0.453
+F log IV by sector price tier: 3,house,0.4092865949021357,0.030092617027834567,8935,median price GBP 160000
+F levels IV by sector price tier: 3,house,0.025670811153179582,0.0050734230935806065,8935,implied elasticity at medians 0.473
+F log IV by sector price tier: 4,house,0.40333164125843696,0.025592681064757945,7138,median price GBP 227000
+F levels IV by sector price tier: 4,house,0.02399450013924484,0.004012099446836959,7138,implied elasticity at medians 0.492
+F log IV by sector price tier: 5,house,0.5236566571729282,0.03715649539634985,3480,median price GBP 380000
+F levels IV by sector price tier: 5,house,0.03762732078711928,0.005033963962251984,3480,implied elasticity at medians 0.821
+G excluding pairs whose sale listing mentions shared ownership or a part share,house,0.408255896772868,0.012125930584324917,34978,flagged 19
+G excluding pairs flagged at the sale or the letting,house,0.4082195262834985,0.012128558482075598,34973,flagged 27
+"F levels IV dR/dP, all",flat,0.027747713257440073,0.0049754302437465675,5584,implied elasticity at medians 0.504; implied R - uP at medians GBP 5644
+"F log IV, all",flat,0.4682763776957758,0.03008187317637555,5584,
+"F levels IV dR/dP, excluding the top 1 percent of prices",flat,0.03345594794290152,0.0048599191863263145,5502,implied elasticity at medians 0.602; implied R - uP at medians GBP 4530
+"F log IV, excluding the top 1 percent of prices",flat,0.4491946615361292,0.030391603903430053,5502,
+"F levels IV dR/dP, excluding the top 5 percent of prices",flat,0.03709204272572054,0.00633840096028796,5122,implied elasticity at medians 0.672; implied R - uP at medians GBP 3546
+"F log IV, excluding the top 5 percent of prices",flat,0.4250837677919275,0.029964280962679446,5122,
+F log IV weighted by price,flat,0.5374451401145077,0.05071248295729975,5584,
+F log IV weighted by price squared,flat,0.5854105776140427,0.08386812593864335,5584,
+F log IV by national quintile of the previous-sale price: 1,flat,0.2860132985412268,0.11945504044566016,372,median price GBP 103000
+F log IV by national quintile of the previous-sale price: 2,flat,0.5809966922839473,0.2696680886266897,350,median price GBP 135500
+F log IV by national quintile of the previous-sale price: 3,flat,0.4249083895224753,0.2381633186619475,432,median price GBP 190000
+F log IV by national quintile of the previous-sale price: 4,flat,0.43404813342806825,0.11724806220059376,548,median price GBP 280000
+F log IV by national quintile of the previous-sale price: 5,flat,0.6895909077825493,0.13063208657039674,824,median price GBP 500000
+F log IV by sector price tier: 1,flat,0.45646859967246656,0.0796914601659525,471,median price GBP 97500
+F levels IV by sector price tier: 1,flat,0.03452905454657086,0.005574205582143997,471,implied elasticity at medians 0.480
+F log IV by sector price tier: 2,flat,0.37861716667600315,0.048285998232270574,768,median price GBP 135000
+F levels IV by sector price tier: 2,flat,0.025256835643020753,0.0029598431645930967,768,implied elasticity at medians 0.410
+F log IV by sector price tier: 3,flat,0.432125894782779,0.057029303423879914,1075,median price GBP 183000
+F levels IV by sector price tier: 3,flat,0.030472967261453723,0.004444065672887107,1075,implied elasticity at medians 0.531
+F log IV by sector price tier: 4,flat,0.44755964274151483,0.0730768639757184,1256,median price GBP 250000
+F levels IV by sector price tier: 4,flat,0.02609040174200897,0.002617808091467312,1256,implied elasticity at medians 0.494
+F log IV by sector price tier: 5,flat,0.48976642805877696,0.055905287771221855,1997,median price GBP 436000
+F levels IV by sector price tier: 5,flat,0.022939426317781828,0.007355081173648421,1997,implied elasticity at medians 0.493
+G excluding pairs whose sale listing mentions shared ownership or a part share,flat,0.47144924708516706,0.03038656230615456,5573,flagged 18
+G excluding pairs flagged at the sale or the letting,flat,0.47144924708516706,0.03038656230615456,5573,flagged 18

@@ -1,0 +1,31 @@
+ptype,panel,spec,stat1,stat2,stat3,N
+house,DKVN yield gap,"National predicted-rent deciles (Costs A, scale 0.42)",3.380914211746,1.87210457113695,0.446272678368215,119742
+house,DKVN yield gap,"National predicted-rent deciles (Costs B, fixed)",3.380914211746,0.799232910577889,0.763604498510732,119742
+house,DKVN yield gap,"Within-sector-quarter predicted-rent deciles (Costs A, scale 0.42)",0.473416348948793,0.186022715098511,0.607063179141217,119742
+house,DKVN yield gap,"Within-sector-quarter predicted-rent deciles (Costs B, fixed)",0.473416348948793,-0.012363015805146,1.02611446738711,119742
+house,DKVN net-rent IV,IV: Log gross rent,0.416895175977291,0.0117571067936104,,34210
+house,DKVN net-rent IV,"IV: Log net rent (Costs A, scale 0.42)",0.415905657670588,0.0146433621594358,,34210
+house,DKVN net-rent IV,"IV: Log net rent (Costs B, fixed)",0.538570530210791,0.0146717941769391,,34210
+flat,DKVN yield gap,"National predicted-rent deciles (Costs A, scale 0.42)",2.864028914977,1.25867779175091,0.560521967788507,24081
+flat,DKVN yield gap,"National predicted-rent deciles (Costs B, fixed)",2.864028914977,-0.0119906259508522,1.00418662880397,24081
+flat,DKVN yield gap,"Within-sector-quarter predicted-rent deciles (Costs A, scale 0.42)",0.460444376854059,0.166468901401515,0.638460344463542,24081
+flat,DKVN yield gap,"Within-sector-quarter predicted-rent deciles (Costs B, fixed)",0.460444376854059,-0.0307993970381615,1.06689059218965,24081
+flat,DKVN net-rent IV,IV: Log gross rent,0.493630895394035,0.0297914586623161,,5445
+flat,DKVN net-rent IV,"IV: Log net rent (Costs A, scale 0.42)",0.505928679209197,0.0361539970067106,,5445
+flat,DKVN net-rent IV,"IV: Log net rent (Costs B, fixed)",0.600522634209271,0.0347030138772607,,5445
+house,Corporate landlords (CCOD/OCOD),A1 sorting: private company (UK or overseas) owner at letting on instrumented ln price,-0.0368623380271654,0.0143372974773201,,34990
+house,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta non-company,0.405168535903407,0.0118679420193956,1062,34778
+house,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: company minus non-company,0.0561038394716426,0.0584841989614512,1062,34778
+house,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta company,0.461272375375049,0.0601136150574963,1062,34778
+house,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta non-company (standard lets),0.412685844580713,0.0104356897053858,960,29909
+house,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: company minus non-company (standard lets),0.0222708430054359,0.0383477544379269,960,29909
+house,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta company (standard lets),0.434956687586149,0.038506891142891,960,29909
+house,Corporate landlords (CCOD/OCOD),"A3 rent level: company-let x after April 2017 (log points), instrumented ln price held fixed",-0.00796230444659263,0.0135668574952671,,34303
+flat,Corporate landlords (CCOD/OCOD),A1 sorting: private company (UK or overseas) owner at letting on instrumented ln price,0.115376506133768,0.0611861889795518,,5584
+flat,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta non-company,0.455366420945799,0.0312427606374896,607,5363
+flat,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: company minus non-company,0.184607230658424,0.0821307618019493,607,5363
+flat,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta company,0.639973651604223,0.0819795372511837,607,5363
+flat,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta non-company (standard lets),0.45598557687049,0.0314959248073726,550,4557
+flat,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: company minus non-company (standard lets),0.183081346599425,0.0952672403536621,550,4557
+flat,Corporate landlords (CCOD/OCOD),A2 pooled interacted 2SLS: beta company (standard lets),0.639066923469915,0.094639257711265,550,4557
+flat,Corporate landlords (CCOD/OCOD),"A3 rent level: company-let x after April 2017 (log points), instrumented ln price held fixed",0.0023157875371194,0.0191092110703011,,5288

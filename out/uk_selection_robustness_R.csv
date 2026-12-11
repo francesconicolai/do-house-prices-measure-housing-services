@@ -1,0 +1,14 @@
+category,ptype,spec,estimate,se,N
+Reweighting (R direct),house,Reweighted to unlinked Zoopla rentals (London x beds x year),0.426961991851871,0.0162519929261314,34990
+Reweighting (R direct),flat,Reweighted to unlinked Zoopla rentals (London x beds x year),0.472949193461312,0.0386052469646192,5584
+Reweighting (R direct),house,Reweighted to HMLR 2009-21 sales universe (price decile x year),0.448868756763762,0.0162541784664453,34990
+Reweighting (R direct),flat,Reweighted to HMLR 2009-21 sales universe (price decile x year),0.4463668812826,0.0336784375234407,5584
+Reweighting (R direct),house,Value-weighted (pound-weighted) baseline IV,0.467207509164516,0.0173042612633138,34990
+Reweighting (R direct),flat,Value-weighted (pound-weighted) baseline IV,0.537245025775262,0.0467555655179009,5584
+All records (no UPRN link),house,All Zoopla listings: unit-postcode split-half IV (type + beds),0.358153974200313,0.00570415518661168,1034834
+All records (no UPRN link),house,Unlinked Zoopla listings only: unit-postcode split-half IV,0.323580233958478,0.0112404317549347,180419
+All records (no UPRN link),flat,All Zoopla listings: unit-postcode split-half IV (type + beds),0.371871892934561,0.0104889734424829,1082096
+Two-sample IV (full let stock),house,All UPRN-linked lets over ever-let sales (previous-sale TS2SLS),0.442431726458347,0.00702591892440419,465758
+Two-sample IV (full let stock),house,Never-sold rentals over ever-let sales (neighbour-price TS2SLS),0.41203589857374,0.0480167191551414,447099
+2016 BTL surcharge shock,house,2016 BTL surcharge DiD: log P x Post x Landlord exposure (all pairs),-0.0471094222131338,0.0237816181649224,34446
+2016 BTL surcharge shock,house,2016 BTL surcharge DiD: log P x Post x Landlord exposure (bought-then-let),-0.0763240191962577,0.0287693797455022,18298

@@ -1,0 +1,27 @@
+panel,spec,ptype,beta,se,ci_lo,ci_hi,N,F_stat,note
+A_Main,"IV: previous sale (C2, primary)",house,0.408,0.0121,0.3838,0.4344,34990,13141.6,FS=0.407; clusters=4248
+A_Main,IV: next sale (C2),house,0.3935,0.0171,0.3605,0.4286,7346,5049.7,FS=0.620; clusters=2066
+B_Controls,"IV: previous sale (C0, no controls)",house,0.6307,0.0076,,,34990,50811.1,Postcode sector x quarter FE
+B_Controls,"IV: previous sale (FTA, floor area + type)",house,0.494,0.0126,,,34990,14221.3,Log floor area + built form
+C_AltIV,Common sample: previous sale IV,house,0.4739,0.0318,,,3996,,Both prev and next sale observed
+C_AltIV,Common sample: next sale IV,house,0.3899,0.0232,,,3996,,Sargan p=4.624e-06
+A_Main,"IV: previous sale (C2, primary)",flat,0.4683,0.0301,0.4139,0.5269,5584,1567.6,FS=0.389; clusters=905
+A_Main,IV: next sale (C2),flat,0.4749,0.058,0.376,0.5965,1285,456.4,FS=0.524; clusters=358
+B_Controls,"IV: previous sale (C0, no controls)",flat,0.6846,0.0161,,,5584,7076.6,Postcode sector x quarter FE
+B_Controls,"IV: previous sale (FTA, floor area + type)",flat,0.5849,0.0287,,,5584,1901.7,Log floor area + built form
+C_AltIV,Common sample: previous sale IV,flat,0.4823,0.0913,,,816,,Both prev and next sale observed
+C_AltIV,Common sample: next sale IV,flat,0.5394,0.083,,,816,,Sargan p=0.2984
+C_AltIV,OLS on VOA-band sample,house,0.2727,,,,29340,,Attenuated OLS benchmark
+C_AltIV,IV: VOA council tax band (21.2M dataset),house,0.3824,0.0158,,,29340,1448.9,Unrelated to post-1991 sale noise
+C_AltIV,IV: VOA council tax band (21.2M dataset),flat,0.463,0.0566,,,2850,64.1,Unrelated to post-1991 sale noise
+C_AltIV,IV: nearest-neighbour sale price,house,0.3972,0.008,,,55114,,Spatial instrument (within sector)
+D_StdLets,Standard lets: both-way IV (inst trim),house,0.4182,0.0223,0.3765,0.463,5733,510.5,beta_r=1.279 (0.076); prod=0.535 (0.037)
+D_StdLets,Standard lets: both-way IV (inst trim),flat,0.4178,0.0681,0.2927,0.5632,1109,64.6,beta_r=1.138 (0.142); prod=0.475 (0.111)
+E_PaidRent,"EHCS/EHS paid rent on VOA value (C1, all)",pooled,0.5426,0.0259,,,6641,2570.5,OLS=0.389; agreed tenant rents 2002-09
+E_PaidRent,"EHCS/EHS paid rent on VOA value (C1, common N)",pooled,0.5463,0.0261,,,6611,,"Common N=6,611 controls check"
+E_PaidRent,"EHCS/EHS paid rent on VOA value (C2, +area/repairs)",pooled,0.6723,0.0359,,,6611,,"Common N=6,611 controls check"
+F_Quintiles,Previous-sale price quintile 1,house,0.3261,0.0583,,,3497,,median price GBP 90000
+F_Quintiles,Previous-sale price quintile 2,house,0.3282,0.0647,,,3134,,median price GBP 111000
+F_Quintiles,Previous-sale price quintile 3,house,0.3833,0.0808,,,3021,,median price GBP 141000
+F_Quintiles,Previous-sale price quintile 4,house,0.4501,0.0748,,,3117,,median price GBP 195000
+F_Quintiles,Previous-sale price quintile 5,house,0.582,0.0399,,,2937,,median price GBP 335000
