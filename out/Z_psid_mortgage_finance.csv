@@ -1,0 +1,14 @@
+outcome,mean,ols_coef,ols_se,ols_N,iv_coef,iv_se,iv_N
+log(Rent) [headline beta],9.7458,0.5398,0.0062,17822,0.5719,0.0084,9567
+log(Rent/Price yield),-2.5357,-0.4602,0.0062,17822,-0.4281,0.009,9567
+Outright owner (no mortgage),0.3466,-0.1538,0.0065,17773,-0.1494,0.0095,9546
+LTV (all owners),0.361,0.0698,0.0047,17256,0.0603,0.0058,9338
+LTV (mortgaged owners only),0.5639,-0.0465,0.0059,11046,-0.0334,0.0073,5706
+Mortgage interest rate (pp),4.1726,-0.8667,0.043,9989,-0.9012,0.0603,5082
+"Property tax rate (tax/P, pp)",1.2077,-0.3372,0.0211,16437,-0.2361,0.0237,9049
+"Insurance rate (ins/P, pp)",1.0059,-0.5519,0.0218,17038,-0.5344,0.0277,9205
+log(Family income),11.3158,0.564,0.0119,17706,0.6192,0.017,9509
+asinh(Non-housing wealth / $100k),0.9089,0.6432,0.0182,17822,0.8124,0.0262,9567
+Reference person age (years),51.8009,0.0111,0.237,17821,0.0296,0.3178,9567
+Common-sample IV: rooms only,,,,8608,0.5537,0.0095,8608
+"Common-sample IV: +finance, tax/ins, inc, wealth, age",,,,8608,0.5455,0.0121,8608

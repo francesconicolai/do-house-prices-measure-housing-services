@@ -1,0 +1,14 @@
+level,fe,estimator,component,beta,se,fs_t,N
+Urban district,National,Split-half IV,Total value,0.2131,0.0539,28.1,217
+Urban district,National,Split-half IV,Structure,0.2053,0.0523,29.5,217
+Urban district,National,Split-half IV,Homestead land,0.1048,0.049,32.9,217
+Urban district,State FE,Split-half IV,Total value,0.1326,0.0633,24.9,217
+Urban district,State FE,Split-half IV,Structure,0.1345,0.0597,25.5,217
+Urban district,State FE,Split-half IV,Homestead land,0.072,0.0555,29.8,217
+Urban district,National,OLS horse race,Horse race: Structure,0.2076,0.0605,,217
+Urban district,National,OLS horse race,Horse race: Homestead land,-0.0017,0.0579,,217
+Urban district,State FE,OLS horse race,Horse race: Structure,0.1328,0.0722,,217
+Urban district,State FE,OLS horse race,Horse race: Homestead land,-0.0048,0.0708,,217
+Urban state,National,OLS,Total value,0.5126,0.153,,36
+Urban state,National,OLS,Structure,0.3628,0.1432,,36
+Urban state,National,OLS,Homestead land,0.1921,0.1864,,36

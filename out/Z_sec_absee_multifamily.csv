@@ -1,0 +1,7 @@
+outcome,fe,estimator,beta,se,fs_F,N
+Gross revenue per unit,State x Year,OLS,0.7078,0.0101,,2378
+Gross revenue per unit,ZIP3 x Year,OLS,0.716,0.0162,,1794
+NOI per unit,State x Year,OLS,0.8563,0.0083,,2378
+NOI per unit,ZIP3 x Year,OLS,0.8863,0.015,,1794
+Gross revenue per unit,State x Year,IV (recent valuation),0.8584,0.1156,67.3,96
+NOI per unit,State x Year,IV (recent valuation),0.8813,0.1212,67.3,96

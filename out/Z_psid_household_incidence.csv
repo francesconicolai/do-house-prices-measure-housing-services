@@ -1,0 +1,21 @@
+ranking,decile,N,share_value_prop_pct,share_owner_re_pct,share_hedonic_pct,diff_re_minus_val_pp,diff_hed_minus_val_pp
+Income decile (fam_inc),1,1542,4.976,6.063,8.735,1.087,3.758
+Income decile (fam_inc),2,1543,5.949,6.99,8.855,1.04,2.906
+Income decile (fam_inc),3,1697,6.881,7.667,9.201,0.785,2.32
+Income decile (fam_inc),4,1814,7.477,8.069,9.468,0.592,1.991
+Income decile (fam_inc),5,1794,8.116,8.732,9.63,0.616,1.514
+Income decile (fam_inc),6,1894,9.386,9.588,10.037,0.202,0.651
+Income decile (fam_inc),7,1955,9.843,9.965,10.231,0.121,0.388
+Income decile (fam_inc),8,1951,11.769,11.466,10.58,-0.304,-1.189
+Income decile (fam_inc),9,1819,14.108,13.189,11.154,-0.919,-2.955
+Income decile (fam_inc),10,1680,21.494,18.273,12.11,-3.222,-9.384
+Net worth decile (WEALTH2),1,2449,4.464,6.511,8.467,2.047,4.004
+Net worth decile (WEALTH2),2,2211,4.181,6.12,8.529,1.939,4.348
+Net worth decile (WEALTH2),3,2111,5.28,7.042,8.924,1.762,3.645
+Net worth decile (WEALTH2),4,1895,6.289,7.606,9.21,1.316,2.921
+Net worth decile (WEALTH2),5,1835,7.906,8.789,9.95,0.883,2.044
+Net worth decile (WEALTH2),6,1715,9.397,9.911,10.109,0.514,0.712
+Net worth decile (WEALTH2),7,1495,10.77,10.673,10.396,-0.097,-0.373
+Net worth decile (WEALTH2),8,1410,12.583,11.728,10.978,-0.855,-1.605
+Net worth decile (WEALTH2),9,1334,14.809,13.232,11.264,-1.577,-3.545
+Net worth decile (WEALTH2),10,1234,24.322,18.388,12.172,-5.934,-12.149
