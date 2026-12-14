@@ -192,7 +192,7 @@ pB <- ggplot() +
     expand = c(0, 0)
   ) +
   labs(
-    title = "B. Global microdata (17 series)",
+    title = sprintf("B. Global microdata (%d series)", uniqueN(pb_all$slug)),
     x = "Spatial comparison unit",
     y = NULL
   ) +

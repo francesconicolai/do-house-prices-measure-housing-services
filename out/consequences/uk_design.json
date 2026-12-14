@@ -1,0 +1,19 @@
+{
+  "train": 68412,
+  "calibration": 28478,
+  "test": 16931,
+  "first_train": 2015,
+  "last_train": 2018,
+  "cal_year": 2019,
+  "test_years": 2020,
+  "price_coefficient": 0.209772663445286,
+  "calibration_factors": {
+    "traits": 1.04546770419898,
+    "estimated": 1.04579700632275,
+    "proportional": 1.01838062551241,
+    "floor_one": 0.942821595857683
+  },
+  "forecast_sha256": "7f73a8eab9883d0478852ec8b1d1a3fddfc3bcb17749aecc8c28e860eb338052",
+  "mae_diff_ci": [-120.547447508838, -79.0933624922744],
+  "level_ratio_diff_ci": [-0.004530600642607, -0.00120231754744352]
+}

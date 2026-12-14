@@ -2,7 +2,7 @@
 # Builds Figure 2 (Section 4.3): Rent-to-value elasticity across global markets
 # and rent measures under the standardized engine:
 #   Panel A: Microdata estimates (unit-level, building-cell, and same-dwelling surveys; 95% CIs)
-#   Panel B: All 39 open-publication standardized datasets grouped by rent measure
+#   Panel B: All 45 open-publication standardized datasets grouped by rent measure
 #            (individual datasets + median & interquartile range)
 
 source("code/00_config.R")
@@ -30,13 +30,14 @@ g_std[, concept_grp := fcase(
 
 # ------------------------------------------------------------------
 # 1. Panel A: Microdata estimates (Tiers 1-2) with plain market labels
+#    Matches all 15 rows of Table 4 Panels A and B
 # ------------------------------------------------------------------
 pa_spec <- data.table(
   slug = c(
     "ae_dubai", "sg_ura", "taiwan", "korea_seoul", "sg_hdb",
     "us_nyc_firstmover", "gb_zoopla_lr",
     "gb_mvs2024", "us_ahs",
-    "es_bde_eff", "us_scf_hist", "italy_shiw", "us_ce"
+    "gb_was", "es_bde_eff", "us_scf_hist", "us_psid", "italy_shiw", "us_ce"
   ),
   lbl = c(
     "Dubai",
@@ -48,24 +49,26 @@ pa_spec <- data.table(
     "England & Wales",
     "England (surveyor)",
     "United States (paid)",
+    "Great Britain (landlords)",
     "Spain (landlords)",
     "United States (landlords)",
+    "United States (PSID)",
     "Italy (owners)",
-    "United States (owners)"
+    "United States (CE)"
   ),
   grp_short = c(
     rep("Contract", 5),
     rep("Asking", 2),
     rep("Paid", 2),
-    rep("Survey", 4)
+    rep("Survey", 6)
   )
 )
 
 pa <- merge(pa_spec, g_std, by = "slug", sort = FALSE)
-y_pos <- c(15.5, 14.5, 13.5, 12.5, 11.5,
-           9.8,  8.8,
-           7.1,  6.1,
-           4.4,  3.4,  2.4,  1.4)
+y_pos <- c(16.7, 15.7, 14.7, 13.7, 12.7,
+           11.2, 10.2,
+           8.7,  7.7,
+           6.2,  5.2,  4.2,  3.2,  2.2,  1.2)
 pa[, y := y_pos]
 pa[, `:=`(
   ci_lo = fifelse(is.finite(beta_f_lo), beta_f_lo, beta_f - 1.96 * beta_f_se),
@@ -73,9 +76,16 @@ pa[, `:=`(
 )]
 
 # ------------------------------------------------------------------
-# 2. Panel B: All 39 open-publication datasets by rent measure
+# 2. Panel B: All 45 open-publication datasets by rent measure
+#    Excludes: iceland_hms, slovenia_gurs_etn (non-core Tier 1),
+#              us_sec_absee (commercial CMBS, Section 6.4),
+#              ca_cma_statcan_crea (CREA consent blocker),
+#              bg_sofiaplan (licence confirmation pending)
 # ------------------------------------------------------------------
-pb <- copy(g_std[concept_grp != "Other" & !slug %in% c("iceland_hms", "slovenia_gurs_etn")])
+pb <- copy(g_std[concept_grp != "Other" & !slug %in% c(
+  "iceland_hms", "slovenia_gurs_etn", "us_sec_absee",
+  "ca_cma_statcan_crea", "bg_sofiaplan"
+)])
 concept_levels <- c(
   "Owner equivalence",
   "Landlord receipts",
@@ -115,29 +125,29 @@ REF   <- "#4A5568"
 
 pA <- ggplot(pa, aes(x = beta_f, y = y)) +
   # Alternating subtle group bands for immediate visual separation
-  annotate("rect", xmin = 0.15, xmax = 1.05, ymin = 10.65, ymax = 16.25, fill = "#F4F6F9", alpha = 1) +
-  annotate("rect", xmin = 0.15, xmax = 1.05, ymin = 5.25,  ymax = 7.95,  fill = "#F4F6F9", alpha = 1) +
-  geom_hline(yintercept = c(10.65, 7.95, 5.25), colour = "#CBD5E1", linewidth = lw(0.55)) +
+  annotate("rect", xmin = 0.10, xmax = 1.05, ymin = 11.95, ymax = 17.45, fill = "#F4F6F9", alpha = 1) +
+  annotate("rect", xmin = 0.10, xmax = 1.05, ymin = 6.95,  ymax = 9.45,  fill = "#F4F6F9", alpha = 1) +
+  geom_hline(yintercept = c(11.95, 9.45, 6.95), colour = "#CBD5E1", linewidth = lw(0.55)) +
   geom_vline(xintercept = 1.0, colour = REF, linetype = "dashed", linewidth = lw(0.75)) +
   # Clean right-aligned category headers inside open right margin
-  annotate("text", x = 0.96, y = 13.5, label = "Contracts", hjust = 1, vjust = 0.5,
+  annotate("text", x = 0.96, y = 14.7, label = "Contracts", hjust = 1, vjust = 0.5,
            colour = NAVY, fontface = "bold.italic", size = fs(7.0)) +
-  annotate("text", x = 0.96, y = 9.3,  label = "Asking",    hjust = 1, vjust = 0.5,
+  annotate("text", x = 0.96, y = 10.7, label = "Asking",    hjust = 1, vjust = 0.5,
            colour = TEAL, fontface = "bold.italic", size = fs(7.0)) +
-  annotate("text", x = 0.96, y = 6.6,  label = "Paid",      hjust = 1, vjust = 0.5,
+  annotate("text", x = 0.96, y = 8.2,  label = "Paid",      hjust = 1, vjust = 0.5,
            colour = "#3B5B8C", fontface = "bold.italic", size = fs(7.0)) +
-  annotate("text", x = 0.96, y = 2.9,  label = "Surveys",   hjust = 1, vjust = 0.5,
+  annotate("text", x = 0.96, y = 3.2,  label = "Surveys",   hjust = 1, vjust = 0.5,
            colour = "#4B5C6B", fontface = "bold.italic", size = fs(7.0)) +
   geom_errorbar(aes(xmin = ci_lo, xmax = ci_hi, colour = grp_short),
                 orientation = "y", width = 0, linewidth = lw(0.7), show.legend = FALSE) +
   geom_point(aes(colour = grp_short, fill = grp_short),
-             shape = 21, size = 2.15, stroke = 0.35, show.legend = FALSE) +
+             shape = 21, size = 2.05, stroke = 0.35, show.legend = FALSE) +
   scale_colour_manual(values = c("Contract" = NAVY, "Asking" = TEAL,
                                  "Paid" = "#3B5B8C", "Survey" = SLATE)) +
   scale_fill_manual(values = c("Contract" = NAVY, "Asking" = TEAL,
                                "Paid" = "#3B5B8C", "Survey" = SLATE)) +
   scale_x_continuous(
-    limits = c(0.15, 1.05),
+    limits = c(0.10, 1.05),
     breaks = seq(0.2, 1.0, by = 0.2),
     labels = function(z) sprintf("%.1f", z),
     expand = c(0, 0)
@@ -145,7 +155,7 @@ pA <- ggplot(pa, aes(x = beta_f, y = y)) +
   scale_y_continuous(
     breaks = pa$y,
     labels = pa$lbl,
-    limits = c(0.7, 16.3),
+    limits = c(0.45, 17.55),
     expand = c(0, 0)
   ) +
   labs(
@@ -170,9 +180,9 @@ pb_sum[, dot_type := "Median & IQR"]
 
 pB <- ggplot() +
   # Alternating subtle group lanes + crisp dividers between the 5 rent measures
-  annotate("rect", xmin = 0.15, xmax = 1.05, ymin = 4.5, ymax = 5.5, fill = "#F4F6F9", alpha = 1) +
-  annotate("rect", xmin = 0.15, xmax = 1.05, ymin = 2.5, ymax = 3.5, fill = "#F4F6F9", alpha = 1) +
-  annotate("rect", xmin = 0.15, xmax = 1.05, ymin = 0.5, ymax = 1.5, fill = "#F4F6F9", alpha = 1) +
+  annotate("rect", xmin = 0.10, xmax = 1.05, ymin = 4.5, ymax = 5.5, fill = "#F4F6F9", alpha = 1) +
+  annotate("rect", xmin = 0.10, xmax = 1.05, ymin = 2.5, ymax = 3.5, fill = "#F4F6F9", alpha = 1) +
+  annotate("rect", xmin = 0.10, xmax = 1.05, ymin = 0.5, ymax = 1.5, fill = "#F4F6F9", alpha = 1) +
   geom_hline(yintercept = c(1.5, 2.5, 3.5, 4.5), colour = "#CBD5E1", linewidth = lw(0.55)) +
   geom_vline(xintercept = 1.0, colour = REF, linetype = "dashed", linewidth = lw(0.75)) +
   # Interquartile range bar per rent measure
@@ -203,7 +213,7 @@ pB <- ggplot() +
     values = c("Tier 1 microdata" = NAVY, "Tiers 2-3 surveys & areas" = "white", "Median & IQR" = NAVY)
   ) +
   scale_x_continuous(
-    limits = c(0.15, 1.05),
+    limits = c(0.10, 1.05),
     breaks = seq(0.2, 1.0, by = 0.2),
     labels = function(z) sprintf("%.1f", z),
     expand = c(0, 0)
@@ -215,7 +225,7 @@ pB <- ggplot() +
     expand = c(0, 0)
   ) +
   labs(
-    title = "B. All 39 datasets by rent measure",
+    title = sprintf("B. All %d datasets by rent measure", nrow(pb)),
     x = "Rent-to-value elasticity",
     y = NULL
   ) +

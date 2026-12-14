@@ -107,7 +107,7 @@ lines_t12 <- c(
           100 * (acs_map[["BEA / market rent, g = 0.40"]] - 1),
           fmt_pct_signed(100 * (acs_map[["BEA / RE, no floor"]] - 1), 1L)),
   "\\midrule",
-  "\\multicolumn{6}{@{}l}{\\textit{Panel C. Owner-occupied housing consumption distribution in England and Great Britain (equal-total rules)}} \\\\",
+  "\\multicolumn{6}{@{}l}{\\textit{Panel C. Owner-occupied housing consumption distribution (equal-total rules)}} \\\\",
   " & $N$ & Traits-only & Market rent & Switcher asks & Proportional \\\\",
   "Distribution metric & & ($\\theta = 0$) & ($\\theta = \\hat{\\beta}_f$) & (Direct) & ($\\theta = 1$) \\\\",
   " & (1) & (2) & (3) & (4) & (5) \\\\",
@@ -120,6 +120,24 @@ lines_t12 <- c(
           fmt_int(was_inc$N), was_inc$gini_RE_h, was_inc$gini_R041, was_inc$gini_W),
   sprintf("GB WAS Rd.\\ 7: top/bottom inc.\\ decile & %s & %.2f & %.2f & & %.2f \\\\",
           fmt_int(was_inc$N), was_inc$top_over_bottom_RE_h, was_inc$top_over_bottom_R041, was_inc$top_over_bottom_W),
+  {
+    psid_inc <- fread(file.path(PATHS$out, "Z_psid_household_incidence.csv"))
+    pi1  <- psid_inc[grepl("^Income", ranking) & decile == 1L][1L]
+    pi10 <- psid_inc[grepl("^Income", ranking) & decile == 10L][1L]
+    pw1  <- psid_inc[grepl("^Net worth", ranking) & decile == 1L][1L]
+    pw10 <- psid_inc[grepl("^Net worth", ranking) & decile == 10L][1L]
+    n_ps <- sum(psid_inc[grepl("^Income", ranking)]$N)
+    c(
+      sprintf("US PSID 2017--23: top/bottom inc.\\ decile & %s & %.2f & %.2f & & %.2f \\\\",
+              fmt_int(n_ps), pi10$share_hedonic_pct / pi1$share_hedonic_pct,
+              pi10$share_owner_re_pct / pi1$share_owner_re_pct,
+              pi10$share_value_prop_pct / pi1$share_value_prop_pct),
+      sprintf("US PSID 2017--23: top/bottom wealth decile & %s & %.2f & %.2f & & %.2f \\\\",
+              fmt_int(n_ps), pw10$share_hedonic_pct / pw1$share_hedonic_pct,
+              pw10$share_owner_re_pct / pw1$share_owner_re_pct,
+              pw10$share_value_prop_pct / pw1$share_value_prop_pct)
+    )
+  },
   "\\bottomrule",
   "\\end{tabular*}"
 )
@@ -136,11 +154,19 @@ us_cty <- pt_cty[estimator == "IV, other survey value" & fe == "fe_county"][1L]
 us_sw_t <- pt_us[variant == "baseline" & sample == "switchers" & outcome == "lntax"][1L]
 us_sw_r <- pt_us[variant == "baseline" & sample == "switchers" & outcome == "lnrent"][1L]
 us_sw_d <- pt_us[variant == "baseline" & sample == "switchers" & outcome == "ln_tax_over_rent"][1L]
+us_sw97_t <- pt_us[variant == "frame_1997_2013" & sample == "switchers" & outcome == "lntax"][1L]
+us_sw97_r <- pt_us[variant == "frame_1997_2013" & sample == "switchers" & outcome == "lnrent"][1L]
+us_sw97_d <- pt_us[variant == "frame_1997_2013" & sample == "switchers" & outcome == "ln_tax_over_rent"][1L]
+us_sw15_t <- pt_us[variant == "frame_2015_2023" & sample == "switchers" & outcome == "lntax"][1L]
+us_sw15_r <- pt_us[variant == "frame_2015_2023" & sample == "switchers" & outcome == "lnrent"][1L]
+us_sw15_d <- pt_us[variant == "frame_2015_2023" & sample == "switchers" & outcome == "ln_tax_over_rent"][1L]
 
 gb_h_t <- ct_gb[ptype == "house" & outcome == "ln council tax (a)"][1L]
 gb_h_r <- ct_gb[ptype == "house" & outcome == "ln rent"][1L]
 gb_h_d <- ct_gb[ptype == "house" & outcome == "ln council tax per rent (a)"][1L]
-gb_h_n <- ct_gb[ptype == "house" & outcome == "ln council tax per rent (b), next-sale IV"][1L]
+gb_h_nt <- ct_gb[ptype == "house" & outcome == "ln council tax (b), next-sale IV"][1L]
+gb_h_nr <- ct_gb[ptype == "house" & outcome == "ln rent (b), next-sale IV"][1L]
+gb_h_nd <- ct_gb[ptype == "house" & outcome == "ln council tax per rent (b), next-sale IV"][1L]
 gb_f_t <- ct_gb[ptype == "flat"  & outcome == "ln council tax (a)"][1L]
 gb_f_r <- ct_gb[ptype == "flat"  & outcome == "ln rent"][1L]
 gb_f_d <- ct_gb[ptype == "flat"  & outcome == "ln council tax per rent (a)"][1L]
@@ -166,15 +192,24 @@ lines_t13 <- c(
           fmt_int(us_sw_t$N), fmt_coef(us_sw_t$coef, us_sw_t$se),
           fmt_coef(us_sw_r$coef, us_sw_r$se), fmt_coef(us_sw_d$coef, us_sw_d$se)),
   sprintf(" & & %s & %s & %s \\\\", fmt_se(us_sw_t$se), fmt_se(us_sw_r$se), fmt_se(us_sw_d$se)),
+  sprintf("Tenure switchers (1997--2013 frame) & %s & %s & %s & %s \\\\[-1pt]",
+          fmt_int(us_sw97_t$N), fmt_coef(us_sw97_t$coef, us_sw97_t$se),
+          fmt_coef(us_sw97_r$coef, us_sw97_r$se), fmt_coef(us_sw97_d$coef, us_sw97_d$se)),
+  sprintf(" & & %s & %s & %s \\\\", fmt_se(us_sw97_t$se), fmt_se(us_sw97_r$se), fmt_se(us_sw97_d$se)),
+  sprintf("Tenure switchers (2015--2023 frame) & %s & %s & %s & %s \\\\[-1pt]",
+          fmt_int(us_sw15_t$N), fmt_coef(us_sw15_t$coef, us_sw15_t$se),
+          fmt_coef(us_sw15_r$coef, us_sw15_r$se), fmt_coef(us_sw15_d$coef, us_sw15_d$se)),
+  sprintf(" & & %s & %s & %s \\\\", fmt_se(us_sw15_t$se), fmt_se(us_sw15_r$se), fmt_se(us_sw15_d$se)),
   "\\midrule",
   "\\multicolumn{5}{@{}l}{\\textit{Panel B. England and Wales Council Tax (same-home pairs and Wealth and Assets Survey)}} \\\\",
   sprintf("Same-home houses (previous-sale IV) & %s & %s & %s & %s \\\\[-1pt]",
           fmt_int(gb_h_t$N), fmt_coef(gb_h_t$coef, gb_h_t$se),
           fmt_coef(gb_h_r$coef, gb_h_r$se), fmt_coef(gb_h_d$coef, gb_h_d$se)),
   sprintf(" & & %s & %s & %s \\\\", fmt_se(gb_h_t$se), fmt_se(gb_h_r$se), fmt_se(gb_h_d$se)),
-  sprintf("Same-home houses (next-sale IV) & %s & & & %s \\\\[-1pt]",
-          fmt_int(gb_h_n$N), fmt_coef(gb_h_n$coef, gb_h_n$se)),
-  sprintf(" & & & & %s \\\\", fmt_se(gb_h_n$se)),
+  sprintf("Same-home houses (next-sale IV) & %s & %s & %s & %s \\\\[-1pt]",
+          fmt_int(gb_h_nd$N), fmt_coef(gb_h_nt$coef, gb_h_nt$se),
+          fmt_coef(gb_h_nr$coef, gb_h_nr$se), fmt_coef(gb_h_nd$coef, gb_h_nd$se)),
+  sprintf(" & & %s & %s & %s \\\\", fmt_se(gb_h_nt$se), fmt_se(gb_h_nr$se), fmt_se(gb_h_nd$se)),
   sprintf("Same-home flats (previous-sale IV) & %s & %s & %s & %s \\\\[-1pt]",
           fmt_int(gb_f_t$N), fmt_coef(gb_f_t$coef, gb_f_t$se),
           fmt_coef(gb_f_r$coef, gb_f_r$se), fmt_coef(gb_f_d$coef, gb_f_d$se)),
@@ -220,6 +255,31 @@ lines_t14 <- c(
           fmt_int(f_cum$N), fmt_coef(f_cum$coef, f_cum$se),
           fmt_coef(f_ann$coef, f_ann$se), fmt_coef(f_yld$coef, f_yld$se)),
   sprintf(" & & %s & %s & %s \\\\", fmt_se(f_cum$se), fmt_se(f_ann$se), fmt_se(f_yld$se)),
+  "\\midrule",
+  "\\multicolumn{5}{@{}l}{\\textit{Panel B. Top-minus-bottom wealth-decile housing return gap (England \\& Wales, WAS Round~7, pp/yr)}} \\\\",
+  " & $N$ & Constant yield & Yield-gradient & Calibrated total \\\\",
+  "Ranking variable and contrast & & ($\\theta = 1$) & adjustment & return gap \\\\",
+  " & (1) & (2) & (3) & (4) \\\\",
+  "\\midrule",
+  {
+    wret_row <- function(s_key, c_key, lbl) {
+      r1 <- wret[sort == s_key & contrast == c_key & rule == "A+loc"][1L]
+      r2 <- wret[sort == s_key & contrast == c_key & rule == "D_yield_only"][1L]
+      r3 <- wret[sort == s_key & contrast == c_key & rule == "D+loc"][1L]
+      c(
+        sprintf("%s & 12,061 & %s & %s & %s \\\\[-1pt]", lbl,
+                fmt_coef(r1$estimate, r1$boot_sd), fmt_coef(r2$estimate, r2$boot_sd), fmt_coef(r3$estimate, r3$boot_sd)),
+        sprintf(" & & %s & %s & %s \\\\",
+                fmt_se(r1$boot_sd), fmt_se(r2$boot_sd), fmt_se(r3$boot_sd))
+      )
+    }
+    c(
+      wret_row("net wealth excl. pensions", "D10 minus D1", "Owner net wealth excl.\\ pensions (D10 minus D1)"),
+      wret_row("total wealth",              "D10 minus D1", "Owner total wealth (D10 minus D1)"),
+      wret_row("equivalised income BHC",    "D10 minus D1", "Owner equivalised income (D10 minus D1)"),
+      wret_row("all-household net wealth",  "D10 minus D5, housing return", "All households net wealth (D10 minus D5)")
+    )
+  },
   "\\bottomrule",
   "\\end{tabular*}"
 )
@@ -250,22 +310,22 @@ lines_t15 <- c(
   sprintf("US ACS (2020--24): Pooled value and rent & %d & %.3f & & \\\\", qv$areas, qv$sd_q_this),
   sprintf("US ACS (2020--24): Recent-mover contract rent & %d & %.3f & %d & %d \\\\", qc$areas, qc$sd_q_this, round(qc$median_abs_rank_change), round(qc$top20_overlap)),
   sprintf("US ACS (2020--24): Recent-mover gross rent & %d & %.3f & %d & %d \\\\", qg$areas, qg$sd_q_this, round(qg$median_abs_rank_change), round(qg$top20_overlap)),
-  sprintf("GB local authorities (2013--20): Owner values & %d & %.3f & & \\\\", qol_gb$LAs, qol_gb$sd_q_value),
-  sprintf("GB local authorities (2013--20): Asking rent & %d & %.3f & %d & %d \\\\", qol_gb$LAs, qol_gb$sd_q_rent, round(qol_gb$median_abs_rank_change), round(qol_gb$top20_overlap)),
+  sprintf("England \\& Wales LAs (2013--20): Owner values & %d & %.3f & & \\\\", qol_gb$LAs, qol_gb$sd_q_value),
+  sprintf("England \\& Wales LAs (2013--20): Asking rent & %d & %.3f & %d & %d \\\\", qol_gb$LAs, qol_gb$sd_q_rent, round(qol_gb$median_abs_rank_change), round(qol_gb$top20_overlap)),
   "\\midrule",
   "\\multicolumn{5}{@{}l}{\\textit{Panel B. Inverse housing-supply regulation slopes (US MSAs, 1980--2000)}} \\\\",
   "\\midrule",
   " & Areas & $\\hat{g}_{\\text{reg}}$ & SD($\\hat{\\gamma}_j$) & Corr.\\ with Diamond \\\\",
   " & (1) & (2) & (3) & (4) \\\\",
   "\\midrule",
-  sprintf("Owner house values & 253 & %.3f & %.3f & %.3f \\\\[-1pt]", dv$g_reg, dv$sd_gamma, dv$corr_with_diamond),
-  sprintf(" & & [%.3f, %.3f] & & \\\\", dv$g_reg_lo, dv$g_reg_hi),
-  sprintf("Pooled value and rent & 253 & %.3f & %.3f & %.3f \\\\[-1pt]", dp$g_reg, dp$sd_gamma, dp$corr_with_diamond),
-  sprintf(" & & [%.3f, %.3f] & & \\\\", dp$g_reg_lo, dp$g_reg_hi),
-  sprintf("Contract rents & 253 & %.3f & %.3f & %.3f \\\\[-1pt]", dc$g_reg, dc$sd_gamma, dc$corr_with_diamond),
-  sprintf(" & & [%.3f, %.3f] & & \\\\", dc$g_reg_lo, dc$g_reg_hi),
-  sprintf("Gross rents & 253 & %.3f & %.3f & %.3f \\\\[-1pt]", dg$g_reg, dg$sd_gamma, dg$corr_with_diamond),
-  sprintf(" & & [%.3f, %.3f] & & \\\\", dg$g_reg_lo, dg$g_reg_hi),
+  sprintf("Owner house values & 253 & %s & %.3f & %.3f \\\\[-1pt]", fmt_coef(dv$g_reg, dv$g_reg_se), dv$sd_gamma, dv$corr_with_diamond),
+  sprintf(" & & %s & & \\\\", fmt_se(dv$g_reg_se)),
+  sprintf("Pooled value and rent & 253 & %s & %.3f & %.3f \\\\[-1pt]", fmt_coef(dp$g_reg, dp$g_reg_se), dp$sd_gamma, dp$corr_with_diamond),
+  sprintf(" & & %s & & \\\\", fmt_se(dp$g_reg_se)),
+  sprintf("Contract rents & 253 & %s & %.3f & %.3f \\\\[-1pt]", fmt_coef(dc$g_reg, dc$g_reg_se), dc$sd_gamma, dc$corr_with_diamond),
+  sprintf(" & & %s & & \\\\", fmt_se(dc$g_reg_se)),
+  sprintf("Gross rents & 253 & %s & %.3f & %.3f \\\\[-1pt]", fmt_coef(dg$g_reg, dg$g_reg_se), dg$sd_gamma, dg$corr_with_diamond),
+  sprintf(" & & %s & & \\\\", fmt_se(dg$g_reg_se)),
   "\\bottomrule",
   "\\end{tabular*}"
 )
@@ -273,11 +333,11 @@ write_journal_table("tab15_cons_cities.tex", lines_t15)
 
 # ---- Appendix Table C.6: tab:app_qol_cities ----------------------------------
 metro <- req_csv("albouy_qol_metro.csv")
-# Albouy (2016) wage-adjusted QoL with s_h = 0.33, s_w = 0.50 (reproduces albouy_qol_top15.csv)
+# Albouy (2016) wage-adjusted QoL with s_h = 0.33, s_w*(1-tau) = 0.51 (reproduces albouy_qol_top15.csv)
 metro[, `:=`(
-  q_value    = 0.33 * value    - 0.50 * w,
-  q_pooled   = 0.33 * pooled   - 0.50 * w,
-  q_contract = 0.33 * contract - 0.50 * w
+  q_value    = 0.33 * value    - 0.51 * w,
+  q_pooled   = 0.33 * pooled   - 0.51 * w,
+  q_contract = 0.33 * contract - 0.51 * w
 )]
 metro[, `:=`(
   q_value    = q_value    - weighted.mean(q_value,    hh),

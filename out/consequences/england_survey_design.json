@@ -1,0 +1,10 @@
+{
+  "training": 1240,
+  "calibration": 446,
+  "test": 397,
+  "owners": 6215,
+  "owners_with_income": 6215,
+  "weighted_share_with_income": 1,
+  "price_slope": 0.426591012950205,
+  "mae_diff_individual_ci": [-772.588233895203, -349.0523373434]
+}

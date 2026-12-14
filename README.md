@@ -60,7 +60,7 @@ Run all commands from the `replication_package/` root directory:
    Rscript code/run_all.R --dry-run            # preview execution plan
    Rscript code/run_all.R                      # default: analysis + exhibits + paper PDF (~5 min)
    Rscript code/run_all.R --stage=analysis     # Stage 2: 14 R scripts (Sections 3-6, App A-C)
-   Rscript code/run_all.R --stage=consequences # Stage 3: 16 Python Section 7 Consequences scripts
+   Rscript code/run_all.R --stage=consequences # Stage 3: 19 R Section 7 Consequences scripts
    Rscript code/run_all.R --stage=exhibits     # Stage 4: Figures 1-5 + all LaTeX tables
    Rscript code/run_all.R --stage=paper        # Stage 5: compile paper PDF (pdflatex + bibtex)
    ```
@@ -80,7 +80,7 @@ Run all commands from the `replication_package/` root directory:
   ```r
   install.packages(c("arrow", "bit64", "collapse", "data.table", "DBI", "duckdb", "fixest", "ggplot2", "jsonlite", "scales"))
   ```
-- **Python version:** Python 3.12.8 (Python >= 3.11 required for `build/` and `code/03_consequences/`). Install dependencies with `pip install -r requirements.txt`.
+- **Python version:** Python 3.12.8 (Python >= 3.11 required for Stage 1 `build/` only). Install dependencies with `pip install -r requirements.txt`.
 - **LaTeX:** MiKTeX 24.1 (`pdflatex` 4.18 + `bibtex`); TeX Live 2024+ on macOS/Linux works identically.
 - **Verified runtimes (reference machine):**
   - Stage 2 (`analysis`, 14 R scripts): ~4.6 minutes total (13 scripts take 1.5-28 seconds each; `13_mechanisms_uk.R` takes ~185 seconds).
@@ -101,7 +101,7 @@ Run all commands from the `replication_package/` root directory:
 | `HPM_THREADS` | `min(8, cores - 2)` | `data.table`, `fixest`, and `collapse` threads |
 | `HPM_DUCKDB_THREADS` | `min(12, cores)` | DuckDB worker threads |
 | `HPM_DUCKDB_MEM` | `16GB` | DuckDB memory limit |
-| `HPM_PYTHON` | `py` (Win) / `python3` | Python executable for Stages 1 and 3 |
+| `HPM_PYTHON` | `py` (Win) / `python3` | Python executable for Stage 1 (`build/`) |
 
 ---
 
@@ -136,10 +136,10 @@ See [build/README.md](build/README.md) for the Data Availability Statement (incl
 | Figure 5 | `fig:passthrough` | Repeat-sale purchase price pass-through by buyer type | `02_analysis/13_mechanisms_uk.R` | `04_exhibits/04_figures4_5_mechanisms.R` |
 | Table 10 | `tab:mech_attributes` | Capitalisation of physical attributes into prices and rents | `02_analysis/13_mechanisms_uk.R` | `04_exhibits/05_export_journal_tables.R` |
 | Table 11 | `tab:mech_summary` | Accounting for the within-neighbourhood rent-to-value wedge | `02_analysis/13_mechanisms_uk.R`, `14_mechanisms_intl_surveys.R` | Summary of Section 6 |
-| Table 12 | `tab:cons_na` | Imputed rent accuracy, the US BEA rule, and owner consumption shares | `03_consequences/01..05_*.py` | `04_exhibits/06_export_consequences_tables.R` |
-| Table 13 | `tab:cons_tax` | Property tax elasticity with respect to value and market rent | `03_consequences/06..11_*.py` | `04_exhibits/06_export_consequences_tables.R` |
-| Table 14 | `tab:cons_returns` | Valuation ratios and pecuniary housing returns across wealth | `03_consequences/12_valuation_tiers.py`, `13_was_housing_returns.py` | `04_exhibits/06_export_consequences_tables.R` |
-| Table 15 | `tab:cons_cities` | Cross-city quality-of-life and housing-supply estimates | `03_consequences/14..16_*.py` | `04_exhibits/06_export_consequences_tables.R` |
+| Table 12 | `tab:cons_na` | Imputed rent accuracy, the US BEA rule, and owner consumption shares | `03_consequences/01..05_*.R` | `04_exhibits/06_export_consequences_tables.R` |
+| Table 13 | `tab:cons_tax` | Property tax elasticity with respect to value and market rent | `03_consequences/06..11b_*.R` | `04_exhibits/06_export_consequences_tables.R` |
+| Table 14 | `tab:cons_returns` | Valuation ratios and pecuniary housing returns across wealth | `03_consequences/12_valuation_tiers.R`, `13_was_housing_returns.R` | `04_exhibits/06_export_consequences_tables.R` |
+| Table 15 | `tab:cons_cities` | Cross-city quality-of-life and housing-supply estimates | `03_consequences/14..16b_*.R` | `04_exhibits/06_export_consequences_tables.R` |
 
 ### Appendix (17 Tables)
 
@@ -158,7 +158,7 @@ See [build/README.md](build/README.md) for the Data Availability Statement (incl
 | Table C.3 | `tab:app_costs_landlords` | Landlord operating costs and corporate landlord tests | `02_analysis/13_mechanisms_uk.R`, `14_mechanisms_intl_surveys.R` |
 | Table C.4 | `tab:app_usercost` | Appreciation, systematic risk, lease horizon, and buyer finance tests | `02_analysis/13_mechanisms_uk.R`, `14_mechanisms_intl_surveys.R` |
 | Table C.5 | `tab:app_sorting_pricing` | Household sorting, clientele segmentation, and marginal price setting | `02_analysis/13_mechanisms_uk.R`, `14_mechanisms_intl_surveys.R` |
-| Table C.6 | `tab:app_qol_cities` | US city quality-of-life rankings under pooled housing costs vs. contract rents | `03_consequences/14_us_albouy_qol.py` -> `04_exhibits/06_export_consequences_tables.R` |
+| Table C.6 | `tab:app_qol_cities` | US city quality-of-life rankings under pooled housing costs vs. contract rents | `03_consequences/14_us_albouy_qol.R` -> `04_exhibits/06_export_consequences_tables.R` |
 
 ---
 
@@ -168,7 +168,7 @@ See [build/README.md](build/README.md) for the Data Availability Statement (incl
 replication_package/
 |-- README.md                 # This guide
 |-- DATA.md                   # Complete UK and global (Tiers 1-3) Data Availability table with URLs
-|-- requirements.txt          # Python dependencies (build/ and Stage 3)
+|-- requirements.txt          # Python dependencies (Stage 1 build/ only)
 |-- check_paper_sync.py       # Verifies figures and table fragments against the manuscript
 |-- build/                    # Stage 1 (Python): data acquisition, linking, and panel construction
 |   |-- README.md             # Data Availability Statement (exact Zoopla/PPD/EPC/UKDS versions) & build guide
@@ -191,6 +191,6 @@ replication_package/
     |-- run_all.R             # Staged master driver (--stage=build|analysis|consequences|exhibits|paper|all)
     |-- lib/                  # helpers.R (IV, Bayesian bootstrap, LaTeX writer), paperfig.R (Okabe-Ito theme)
     |-- 02_analysis/          # Stage 2 (R): 14 empirical analysis scripts (Sections 3-6 & App A-C)
-    |-- 03_consequences/      # Stage 3 (Python): 16 Section 7 Economic Consequences scripts
+    |-- 03_consequences/      # Stage 3 (R): Section 7 Economic Consequences scripts + helpers
     `-- 04_exhibits/          # Stage 4 (R): Figures 1-5 and LaTeX table fragment exporters
 ```

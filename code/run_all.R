@@ -8,7 +8,7 @@
 # Usage (from replication_package/):
 #   Rscript code/run_all.R                     # Run analysis + exhibits + paper
 #   Rscript code/run_all.R --stage=analysis    # Stage 2: R analyses (Sections 3-6 & App A-C)
-#   Rscript code/run_all.R --stage=consequences # Stage 3: Python Section 7 Consequences
+#   Rscript code/run_all.R --stage=consequences # Stage 3: R Section 7 Consequences
 #   Rscript code/run_all.R --stage=exhibits    # Stage 4: Figures 1-5 + all LaTeX tables
 #   Rscript code/run_all.R --stage=paper       # Stage 5: compile paper PDF + sync check
 #   Rscript code/run_all.R --stage=build       # Stage 1: raw-to-built Python pipeline (slow)
@@ -107,23 +107,28 @@ STEPS <- list(
   step("analysis", "R", "code/02_analysis/12_micro_scale_ladders.R",      output = p_out("micro_scale_ladders_R.csv")),
   step("analysis", "R", "code/02_analysis/13_mechanisms_uk.R",            output = p_out("mech_attributes_R.csv")),
   step("analysis", "R", "code/02_analysis/14_mechanisms_intl_surveys.R",  output = p_out("mech_intl_surveys_R.csv")),
+  step("analysis", "R", "code/02_analysis/15_us_psid_incidence_finance.R", output = p_out("upstream", "Z_psid_mortgage_finance.csv")),
+  step("analysis", "R", "code/02_analysis/16_in_nss76_77_structure_land.R", output = p_out("upstream", "Z_india_structure_land.csv")),
+  step("analysis", "R", "code/02_analysis/17_us_sec_absee_multifamily.R", output = p_out("upstream", "Z_sec_absee_multifamily.csv")),
 
-  # ---- Stage 3: Section 7 Economic Consequences (Python) ---------------------
-  step("consequences", "python", "code/03_consequences/01_rent_forecast_oos.py"),
-  step("consequences", "python", "code/03_consequences/02a_england_survey_paid_rent.py"),
-  step("consequences", "python", "code/03_consequences/02b_england_switcher_income.py"),
-  step("consequences", "python", "code/03_consequences/03_us_bea_acs.py"),
-  step("consequences", "python", "code/03_consequences/04_us_bea_ahs_pairs.py"),
-  step("consequences", "python", "code/03_consequences/05_was_households.py"),
-  step("consequences", "python", "code/03_consequences/06_us_property_tax.py"),
-  step("consequences", "python", "code/03_consequences/07_us_property_tax_county.py"),
-  step("consequences", "python", "code/03_consequences/08_gb_council_tax.py"),
-  step("consequences", "python", "code/03_consequences/09_uk_council_tax_was.py"),
-  step("consequences", "python", "code/03_consequences/12_valuation_tiers.py"),
-  step("consequences", "python", "code/03_consequences/13_was_housing_returns.py"),
-  step("consequences", "python", "code/03_consequences/14_us_albouy_qol.py"),
-  step("consequences", "python", "code/03_consequences/15_gb_qol_rankings.py"),
-  step("consequences", "python", "code/03_consequences/16_us_diamond_supply.py"),
+  # ---- Stage 3: Section 7 Economic Consequences (R) --------------------------
+  step("consequences", "R", "code/03_consequences/01_rent_forecast_oos.R",         output = p_out("consequences", "uk_scores.csv")),
+  step("consequences", "R", "code/03_consequences/02a_england_survey_paid_rent.R", output = p_out("consequences", "england_paid_rent_holdout.csv")),
+  step("consequences", "R", "code/03_consequences/02b_england_switcher_income.R",  output = p_out("consequences", "england_switcher_income_summary.csv")),
+  step("consequences", "R", "code/03_consequences/03_us_bea_acs.R",                output = p_out("consequences", "05_bea_acs.csv")),
+  step("consequences", "R", "code/03_consequences/04_us_bea_ahs_pairs.R",          output = p_out("consequences", "05_bea_ahs_pairs.csv")),
+  step("consequences", "R", "code/03_consequences/05_was_households.R",            output = p_out("consequences", "Z_was_households_summary.csv")),
+  step("consequences", "R", "code/03_consequences/06_us_property_tax.R",           output = p_out("consequences", "05_property_tax.csv")),
+  step("consequences", "R", "code/03_consequences/07_us_property_tax_county.R",    output = p_out("consequences", "05_property_tax_county.csv")),
+  step("consequences", "R", "code/03_consequences/08_gb_council_tax.R",            output = p_out("consequences", "05_gb_council_tax.csv")),
+  step("consequences", "R", "code/03_consequences/09_uk_council_tax_was.R",        output = p_out("consequences", "05_uk_ct_elasticities.csv")),
+  step("consequences", "R", "code/03_consequences/10_uk_imputed_rent_tax.R",       output = p_out("consequences", "Z_uk_imputed_rent_tax_summary.csv")),
+  step("consequences", "R", "code/03_consequences/12_valuation_tiers.R",           output = p_out("consequences", "05_tiers.csv")),
+  step("consequences", "R", "code/03_consequences/13_was_housing_returns.R",       output = p_out("consequences", "Z_was_housing_returns_gradients.csv")),
+  step("consequences", "R", "code/03_consequences/14_us_albouy_qol.R",             output = p_out("consequences", "albouy_qol_summary.csv")),
+  step("consequences", "R", "code/03_consequences/15_gb_qol_rankings.R",           output = p_out("consequences", "Z_qol_summary.csv")),
+  step("consequences", "R", "code/03_consequences/16_us_diamond_supply.R",         output = p_out("consequences", "diamond_supply_compare.csv")),
+  step("consequences", "R", "code/03_consequences/16b_us_regulation_1980_2023.R",  output = p_out("consequences", "regulation_capitalisation_iv.csv")),
 
   # ---- Stage 4: Figures 1-5 and LaTeX table fragments (R) --------------------
   step("exhibits", "R", "code/04_exhibits/01_figure1_uk_binscatter.R",     output = p_fig("figure1_uk_binscatter.pdf")),
