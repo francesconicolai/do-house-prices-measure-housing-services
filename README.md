@@ -7,7 +7,7 @@ Self-contained replication package for Tables 1-15, Appendix Tables A.1-C.6, Fig
 
 ---
 
-## 1. How to Obtain the Data (Data Availability Statement)
+## 1. How to Obtain the Data
 
 **No confidential or restricted microdata are stored in this repository.** Every dataset falls into one of three access categories: **Open** (direct public download, no account), **Registration** (free academic/public account; microdata may not be redistributed), or **Licence** (signed safeguarded or institutional licence; only aggregate outputs may be published). Full URLs, release vintages, and exact folder names under `HPM_RAW` for all datasets are listed in [DATA.md](DATA.md) and [build/README.md](build/README.md).
 
