@@ -214,8 +214,9 @@ replication_package/
 |   |-- LINKING.md            # Dwelling-level UPRN linkage rules and international definitions
 |   |-- run_build.py          # Master build driver (--stage=gb|std|all, --dry-run, --force)
 |   |-- verify_build.py       # Verifies local HPM_BUILT, HPM_STD, and HPM_CTBANDS vs. DATA_MANIFEST.md
-|   |-- gb_build/             # England & Wales raw-to-built builders (01..13)
-|   `-- std/                  # Standardized global engine (engine.py, SPEC.md, 55 adapters)
+|   |-- gb_build/             # England & Wales + auxiliary Parquet builders (01..21)
+|   |-- std/                  # Standardized global engine (engine.py, SPEC.md, 55 adapters)
+|   `-- upstream/             # Upstream intermediate CSV producers (01..23 -> out/upstream/)
 |-- paper/
 |   |-- Do_House_Prices_Measure_Housing_Services.{tex,pdf}
 |   |-- refs.bib, chadstyle.sty, aernobold.{bst,sty}

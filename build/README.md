@@ -94,9 +94,10 @@ Run all commands from `replication_package/build/`:
 
 ```bash
 python run_build.py --dry-run          # preview all build steps
-python run_build.py --stage=gb         # build England & Wales core Parquets (HPM_BUILT)
+python run_build.py --stage=gb         # build England & Wales + auxiliary Parquets (HPM_BUILT, 20 scripts)
 python run_build.py --stage=std        # run standardized engine across all 55 datasets (HPM_STD)
-python run_build.py --stage=all        # run both stages
+python run_build.py --stage=upstream   # regenerate all 23 upstream intermediate CSVs (out/upstream/)
+python run_build.py --stage=all        # run all build stages end-to-end
 python verify_build.py                 # verify local Parquets against DATA_MANIFEST.md
 ```
 
@@ -115,5 +116,18 @@ python verify_build.py                 # verify local Parquets against DATA_MANI
 | 9 | `gb_build/08_ahs_long.py` | AHS longitudinal panel | Harmonizes US AHS 1985-2023 PUFs |
 | 10 | `gb_build/09_ahs_pairs.py` | AHS tenure-switcher pairs | Builds same-unit US rent-value pairs |
 | 11 | `gb_build/12_rent_text_flags.py` | `rent_text_flags.parquet` | Parses standard-let, student, sharer, bills, and furnishing flags (1,571,814 rows) |
+| 12 | `gb_build/13_gbladder_pairs.py` | `gbladder_pairs365_raw.parquet` | Builds untrimmed 365-day pairs for trim checks (178,860 rows) |
+| 13 | `gb_build/14_build_leases.py` | `leases.parquet` | Parses HMLR Registered Leases (5,713,592 rows) |
+| 14 | `gb_build/15_build_condition_epc.py` | `epc_condition.parquet` | Extracts EPC element condition ratings (5,593,432 rows) |
+| 15 | `gb_build/16_build_epc_costs.py` | `epc_rec_costs.parquet` | Parses EPC indicative repair/improvement costs (23,636,414 rows) |
+| 16 | `gb_build/17_build_condition_text.py` | `listing_condition.parquet` | Extracts Zoopla listing-text condition flags (5,385,029 rows) |
+| 17 | `gb_build/18_build_verisk.py` | Verisk UKBuildings Parquet | Processes 31 BNG GeoPackage tiles of Verisk UKBuildings Ed. 19 |
+| 18 | `gb_build/19_build_plot_inspire.py` | `plot_inspire_extra.parquet` | Builds HMLR INSPIRE cadastral plot areas for 35 LAs (655,739 rows) |
+| 19 | `gb_build/20_build_acs_bea_owner_units.py` | `acs_bea_owner_units.parquet` | Builds 2020-24 US ACS owner stock for Section 7.1 BEA scaling (4,302,529 rows) |
+| 20 | `gb_build/21_build_diamond_supply_panel.py` | `diamond_supply_panel.parquet` | Builds 1980-2023 US MSA supply-elasticity panel for Section 7.4 (759 rows) |
+
+### Upstream Intermediate Producers (`upstream/`, 23 Scripts)
+
+Running `python run_build.py --stage=upstream` regenerates every intermediate CSV stored in `out/upstream/` from raw/built inputs: UK IV diagnostics, two-way reverse elasticities and persistent covariance, within-home IV, UK/Ireland/Portugal/San Francisco/US AHS spatial and reverse ladders, UK selection/EHCS/Help-to-Buy/company-landlord checks, historical Amsterdam 1900-1979 IV, US AHS same-household switches, and US 1980-2000 decennial MSA area panels.
 
 See [LINKING.md](LINKING.md) for the exact dwelling-linkage rules and [DATA_MANIFEST.md](DATA_MANIFEST.md) for benchmark row counts and summary statistics.
