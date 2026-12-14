@@ -41,8 +41,9 @@ from pathlib import Path
 from scipy import stats
 from iv_config import PAIRS, PREV, PREV_YEAR, NEXT, NEXT_YEAR, PPD
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250); pd.set_option('display.max_columns', 40)
-H = Path(__file__).parent; D = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data'); O = H / 'results'
-UPRN_XY = 'D:/Housing Data/gb_os_open_uprn/extracted/osopenuprn_202610.csv'
+import config
+H = Path(__file__).parent; D = config.BUILT; O = config.RESULTS
+UPRN_XY = (config.RAW / 'gb_os_open_uprn/extracted/osopenuprn_202610.csv').as_posix()
 LOG = open(H / 'logs_cheshire_sheppard.txt', 'w', encoding='utf-8')
 T0 = time.time()
 def log(*a):

@@ -102,7 +102,7 @@ print(panel_a_dt[, .(col_id, median_price, beta = round(beta, 4), se = round(se,
 pairs_730_path <- file.path(PATHS$built, "q1_pairs_730_ext.parquet")
 base_path      <- file.path(PATHS$built, "base.parquet")
 cond_path      <- file.path(PATHS$built, "listing_condition.parquet")
-ppd_path       <- "D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031/linkage/ppd_address_transactions.parquet"
+ppd_path       <- file.path(PATHS$link, "linkage", "ppd_address_transactions.parquet")
 
 if (all(file.exists(c(pairs_730_path, base_path, cond_path, ppd_path)))) {
   p730 <- read_parquet_dt(

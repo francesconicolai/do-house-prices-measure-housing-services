@@ -9,7 +9,7 @@ Statistik Austria: Mikrozensus net rent per m2 of main tenancies by province (Ta
 | at_mikrozensus\raw\ergebnisse_im_ueberblick_wohnkosten_Mikrozensus.ods | 41324 | 39aa331a0b4210dac145ac206dc2e5249ae06a0f2c0efd4ac8937df9b8425786 |
 | at_mikrozensus\raw\Tabellenband_2025.ods | 385869 | 8ecd06e225d8cb623179d3453223373af7ae26c06ab738a3f6355ad92880f1a3 |
 | worldwide_rent_price_20261113\raw\RP233\SpecialEvaluation.ods | 88476 | 158a5fc87300ac9dbbc5cadd895282974d9a5926e612dca424815553f2f45c3b |
-| C:\Users\A2110141\Dropbox\Work\Research\Projects\Owning_Is_Not_Renting\std\geo\at_statistik_units.parquet | 13905 | 2bccf60c5def2c16ea6e8981acf45b7b026d447a45bb9ade5f91c135b44ad704 |
+| <PROJECT_ROOT>/std\geo\at_statistik_units.parquet | 13905 | 2bccf60c5def2c16ea6e8981acf45b7b026d447a45bb9ade5f91c135b44ad704 |
 
 
 Records: 6,191 rows; records sha256 7857cba93e194e4c569b0130a74c3fedccec8f89ed6293cc5be944c18cdfc215.

@@ -21,7 +21,8 @@
 import sys, numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 warnings.filterwarnings('ignore'); sys.stdout.reconfigure(encoding='utf-8'); pd.set_option('display.width', 250)
-H = Path(__file__).parent; W = H / 'work'; O = H / 'results'
+import config
+H = Path(__file__).parent; W = H / 'work'; O = config.RESULTS
 rng = np.random.default_rng(20261109)
 NB = 200
 

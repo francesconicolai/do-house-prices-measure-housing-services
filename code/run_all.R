@@ -1,5 +1,5 @@
 # ==============================================================================
-# Do House Prices Measure Housing Services? - Master Replication Script
+# Do House Prices and Rents Measure the Same Housing Services? - Master Replication Script
 # Authors: Francesco Nicolai and Simona Risteska
 #
 # Reproduces all empirical analyses, publication figures, journal tables,
@@ -45,7 +45,7 @@ run_stages <- switch(
 
 # ---- Pre-flight Environment Check --------------------------------------------
 cat("======================================================================\n")
-cat("Do House Prices Measure Housing Services? - Replication Package\n")
+cat("Do House Prices and Rents Measure the Same Housing Services? - Replication Package\n")
 cat("Authors:    Francesco Nicolai and Simona Risteska\n")
 cat("Target:     paper/Do_House_Prices_Measure_Housing_Services.tex\n")
 cat("Started:   ", format(Sys.time(), "%Y-%m-%d %H:%M:%S %Z"), "\n")
@@ -57,7 +57,7 @@ cat("Stages:    ", paste(run_stages, collapse = ", "), "\n")
 cat("======================================================================\n\n")
 
 req_pkgs <- c("arrow", "bit64", "collapse", "data.table", "DBI", "duckdb",
-              "fixest", "ggplot2", "jsonlite", "scales")
+              "fixest", "ggplot2", "haven", "jsonlite", "patchwork", "readxl", "scales")
 missing_pkgs <- req_pkgs[!vapply(req_pkgs, requireNamespace, logical(1L), quietly = TRUE)]
 if (length(missing_pkgs)) {
   stop("Missing required R packages: ", paste(missing_pkgs, collapse = ", "))
@@ -81,16 +81,7 @@ p_tab <- function(...) file.path(PATHS$out_tab, ...)
 
 STEPS <- list(
   # ---- Stage 1: Raw-to-built data construction (Python; see build/README.md) -
-  step("build", "python", "build/gb_build/01_build_base.py",           output = file.path(PATHS$built, "base.parquet")),
-  step("build", "python", "build/gb_build/01b_epc_tenure.py",          output = file.path(PATHS$built, "epc_tenure.parquet")),
-  step("build", "python", "build/gb_build/02_build_sales.py",          output = file.path(PATHS$built, "sales.parquet")),
-  step("build", "python", "build/gb_build/03_pairs.py",                output = file.path(PATHS$built, "q1_same_lr.parquet")),
-  step("build", "python", "build/gb_build/04_extended_instruments.py", output = file.path(PATHS$built, "q1_pairs_365_ext.parquet")),
-  step("build", "python", "build/gb_build/05_full_sample.py",          output = file.path(PATHS$built, "q1_pairs_730_ext.parquet")),
-  step("build", "python", "build/gb_build/07_check_built.py",          output = NULL),
-  step("build", "python", "build/gb_build/08_ahs_long.py",             output = NULL),
-  step("build", "python", "build/gb_build/09_ahs_pairs.py",            output = NULL),
-  step("build", "python", "build/gb_build/12_rent_text_flags.py",      output = file.path(PATHS$built, "rent_text_flags.parquet")),
+  step("build", "python", "build/run_build.py", cli_args = "--stage=all", output = NULL, label = "build/run_build.py --stage=all"),
 
   # ---- Stage 2: Core R empirical analyses (Sections 3-6 & Appendices A-C) ----
   step("analysis", "R", "code/02_analysis/01_data_audit.R",               output = p_out("data_availability_audit.csv")),
@@ -98,15 +89,15 @@ STEPS <- list(
   step("analysis", "R", "code/02_analysis/03_std_engine_summary.R",       output = p_out("std_tiers_summary_R.csv")),
   step("analysis", "R", "code/02_analysis/04_ctband_iv.R",                output = p_out("ctband_iv_R.csv")),
   step("analysis", "R", "code/02_analysis/05_summary_stats.R",            output = p_out("uk_summary_stats_R.csv")),
-  step("analysis", "R", "code/02_analysis/06_sample_balance.R",           output = p_out("uk_sample_balance_rent_R.csv")),
+  step("analysis", "R", "code/02_analysis/06_sample_balance.R",           output = p_out("uk_balance_rent_R.csv")),
   step("analysis", "R", "code/02_analysis/07_selection_robustness.R",     output = p_out("uk_selection_robustness_R.csv")),
   step("analysis", "R", "code/02_analysis/08_nonlinear_single_index.R",   output = p_out("uk_nonlinear_single_index_R.csv")),
-  step("analysis", "R", "code/02_analysis/09_variance_decomp.R",          output = p_out("uk_variance_decomp_R.csv")),
-  step("analysis", "R", "code/02_analysis/10_uk_gradient_within.R",       output = p_out("uk_quintiles_R.csv")),
+  step("analysis", "R", "code/02_analysis/09_variance_decomp.R",          output = p_out("variance_decomp_persist_R.csv")),
+  step("analysis", "R", "code/02_analysis/10_uk_gradient_within.R",       output = p_out("uk_gradient_quintiles_R.csv")),
   step("analysis", "R", "code/02_analysis/11_main_results_global.R",      output = p_out("table1_uk_main_R.csv")),
   step("analysis", "R", "code/02_analysis/12_micro_scale_ladders.R",      output = p_out("micro_scale_ladders_R.csv")),
-  step("analysis", "R", "code/02_analysis/13_mechanisms_uk.R",            output = p_out("mech_attributes_R.csv")),
-  step("analysis", "R", "code/02_analysis/14_mechanisms_intl_surveys.R",  output = p_out("mech_intl_surveys_R.csv")),
+  step("analysis", "R", "code/02_analysis/13_mechanisms_uk.R",            output = p_out("uk_mech_attributes_R.csv")),
+  step("analysis", "R", "code/02_analysis/14_mechanisms_intl_surveys.R",  output = p_out("intl_survey_mechanisms_R.csv")),
   step("analysis", "R", "code/02_analysis/15_us_psid_incidence_finance.R", output = p_out("upstream", "Z_psid_mortgage_finance.csv")),
   step("analysis", "R", "code/02_analysis/16_in_nss76_77_structure_land.R", output = p_out("upstream", "Z_india_structure_land.csv")),
   step("analysis", "R", "code/02_analysis/17_us_sec_absee_multifamily.R", output = p_out("upstream", "Z_sec_absee_multifamily.csv")),

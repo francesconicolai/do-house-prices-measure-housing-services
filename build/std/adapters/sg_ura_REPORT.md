@@ -60,7 +60,7 @@ Adapter version 1.0 (2026-11-15); built 2026-11-15 07:35. Script `std/adapters/s
 - `D:/Housing Data/sg_ura_20261115/raw/PMI_Resi_Transaction_batch2.json` sha256 `81e7d9d49ee7ccebc8cd3d06bbfc4a06afdb20548a76db86a125b075dbf8a474`
 - `D:/Housing Data/sg_ura_20261115/raw/PMI_Resi_Transaction_batch3.json` sha256 `5cd992e9cfd6b05fe6b8d40bedb00ddbe34262ed82c8ad33da35bd85e180a859`
 - `D:/Housing Data/sg_ura_20261115/raw/PMI_Resi_Transaction_batch4.json` sha256 `47b8a0dee7039a829307700c7e37499c60327260380a3479d19547cf836400ae`
-- `C:/Users/A2110141/Dropbox/Work/Research/Projects/Owning_Is_Not_Renting/std/geo/sg_ura_project_town.csv` sha256 `c0dae86facabf59e29943d1824b057fccd58eb7a079e7d8e654d5ec443da0283`
+- `<PROJECT_ROOT>/std/geo/sg_ura_project_town.csv` sha256 `c0dae86facabf59e29943d1824b057fccd58eb7a079e7d8e654d5ec443da0283`
 
 ## Rows
 

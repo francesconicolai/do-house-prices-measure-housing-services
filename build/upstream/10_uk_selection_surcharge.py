@@ -23,7 +23,8 @@ from scipy.stats import norm
 from pathlib import Path
 from iv_config import PAIRS, PREV, PREV_YEAR
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250)
-H = Path(__file__).parent; D = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data'); O = H / 'results'
+import config
+H = Path(__file__).parent; D = config.BUILT; O = config.RESULTS
 LOG = open(H / 'logs_selection_surcharge.txt', 'w', encoding='utf-8'); T0 = time.time()
 def log(*a):
     s = ' '.join(str(x) for x in a); line = f'[{time.time()-T0:6.0f}s] {s}'; print(line, flush=True); LOG.write(line + '\n'); LOG.flush()

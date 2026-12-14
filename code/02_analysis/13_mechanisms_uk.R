@@ -25,8 +25,15 @@ cat("=== 17_mechanisms_uk.R: England & Wales Mechanism Suite ===\n")
 pairs_path   <- file.path(PATHS$built, "q1_pairs_365_ext.parquet")
 same_lr_path <- file.path(PATHS$built, "q1_same_lr.parquet")
 base_path    <- file.path(PATHS$built, "base.parquet")
-ppd_path     <- "D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031/linkage/ppd_address_transactions.parquet"
-plot4_path   <- "D:/Housing Analysis/TWO_PROBES_20261103/land/data/gb_houses_4la.parquet"
+ppd_path     <- file.path(PATHS$link, "linkage", "ppd_address_transactions.parquet")
+plot4_path   <- get_env_path(
+  "HPM_PLOT4", NULL,
+  if (file.exists(file.path(PATHS$built, "gb_houses_4la.parquet"))) {
+    file.path(PATHS$built, "gb_houses_4la.parquet")
+  } else {
+    "D:/Housing Analysis/TWO_PROBES_20261103/land/data/gb_houses_4la.parquet"
+  }
+)
 plotx_path   <- file.path(PATHS$built, "plot_inspire_extra.parquet")
 verisk_path  <- file.path(PATHS$raw, "gb_digimap", "verisk_uprn.parquet")
 leases_path  <- file.path(PATHS$built, "leases.parquet")

@@ -38,15 +38,16 @@ from pathlib import Path
 from iv_config import PAIRS, PREV, PREV_YEAR, NEXT, NEXT_YEAR
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250)
 T0 = time.time()
-H = Path(__file__).parent; D = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data'); O = H / 'results'
+import config
+H = Path(__file__).parent; D = config.BUILT; O = config.RESULTS
 LOG = open(H / 'logs_newdata_company.txt', 'w', encoding='utf-8')
 def log(*a):
     s = f'[{time.time()-T0:6.0f}s] ' + ' '.join(str(x) for x in a); print(s, flush=True); LOG.write(s + '\n'); LOG.flush()
 LCR = os.path.join(os.environ.get('HPM_RAW', 'D:/Housing Data'), 'gb_ccod_ocod_parquet').replace('\\', '/')
 CC = os.path.join(os.environ.get('HPM_RAW', 'D:/Housing Data'), 'gb_ccod_ocod_raw').replace('\\', '/')
-EH = 'D:/Housing Data/gb_ccod_history'; OF = 'D:/Housing Data/gb_ocod/parquet'
-PPD = 'D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031/linkage/ppd_address_transactions.parquet'
-EPLS = 'D:/Housing Data/uk_ukds/raw/SN9435/UKDA-9435-stata/stata/stata13/epls_survey_ll_2024.dta'
+EH = (config.RAW / 'gb_ccod_history').as_posix(); OF = (config.RAW / 'gb_ocod/parquet').as_posix()
+PPD = config.PPD.as_posix()
+EPLS = (config.RAW / 'uk_ukds/raw/SN9435/UKDA-9435-stata/stata/stata13/epls_survey_ll_2024.dta').as_posix()
 CTRL = 'np.log(fa) + C(bedrooms) + C(bathrooms) + C(receptions) + C(floor_g) + C(ageband) + sap + C(built_form) + C(property_type)'
 CVARS = ['fa', 'bedrooms', 'bathrooms', 'receptions', 'floor_g', 'ageband', 'sap', 'built_form', 'property_type']
 FIRM = ['UK company', 'overseas company']; SOCPUB = ['social or society', 'public or other body']

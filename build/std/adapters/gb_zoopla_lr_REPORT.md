@@ -8,7 +8,7 @@ Adapter version 1.0 (2026-11-14); built 2026-11-14T23:17:13. Records: `D:\Housin
 - `D:\Housing Analysis\HOUSING_YIELDS_20261104\data\rent_text_flags.parquet`: 6,425,737 bytes, sha256 585e0145fc337f21e3e36d84a78902a00279db9daaafc4c7a56bf0542782f183
 - `D:\Housing Analysis\LISTING_TRANSACTION_MECHANISMS_20261031\linkage\ppd_address_transactions.parquet`: 2,127,026,576 bytes, sha256 302e7a542fef4eb6a4d4c126db291094c89d91ca8f0ca3436623951967b4d6dd
 - `D:\Housing Data\gb_cdrc_household_churn\derived\housing_postcode_geography.parquet`: 8,594,379 bytes, sha256 3d9bdbebae2f35c31c2e8cb4b333d588208e8853cb5f36a4c685edc195e9e5d7
-- `C:\Users\A2110141\Dropbox\Work\Research\Projects\Owning_Is_Not_Renting\external\ons\lad23_rgn23_lookup.csv`: 13,581 bytes, sha256 bb320011f88e2c1931ded56c9edf193cce05ffbbb1e052181c80273e36a6f1f0
+- `<PROJECT_ROOT>/external\ons\lad23_rgn23_lookup.csv`: 13,581 bytes, sha256 bb320011f88e2c1931ded56c9edf193cce05ffbbb1e052181c80273e36a6f1f0
 
 ## Rows by side, concept and type
 

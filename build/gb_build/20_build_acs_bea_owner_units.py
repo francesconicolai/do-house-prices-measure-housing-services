@@ -21,7 +21,8 @@ import numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250)
 O = Path(__file__).parent / 'results'
-X = pd.read_parquet('D:/Housing Analysis/HOUSING_YIELDS_20261104/data/acs_pums_2020_24_rent_value_extract.parquet')
+import config
+X = pd.read_parquet(config.BUILT / 'acs_pums_2020_24_rent_value_extract.parquet')
 for c in ['ADJHSG', 'RNTP', 'VALP', 'BDSP', 'RMSP', 'MV', 'TEN', 'WGTP']: X[c] = pd.to_numeric(X[c], errors='coerce')
 X['adj'] = X.ADJHSG / 1e6; X['yr'] = X.SERIALNO.str[:4]
 X['puma'] = X.STATE + '_' + X.PUMA; X['bld'] = X.BLD.fillna('na'); X['acr'] = X.ACR.fillna('b'); X['yb'] = X.YRBLT.fillna('na')
@@ -92,6 +93,6 @@ for by_state, lab in [(True, 'RE by state, PUMA effects'), (False, 'RE national,
             st['g'] = g; st.reset_index().to_csv(O / f'bea_owner_premium_state_g{int(g*100)}.csv', index=False)
     if by_state:
         S[['SERIALNO', 'STATE', 'puma', 'stratum', 'WGTP', 'V', 'RE', 'e', 'beta', 'BEA', 'bld', 'bd']].to_parquet(
-            'D:/Housing Analysis/HOUSING_YIELDS_20261104/data/acs_bea_owner_units.parquet')
+            config.BUILT / 'acs_bea_owner_units.parquet')
 T = pd.DataFrame(rows); T.to_csv(O / 'bea_owner_premium.csv', index=False)
 print(T.T.to_string())

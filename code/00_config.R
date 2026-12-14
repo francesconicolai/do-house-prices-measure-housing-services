@@ -1,6 +1,6 @@
 # ==============================================================================
 # Central Configuration for Replication Package
-# "Do House Prices Measure Housing Services?"
+# "Do House Prices and Rents Measure the Same Housing Services?"
 # Authors: Francesco Nicolai and Simona Risteska
 #
 # All external data directories and compute settings are controlled via
@@ -116,8 +116,9 @@ get_wrcb_paths <- function() {
   list(
     pkg        = PKG_ROOT,
     proj       = parent_repo,
-    raw        = get_env_path("HPM_RAW",        "WRCB_RAW",     "D:/Housing Data"),
-    built      = get_env_path("HPM_BUILT",      "WRCB_BUILT",   "D:/Housing Analysis/HOUSING_YIELDS_20261104/data"),
+    raw        = get_env_path("HPM_RAW",        "WRCB_RAW",         "D:/Housing Data"),
+    link       = get_env_path("HPM_LINK",       "HPM_LISTINGS_RAW", "D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031"),
+    built      = get_env_path("HPM_BUILT",      "WRCB_BUILT",       "D:/Housing Analysis/HOUSING_YIELDS_20261104/data"),
     std        = get_env_path("HPM_STD",        "WRCB_STD",     "D:/Housing Analysis/STD_20261114/records"),
     std_ledger = get_env_path("HPM_STD_LEDGER", NULL,           default_ledger),
     registry   = get_env_path("HPM_REGISTRY",   NULL,           default_registry),

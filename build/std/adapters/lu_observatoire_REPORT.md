@@ -29,7 +29,7 @@ Observatoire de l'Habitat commune tables (data.public.lu, CC0): asking rents of 
 | worldwide_rent_price_20261113\raw\RP278\prix-moyen-au-metre-carre-enregistre-par-commune-2024.xls | 110080 | 88560792fee2e79a18914b2dc7cbe1febb6189868e0a79d4d058492fba3f034c |
 | worldwide_rent_price_20261113\raw\RP278\prix-moyen-au-metre-carre-enregistre-par-commune-2025.xls | 83968 | 21fea67ab4c3f6d1d740115f0c05f378eb8b206a9f7859bec4a3384193772772 |
 | worldwide_rent_price_20261113\raw\RP278\prix-moyen-au-metre-carre-enregistre-par-commune-2026t2.xls | 83456 | 2b46b86dfd96ac239e7c9aab1f1188c6cf49c665704b1b71dff9108bf5fa13a6 |
-| C:\Users\A2110141\Dropbox\Work\Research\Projects\Owning_Is_Not_Renting\std\geo\lu_observatoire_units.parquet | 12328 | 398e3df4852eacdb73a7aed8578ebbd57925e7f1884fc1b3490e96c8a5f50995 |
+| <PROJECT_ROOT>/std\geo\lu_observatoire_units.parquet | 12328 | 398e3df4852eacdb73a7aed8578ebbd57925e7f1884fc1b3490e96c8a5f50995 |
 
 
 Records: 3,258 rows; records sha256 48feacdc3ac012c9c03436e9c88a80ef8bf2087161c7d5bfa50efb19be818d44.

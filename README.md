@@ -124,9 +124,9 @@ Run all commands from the `replication_package/` root directory:
 
 - **Reference machine:** Microsoft Windows 11 Enterprise (`10.0.26200`), 13th Gen Intel Core i9-13900H (14 cores, 20 threads), 96 GB RAM (configurable down to 16-32 GB via `HPM_DUCKDB_MEM`), ~35 GB disk space for built Parquet stores (`HPM_BUILT` ~10 GB, `HPM_STD` ~2.9 GB, `HPM_CTBANDS` ~1.2 GB, plus DuckDB spill space).
 - **R version:** R 4.5.3 (`2026-03-11 ucrt`). Verified package versions:
-  `arrow` (26.0.1), `bit64` (4.6.0.1), `collapse` (2.1.7), `data.table` (1.18.2.1), `DBI` (1.3.0), `duckdb` (1.5.4.2), `fixest` (0.14.0), `ggplot2` (4.0.2), `haven`, `jsonlite` (2.0.0), `readxl`, `scales` (1.4.0).
+  `arrow` (26.0.1), `bit64` (4.6.0.1), `collapse` (2.1.7), `data.table` (1.18.2.1), `DBI` (1.3.0), `digest`, `duckdb` (1.5.4.2), `fixest` (0.14.0), `ggplot2` (4.0.2), `haven`, `jsonlite` (2.0.0), `patchwork`, `readxl`, `scales` (1.4.0).
   ```r
-  install.packages(c("arrow", "bit64", "collapse", "data.table", "DBI", "duckdb", "fixest", "ggplot2", "haven", "jsonlite", "readxl", "scales"))
+  install.packages(c("arrow", "bit64", "collapse", "data.table", "DBI", "digest", "duckdb", "fixest", "ggplot2", "haven", "jsonlite", "patchwork", "readxl", "scales"))
   ```
 - **Python version:** Python 3.12.8 (Python >= 3.11 required for Stage 1 `build/` only). Install dependencies with `pip install -r requirements.txt`.
 - **LaTeX:** MiKTeX 24.1 (`pdflatex` 4.18 + `bibtex`); TeX Live 2024+ on macOS/Linux works identically.

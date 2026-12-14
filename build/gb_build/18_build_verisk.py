@@ -7,7 +7,8 @@
 import glob, os, re, sqlite3, zipfile
 import pandas as pd
 
-ROOT = 'D:/Housing Data/gb_digimap'
+import config
+ROOT = (config.RAW / 'gb_digimap').as_posix()
 RAW, TILES, TMP = f'{ROOT}/raw/verisk', f'{ROOT}/tiles', f'{ROOT}/tmp'
 os.makedirs(TILES, exist_ok=True); os.makedirs(TMP, exist_ok=True)
 KEEP = ['uprn', 'uprn_count', 'verisk_building_id', 'premise_age', 'premise_year', 'premise_use', 'premise_type',

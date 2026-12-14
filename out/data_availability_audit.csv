@@ -1,56 +1,63 @@
 group,slug,tier,access,path,exists,size_mb,n_rows
-uk_core_built,q1_pairs_365_ext,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/q1_pairs_365_ext.parquet,TRUE,14.44,175282
-uk_core_built,q1_same_lr,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/q1_same_lr.parquet,TRUE,13.13,175282
-uk_core_built,ms_stock,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/ms_stock.parquet,TRUE,154.43,10784399
-uk_core_built,r_full_A,1,licence/open,D:/Housing Analysis/HOUSING_YIELDS_20261104/data/r_full_A.parquet,TRUE,30.59,1223951
-uk_auxiliary_built,combined_council_tax_bands,1,FOI + scraped public lookups,C:/Users/A2110141/Dropbox/Work/Research/Projects/council-tax-bands-ew/combined_council_tax_bands.parquet,TRUE,1250.19,22789509
-standardized_record,anz_area_nsw,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_nsw.parquet,TRUE,97.04,3378058
-standardized_record,anz_area_nz,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_nz.parquet,TRUE,30.32,1340854
-standardized_record,anz_area_sa,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_sa.parquet,TRUE,3.16,158913
-standardized_record,anz_area_vic,3,open,D:/Housing Analysis/STD_20261114/records/anz_area_vic.parquet,TRUE,0.86,48828
-standardized_record,at_statistik,3,open,D:/Housing Analysis/STD_20261114/records/at_statistik.parquet,TRUE,0.2,6191
-standardized_record,bg_sofiaplan,3,open,D:/Housing Analysis/STD_20261114/records/bg_sofiaplan.parquet,TRUE,0.4,13190
-standardized_record,ca_cma_statcan_crea,3,open,D:/Housing Analysis/STD_20261114/records/ca_cma_statcan_crea.parquet,TRUE,0.5,27551
-standardized_record,chile_efh,2,registration,D:/Housing Analysis/STD_20261114/records/chile_efh.parquet,TRUE,1.61,46281
-standardized_record,es_bde_eff,2,registration (Banco de Espana EFF microdata request/conditions; the exact route used for the files on disk is not recorded),D:/Housing Analysis/STD_20261114/records/es_bde_eff.parquet,TRUE,1.25,33602
-standardized_record,fi_statfin,3,open,D:/Housing Analysis/STD_20261114/records/fi_statfin.parquet,TRUE,1.66,97774
-standardized_record,fr_carte_loyers,3,open,D:/Housing Analysis/STD_20261114/records/fr_carte_loyers.parquet,TRUE,58.43,1312336
-standardized_record,gb_ehs,2,registration,D:/Housing Analysis/STD_20261114/records/gb_ehs.parquet,TRUE,1.38,33389
-standardized_record,gb_mvs2024,2,registration,D:/Housing Analysis/STD_20261114/records/gb_mvs2024.parquet,TRUE,0.87,19907
-standardized_record,gb_was,2,registration,D:/Housing Analysis/STD_20261114/records/gb_was.parquet,TRUE,0.31,7179
-standardized_record,gb_zoopla_lr,1,licence,D:/Housing Analysis/STD_20261114/records/gb_zoopla_lr.parquet,TRUE,1617.89,28607516
-standardized_record,germany_rwi_redx,3,open,D:/Housing Analysis/STD_20261114/records/germany_rwi_redx.parquet,TRUE,26.02,870784
-standardized_record,global_grid_liotta,3,open,D:/Housing Analysis/STD_20261114/records/global_grid_liotta.parquet,TRUE,20.18,237670
-standardized_record,hist_paris_amsterdam,1,open,D:/Housing Analysis/STD_20261114/records/hist_paris_amsterdam.parquet,TRUE,2.4,100906
-standardized_record,hk_rvd,3,open,D:/Housing Analysis/STD_20261114/records/hk_rvd.parquet,TRUE,0.22,9923
-standardized_record,iceland_hms,1,open,D:/Housing Analysis/STD_20261114/records/iceland_hms.parquet,TRUE,7.07,257928
-standardized_record,ie_rtb_ppr,3,open,D:/Housing Analysis/STD_20261114/records/ie_rtb_ppr.parquet,TRUE,6.76,137291
-standardized_record,indonesia_ifls,2,registration,D:/Housing Analysis/STD_20261114/records/indonesia_ifls.parquet,TRUE,1.9,77114
-standardized_record,israel_cbs,3,open,D:/Housing Analysis/STD_20261114/records/israel_cbs.parquet,TRUE,0.3,8406
-standardized_record,italy_shiw,2,"open (direct download, no registration; microdata page checked 2026-11-14)",D:/Housing Analysis/STD_20261114/records/italy_shiw.parquet,TRUE,7.66,237516
-standardized_record,korea_seoul,1,open,D:/Housing Analysis/STD_20261114/records/korea_seoul.parquet,TRUE,362.48,9414946
-standardized_record,latam_listings,3,open,D:/Housing Analysis/STD_20261114/records/latam_listings.parquet,TRUE,0.92,16321
-standardized_record,lu_observatoire,3,open,D:/Housing Analysis/STD_20261114/records/lu_observatoire.parquet,TRUE,0.15,3258
-standardized_record,mexico_envi_enfih,2,open,D:/Housing Analysis/STD_20261114/records/mexico_envi_enfih.parquet,TRUE,2.95,93488
-standardized_record,national_us_metro,3,open,D:/Housing Analysis/STD_20261114/records/national_us_metro.parquet,TRUE,0.43,14581
-standardized_record,no_ssb,3,open,D:/Housing Analysis/STD_20261114/records/no_ssb.parquet,TRUE,0.69,26649
-standardized_record,pt_ine,3,open,D:/Housing Analysis/STD_20261114/records/pt_ine.parquet,TRUE,1.43,55598
-standardized_record,sg_hdb,1,open,D:/Housing Analysis/STD_20261114/records/sg_hdb.parquet,TRUE,22.33,1206445
-standardized_record,slovenia_gurs_etn,1,open,D:/Housing Analysis/STD_20261114/records/slovenia_gurs_etn.parquet,TRUE,13.06,422492
-standardized_record,south_africa_nids,2,registration,D:/Housing Analysis/STD_20261114/records/south_africa_nids.parquet,TRUE,2.08,53782
-standardized_record,spain_area,3,open,D:/Housing Analysis/STD_20261114/records/spain_area.parquet,TRUE,37.75,1082611
-standardized_record,taiwan,1,open,D:/Housing Analysis/STD_20261114/records/taiwan.parquet,TRUE,105.67,2521108
-standardized_record,us_acs_puma,3,open,D:/Housing Analysis/STD_20261114/records/us_acs_puma.parquet,TRUE,143.21,5843145
-standardized_record,us_ahs,1,open,D:/Housing Analysis/STD_20261114/records/us_ahs.parquet,TRUE,33.4,927042
-standardized_record,us_ce,2,open (but www.bls.gov returns 403 to scripts; files must be fetched in a browser by the user),D:/Housing Analysis/STD_20261114/records/us_ce.parquet,TRUE,17.9,529554
-standardized_record,us_nyc_firstmover,1,open,D:/Housing Analysis/STD_20261114/records/us_nyc_firstmover.parquet,TRUE,36.05,1257069
-standardized_record,us_rhfs2024,2,open,D:/Housing Analysis/STD_20261114/records/us_rhfs2024.parquet,TRUE,0.32,6278
-standardized_record,us_safmr_uad_zip,3,open,D:/Housing Analysis/STD_20261114/records/us_safmr_uad_zip.parquet,TRUE,54.75,2948363
-standardized_record,us_sf_rentboard,3,open,D:/Housing Analysis/STD_20261114/records/us_sf_rentboard.parquet,TRUE,15.64,247632
-standardized_record,us_zillow_metro,3,open,D:/Housing Analysis/STD_20261114/records/us_zillow_metro.parquet,TRUE,97.11,3571848
-standardized_record,sg_ura,1,registration,D:/Housing Analysis/STD_20261114/records/sg_ura.parquet,TRUE,12.98,583269
-standardized_record,ae_dubai,1,open (third-party mirrors),D:/Housing Analysis/STD_20261114/records/ae_dubai.parquet,TRUE,201.34,5903235
-standardized_record,uy_efhu,2,open,D:/Housing Analysis/STD_20261114/records/uy_efhu.parquet,TRUE,0.28,9311
-standardized_record,us_scf_hist,2,open,D:/Housing Analysis/STD_20261114/records/us_scf_hist.parquet,TRUE,1.71,77099
-standardized_record,gb_boe_nmg,auxiliary,open,D:/Housing Analysis/STD_20261114/records/gb_boe_nmg.parquet,FALSE,,
-standardized_record,lu_bcl_hfcs,2,application,D:/Housing Analysis/STD_20261114/records/lu_bcl_hfcs.parquet,FALSE,,
+uk_core_built,q1_pairs_365_ext,1,licence/open,$HPM_BUILT/q1_pairs_365_ext.parquet,TRUE,14.44,175282
+uk_core_built,q1_same_lr,1,licence/open,$HPM_BUILT/q1_same_lr.parquet,TRUE,13.13,175282
+uk_core_built,ms_stock,1,licence/open,$HPM_BUILT/ms_stock.parquet,TRUE,154.43,10784399
+uk_core_built,r_full_A,1,licence/open,$HPM_BUILT/r_full_A.parquet,TRUE,30.59,1223951
+uk_auxiliary_built,combined_council_tax_bands,1,FOI + scraped public lookups,$HPM_CTBANDS,TRUE,1250.19,22789509
+standardized_record,anz_area_nsw,3,open,$HPM_STD/anz_area_nsw.parquet,TRUE,97.04,3378058
+standardized_record,anz_area_nz,3,open,$HPM_STD/anz_area_nz.parquet,TRUE,30.32,1340854
+standardized_record,anz_area_sa,3,open,$HPM_STD/anz_area_sa.parquet,TRUE,3.16,158913
+standardized_record,anz_area_vic,3,open,$HPM_STD/anz_area_vic.parquet,TRUE,0.86,48828
+standardized_record,at_statistik,3,open,$HPM_STD/at_statistik.parquet,TRUE,0.2,6191
+standardized_record,bg_sofiaplan,3,open,$HPM_STD/bg_sofiaplan.parquet,TRUE,0.4,13190
+standardized_record,ca_cma_statcan_crea,3,open,$HPM_STD/ca_cma_statcan_crea.parquet,TRUE,0.5,27551
+standardized_record,chile_efh,2,registration,$HPM_STD/chile_efh.parquet,TRUE,1.61,46281
+standardized_record,es_bde_eff,2,registration (Banco de Espana EFF microdata request/conditions; the exact route used for the files on disk is not recorded),$HPM_STD/es_bde_eff.parquet,TRUE,1.25,33602
+standardized_record,fi_statfin,3,open,$HPM_STD/fi_statfin.parquet,TRUE,1.66,97774
+standardized_record,fr_carte_loyers,3,open,$HPM_STD/fr_carte_loyers.parquet,TRUE,58.43,1312336
+standardized_record,gb_ehs,2,registration,$HPM_STD/gb_ehs.parquet,TRUE,1.38,33389
+standardized_record,gb_mvs2024,2,registration,$HPM_STD/gb_mvs2024.parquet,TRUE,0.87,19907
+standardized_record,gb_was,2,registration,$HPM_STD/gb_was.parquet,TRUE,0.31,7179
+standardized_record,gb_zoopla_lr,1,licence,$HPM_STD/gb_zoopla_lr.parquet,TRUE,1617.89,28607516
+standardized_record,germany_rwi_redx,3,open,$HPM_STD/germany_rwi_redx.parquet,TRUE,26.02,870784
+standardized_record,global_grid_liotta,3,open,$HPM_STD/global_grid_liotta.parquet,TRUE,20.18,237670
+standardized_record,hist_paris_amsterdam,1,open,$HPM_STD/hist_paris_amsterdam.parquet,TRUE,2.4,100906
+standardized_record,hk_rvd,3,open,$HPM_STD/hk_rvd.parquet,TRUE,0.22,9923
+standardized_record,iceland_hms,1,open,$HPM_STD/iceland_hms.parquet,TRUE,7.07,257928
+standardized_record,ie_rtb_ppr,3,open,$HPM_STD/ie_rtb_ppr.parquet,TRUE,6.76,137291
+standardized_record,indonesia_ifls,2,registration,$HPM_STD/indonesia_ifls.parquet,TRUE,1.9,77114
+standardized_record,israel_cbs,3,open,$HPM_STD/israel_cbs.parquet,TRUE,0.3,8406
+standardized_record,italy_shiw,2,"open (direct download, no registration; microdata page checked 2026-11-14)",$HPM_STD/italy_shiw.parquet,TRUE,7.66,237516
+standardized_record,korea_seoul,1,open,$HPM_STD/korea_seoul.parquet,TRUE,362.48,9414946
+standardized_record,latam_listings,3,open,$HPM_STD/latam_listings.parquet,TRUE,0.92,16321
+standardized_record,lu_observatoire,3,open,$HPM_STD/lu_observatoire.parquet,TRUE,0.15,3258
+standardized_record,mexico_envi_enfih,2,open,$HPM_STD/mexico_envi_enfih.parquet,TRUE,2.95,93488
+standardized_record,national_us_metro,3,open,$HPM_STD/national_us_metro.parquet,TRUE,0.43,14581
+standardized_record,no_ssb,3,open,$HPM_STD/no_ssb.parquet,TRUE,0.69,26649
+standardized_record,pt_ine,3,open,$HPM_STD/pt_ine.parquet,TRUE,1.43,55598
+standardized_record,sg_hdb,1,open,$HPM_STD/sg_hdb.parquet,TRUE,22.33,1206445
+standardized_record,slovenia_gurs_etn,1,open,$HPM_STD/slovenia_gurs_etn.parquet,TRUE,13.06,422492
+standardized_record,south_africa_nids,2,registration,$HPM_STD/south_africa_nids.parquet,TRUE,2.08,53782
+standardized_record,spain_area,3,open,$HPM_STD/spain_area.parquet,TRUE,37.75,1082611
+standardized_record,taiwan,1,open,$HPM_STD/taiwan.parquet,TRUE,105.67,2521108
+standardized_record,us_acs_puma,3,open,$HPM_STD/us_acs_puma.parquet,TRUE,143.21,5843145
+standardized_record,us_ahs,1,open,$HPM_STD/us_ahs.parquet,TRUE,33.4,927042
+standardized_record,us_ce,2,open (but www.bls.gov returns 403 to scripts; files must be fetched in a browser by the user),$HPM_STD/us_ce.parquet,TRUE,17.9,529554
+standardized_record,us_nyc_firstmover,1,open,$HPM_STD/us_nyc_firstmover.parquet,TRUE,36.05,1257069
+standardized_record,us_rhfs2024,2,open,$HPM_STD/us_rhfs2024.parquet,TRUE,0.32,6278
+standardized_record,us_safmr_uad_zip,3,open,$HPM_STD/us_safmr_uad_zip.parquet,TRUE,54.75,2948363
+standardized_record,us_sf_rentboard,3,open,$HPM_STD/us_sf_rentboard.parquet,TRUE,15.64,247632
+standardized_record,us_zillow_metro,3,open,$HPM_STD/us_zillow_metro.parquet,TRUE,97.11,3571848
+standardized_record,sg_ura,1,registration,$HPM_STD/sg_ura.parquet,TRUE,12.98,583269
+standardized_record,ae_dubai,1,open (third-party mirrors),$HPM_STD/ae_dubai.parquet,TRUE,201.34,5903235
+standardized_record,uy_efhu,2,open,$HPM_STD/uy_efhu.parquet,TRUE,0.28,9311
+standardized_record,us_scf_hist,2,open,$HPM_STD/us_scf_hist.parquet,TRUE,1.71,77099
+standardized_record,gb_boe_nmg,auxiliary,open,$HPM_STD/gb_boe_nmg.parquet,FALSE,,
+standardized_record,lu_bcl_hfcs,2,application,$HPM_STD/lu_bcl_hfcs.parquet,FALSE,,
+standardized_record,bulgaria_ihs,2,registration,$HPM_STD/bulgaria_ihs.parquet,TRUE,0.18,9138
+standardized_record,gambia_ihs,2,registration,$HPM_STD/gambia_ihs.parquet,TRUE,0.26,19058
+standardized_record,georgia_ihs,2,open,$HPM_STD/georgia_ihs.parquet,TRUE,0.42,24954
+standardized_record,palestine_pecs,2,registration,$HPM_STD/palestine_pecs.parquet,TRUE,0.12,7068
+standardized_record,tajikistan_tlss,2,registration,$HPM_STD/tajikistan_tlss.parquet,TRUE,0.04,1690
+standardized_record,us_psid,2,registration,$HPM_STD/us_psid.parquet,TRUE,0.63,35646
+standardized_record,us_sec_absee,1,open,$HPM_STD/us_sec_absee.parquet,TRUE,0.22,4954

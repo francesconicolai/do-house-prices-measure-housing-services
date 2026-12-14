@@ -29,7 +29,8 @@
 import re, sys, numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 warnings.filterwarnings('ignore')
-H = Path('D:/Housing Data'); O = Path(__file__).parent / 'results'; O.mkdir(exist_ok=True)
+import config
+H = config.RAW; O = config.RESULTS; O.mkdir(parents=True, exist_ok=True)
 SEED = 20261113
 KEY_MODE = sys.argv[sys.argv.index('--key') + 1] if '--key' in sys.argv else 'tenancy'
 SEEDS = '--no-seeds' not in sys.argv

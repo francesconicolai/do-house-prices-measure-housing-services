@@ -23,7 +23,8 @@ import numpy as np
 import pandas as pd
 import pyfixest as pf
 
-RAW = Path('D:/Housing Data/worldwide_rent_price_20261113/raw/RP258/extracted/ForReplication/data')
+import config
+RAW = config.RAW / 'worldwide_rent_price_20261113/raw/RP258/extracted/ForReplication/data'
 OUT = Path(__file__).resolve().parent
 
 

@@ -15,12 +15,13 @@
 # Outputs: intl/us_acs/results/diamond_supply.csv. Run: py intl/us_acs/diamond_supply.py
 import re, zipfile, numpy as np, pandas as pd
 from pathlib import Path
-O = Path(__file__).parent / 'results'; DD = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data')
-RAW = Path('D:/Housing Data/us_census_decennial_pums/raw')
+import config
+O = config.RESULTS; DD = config.BUILT
+RAW = config.RAW / 'us_census_decennial_pums/raw'
 rng = np.random.default_rng(2016)
 # ---------------- Saiz -> 2023 MSA
-S = pd.read_stata('D:/Housing Data/us_saiz_supply/raw/saiz_supply.dta'); S['code'] = S.msanecma.astype(int).astype(str).str.zfill(4)
-C = pd.read_excel('D:/Housing Data/boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).dropna(subset=['FIPS County Code'])
+S = pd.read_stata(config.RAW / 'us_saiz_supply/raw/saiz_supply.dta'); S['code'] = S.msanecma.astype(int).astype(str).str.zfill(4)
+C = pd.read_excel(config.RAW / 'boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).dropna(subset=['FIPS County Code'])
 C = C[C['Metropolitan/Micropolitan Statistical Area'] == 'Metropolitan Statistical Area']; C['cty'] = C['FIPS State Code'] + C['FIPS County Code']
 c2a = dict(zip(C.cty, 'M' + C['CBSA Code']))
 rows = []
@@ -136,7 +137,7 @@ print(R.round(3).to_string(index=False))
 # implied inverse supply elasticity for selected metros (main spec): g0 + g1 z_unaval + g2 z_WRLURI
 m = R[R.spec == 'stacked 1980-90 and 1990-2000'].pivot(index='series', columns='term', values='estimate')
 sel = P[P.period == '1980-1990'].set_index('area')
-TT = pd.read_excel('D:/Housing Data/boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).drop_duplicates('CBSA Code').set_index('CBSA Code')['CBSA Title']
+TT = pd.read_excel(config.RAW / 'boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).drop_duplicates('CBSA Code').set_index('CBSA Code')['CBSA Title']
 names = {a: TT.get(a[1:], a) for a in sel.index}
 for a in sel.index:
     if re.search(r'San Francisco-Oakland|San Jose|New York-Newark|Los Angeles|Houston|Atlanta|Boston-Cambridge|Detroit|Dallas', names[a]):

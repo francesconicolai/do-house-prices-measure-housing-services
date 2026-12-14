@@ -11,7 +11,7 @@ Statistics Norway (SSB) StatBank extracts: rental market survey 09897 (hedonic p
 | nordic_stats\raw\no\06035.csv.gz | 570620 | d564e4f9b5cebda1ca4d1690fd47c534e7adf3877e4ea903b800a1b20117a642 |
 | nordic_stats\raw\no\14545.csv.gz | 19145 | f6967c0388098be146496b15e3e58246faf25525c1971a13b55666541195113e |
 | nordic_stats\raw\no\14310.csv.gz | 104370 | 72a449bf342a3a1336de554875f6a13453f0ff3c5ce115e73665e147557909ee |
-| C:\Users\A2110141\Dropbox\Work\Research\Projects\Owning_Is_Not_Renting\std\geo\no_ssb_units.parquet | 36012 | 2a788916070f2baf02ef4d0b4ffa5fbd45d71e9250629d2a301c4c4b2634aa1a |
+| <PROJECT_ROOT>/std\geo\no_ssb_units.parquet | 36012 | 2a788916070f2baf02ef4d0b4ffa5fbd45d71e9250629d2a301c4c4b2634aa1a |
 
 
 Records: 26,649 rows; records sha256 4768452ca05b9295497b3e4d4ec5253e96221e47fd740c9cc44724ba26899ecd.

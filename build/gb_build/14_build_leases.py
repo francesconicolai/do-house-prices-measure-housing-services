@@ -9,8 +9,9 @@
 # estimation script). Output: data/leases.parquet (uprn, lease_date, term_years, start_d, expiry, term_text).
 # Run with: py -I build_leases.py
 import duckdb
-SRC = 'D:/Housing Data/gb_hmlr_registered_leases/extracted/LEASES_FULL_2026_10.csv'
-OUT = 'D:/Housing Analysis/HOUSING_YIELDS_20261104/data/leases.parquet'
+import config
+SRC = (config.RAW / 'gb_hmlr_registered_leases/extracted/LEASES_FULL_2026_10.csv').as_posix()
+OUT = (config.BUILT / 'leases.parquet').as_posix()
 c = duckdb.connect(); c.sql("set enable_progress_bar=false; set threads=8; set memory_limit='24GB'")
 c.sql(f"""create table L as select "OS UPRN" uprn_s, "Date of Lease" dl, "Term" term, "Unique Identifier" uid
   from read_csv('{SRC}', all_varchar=true, header=true, ignore_errors=true, null_padding=true)

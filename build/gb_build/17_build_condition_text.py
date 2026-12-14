@@ -17,8 +17,9 @@
 # Output: data/listing_condition.parquet (one row per listing record).
 import duckdb, time
 from pathlib import Path
-T = time.time(); H = Path(__file__).parent; D = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data')
-NC = 'D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031/listings/native_chunks'
+import config
+T = time.time(); H = Path(__file__).parent; D = config.BUILT
+NC = (config.LINK / 'listings/native_chunks').as_posix()
 c = duckdb.connect(); c.sql("set enable_progress_bar=false; set threads=8; set memory_limit='30GB'; set preserve_insertion_order=false")
 W = "(modernis|moderniz|updat|refurbish|renovat|upgrad|redecorat|re-decorat|decorat|tlc|repair|restor|improvement|attention)"
 NEED = ("\\b(in need of|requir(es|ing)|needs?|would benefit from|could benefit from|ripe for|crying out for|in want of)\\b[^.;!,]{0,30}?" + W

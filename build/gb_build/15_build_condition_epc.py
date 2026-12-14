@@ -9,11 +9,12 @@
 # Output: data/epc_condition.parquet (one row per UPRN x lodgement date).
 import duckdb, time
 from pathlib import Path
-T = time.time(); H = Path(__file__).parent; D = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data')
+import config
+T = time.time(); H = Path(__file__).parent; D = config.BUILT
 import os
 NEW = os.path.join(os.environ.get('HPM_EPC_BULK', os.path.join(os.environ.get('HPM_RAW', 'D:/Housing Data'), 'gb_epc_bulk')), 'certificates-*.csv').replace('\\', '/')
-UCL = 'D:/Housing Data/gb_ucl_house_price_per_sqm/raw/extracted/tranall_link_26122024.csv'
-LEG = 'D:/Housing Data/gb_ubdc_uprn_lookups/derived/legacy_epc_certificates.parquet'
+UCL = (config.RAW / 'gb_ucl_house_price_per_sqm/raw/extracted/tranall_link_26122024.csv').as_posix()
+LEG = (config.RAW / 'gb_ubdc_uprn_lookups/derived/legacy_epc_certificates.parquet').as_posix()
 c = duckdb.connect(); c.sql("set enable_progress_bar=false; set threads=8; set memory_limit='30GB'; set preserve_insertion_order=false")
 c.sql(f"create table U as select distinct uprn from '{D}/base.parquet' where uprn is not null")
 print('UPRNs', c.sql('select count(*) from U').fetchone()[0], flush=True)

@@ -9,7 +9,8 @@ from urllib.parse import urlparse
 import requests
 
 HERE = Path(__file__).resolve().parent
-TARGETS = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data/plot_target_las.csv')
+import config
+TARGETS = config.BUILT / 'plot_target_las.csv'
 BASE = 'https://use-land-property-data.service.gov.uk'
 PAGE = BASE + '/datasets/inspire/download'
 SKIP = {'LEEDS'}  # already downloaded on 2026-11-03

@@ -17,7 +17,8 @@
 import json, numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 warnings.filterwarnings('ignore')
-R = Path('D:/Housing Data/pt_ine_local/raw'); O = Path(__file__).parent / 'results'; O.mkdir(exist_ok=True)
+import config
+R = config.RAW / 'pt_ine_local/raw'; O = config.RESULTS; O.mkdir(parents=True, exist_ok=True)
 QN = {'1st': 1, '2nd': 2, '3rd': 3, '4th': 4}
 
 def load(v, val, cat=None):

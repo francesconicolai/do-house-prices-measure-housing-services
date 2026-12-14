@@ -9,9 +9,10 @@
 #     total_floor_area, current_energy_efficiency, potential_energy_efficiency, property_type, built_form, postcode.
 import zipfile, os, re, sys, duckdb, time
 from pathlib import Path
-Z = Path('D:/Housing Data/gb_epc_recommendations/raw/domestic-csv.zip')
-W = Path('D:/Housing Data/gb_epc_recommendations/work'); W.mkdir(exist_ok=True)
-OUT = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data')
+import config
+Z = config.RAW / 'gb_epc_recommendations/raw/domestic-csv.zip'
+W = config.RAW / 'gb_epc_recommendations/work'; W.mkdir(parents=True, exist_ok=True)
+OUT = config.BUILT
 c = duckdb.connect(str(W / 'build.duckdb')); c.sql("set threads=8; set memory_limit='24GB'; set preserve_insertion_order=false")
 z = zipfile.ZipFile(Z)
 names = {i.filename for i in z.infolist()}

@@ -34,11 +34,12 @@ import numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 from scipy.stats import spearmanr
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250)
-O = Path(__file__).parent / 'results'; DD = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data')
-G = Path('D:/Housing Data/boundaries/us_puma_tract_census')
+import config
+O = config.RESULTS; DD = config.BUILT
+G = config.RAW / 'boundaries/us_puma_tract_census'
 rng = np.random.default_rng(20261115)
 # ---------------- geography
-C = pd.read_excel('D:/Housing Data/boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).dropna(subset=['FIPS County Code'])
+C = pd.read_excel(config.RAW / 'boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).dropna(subset=['FIPS County Code'])
 C = C[C['Metropolitan/Micropolitan Statistical Area'] == 'Metropolitan Statistical Area']
 C['cty'] = C['FIPS State Code'] + C['FIPS County Code']
 def puma_map(f):

@@ -23,10 +23,11 @@ import numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 from scipy.stats import spearmanr
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250)
-O = Path(__file__).parent / 'results'; DD = Path('D:/Housing Analysis/HOUSING_YIELDS_20261104/data')
+import config
+O = config.RESULTS; DD = config.BUILT
 rng = np.random.default_rng(19802000)
 YRS = [1980, 1990, 2000]
-C = pd.read_excel('D:/Housing Data/boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).dropna(subset=['FIPS County Code'])
+C = pd.read_excel(config.RAW / 'boundaries/us_cbsa_census/raw/list1_2023.xlsx', header=2, dtype=str).dropna(subset=['FIPS County Code'])
 TITLE = C.drop_duplicates('CBSA Code').set_index('CBSA Code')['CBSA Title']
 
 def load(y):

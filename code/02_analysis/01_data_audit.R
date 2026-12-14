@@ -31,7 +31,7 @@ core_audit <- rbindlist(lapply(core_files, function(f) {
     slug = sub("\\.parquet$", "", f),
     tier = "1",
     access = "licence/open",
-    path = p,
+    path = paste0("$HPM_BUILT/", f),
     exists = ex,
     size_mb = if (ex) round(file.info(p)$size / 1e6, 2) else NA_real_,
     n_rows = count_parquet(p)
@@ -45,7 +45,7 @@ ct_audit <- data.table(
   slug = "combined_council_tax_bands",
   tier = "1",
   access = "FOI + scraped public lookups",
-  path = PATHS$ctbands,
+  path = "$HPM_CTBANDS",
   exists = ex_ct,
   size_mb = if (ex_ct) round(file.info(PATHS$ctbands)$size / 1e6, 2) else NA_real_,
   n_rows = count_parquet(PATHS$ctbands)
@@ -65,7 +65,7 @@ std_audit <- rbindlist(lapply(seq_len(nrow(reg)), function(i) {
     slug = sl,
     tier = as.character(reg$tier[i]),
     access = as.character(reg$access[i]),
-    path = p,
+    path = paste0("$HPM_STD/", basename(p)),
     exists = ex,
     size_mb = if (ex) round(file.info(p)$size / 1e6, 2) else NA_real_,
     n_rows = count_parquet(p)

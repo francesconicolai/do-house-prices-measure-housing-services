@@ -21,7 +21,8 @@ from pathlib import Path
 from top_mech_common import build
 from iv_config import PPD
 warnings.filterwarnings('ignore')
-H = Path(__file__).parent; O = H / 'results'
+import config
+H = Path(__file__).parent; O = config.RESULTS
 LOG = open(H / 'logs_mech_htb_london.txt', 'w', encoding='utf-8'); T0 = time.time()
 def log(*a):
     s = ' '.join(str(x) for x in a); line = f'[{time.time()-T0:6.0f}s] {s}'; print(line, flush=True); LOG.write(line + '\n'); LOG.flush()

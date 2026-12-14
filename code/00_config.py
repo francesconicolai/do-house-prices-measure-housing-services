@@ -1,6 +1,6 @@
 """
 Central Python configuration for Replication Package
-"Do House Prices Measure Housing Services?"
+"Do House Prices and Rents Measure the Same Housing Services?"
 Authors: Francesco Nicolai and Simona Risteska
 
 All external data paths are controlled by environment variables (HPM_* with
@@ -29,10 +29,16 @@ PARENT_REPO = PKG_ROOT.parent
 RAW_DIR = Path(_env("HPM_RAW", "WRCB_RAW", "D:/Housing Data"))
 BUILT_DIR = Path(_env("HPM_BUILT", "WRCB_BUILT", "D:/Housing Analysis/HOUSING_YIELDS_20261104/data"))
 STD_DIR = Path(_env("HPM_STD", "WRCB_STD", "D:/Housing Analysis/STD_20261114/records"))
-LISTINGS_DIR = Path(_env(
+LINK_DIR = Path(_env(
+    "HPM_LINK",
     "HPM_LISTINGS_RAW",
-    None,
     "D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031",
+))
+LISTINGS_DIR = LINK_DIR
+ZOOPLA_RAW_DIR = Path(_env(
+    "HPM_ZOOPLA_RAW",
+    None,
+    "Dropbox/Work/Datasets/Zoopla/Dataset",
 ))
 CTBANDS_PARQUET = Path(_env(
     "HPM_CTBANDS",

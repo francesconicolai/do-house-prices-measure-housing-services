@@ -23,11 +23,12 @@
 import glob, os, numpy as np, pandas as pd, pyfixest as pf, warnings
 from pathlib import Path
 warnings.filterwarnings('ignore'); pd.set_option('display.width', 250)
-H = Path(__file__).parent; O = H / 'results'
+import config
+H = Path(__file__).parent; O = config.RESULTS
 LOG = open(H / 'logs_ehcs_extensions.txt', 'w', encoding='utf-8')
 def log(*a):
     s = ' '.join(str(x) for x in a); print(s, flush=True); LOG.write(s + '\n'); LOG.flush()
-U = 'D:/Housing Data/uk_ukds/raw'
+U = (config.RAW / 'uk_ukds/raw').as_posix()
 ROUNDS = [('2002-03', f'{U}/SN6103'), ('2003-04', f'{U}/SN6104'), ('2004-05', f'{U}/SN6105'), ('2005-06', f'{U}/SN6106'), ('2006-07', f'{U}/SN6449'),
           ('2007-08', f'{U}/ehs_stock/6612_ehs_stock_2007-08'), ('2008-09', f'{U}/SN6804')]
 ENG = {'A': 20000, 'B': 46000, 'C': 60000, 'D': 78000, 'E': 104000, 'F': 140000, 'G': 240000, 'H': 400000}

@@ -121,7 +121,12 @@ lines_t12 <- c(
   sprintf("GB WAS Rd.\\ 7: top/bottom inc.\\ decile & %s & %.2f & %.2f & & %.2f \\\\",
           fmt_int(was_inc$N), was_inc$top_over_bottom_RE_h, was_inc$top_over_bottom_R041, was_inc$top_over_bottom_W),
   {
-    psid_inc <- fread(file.path(PATHS$out, "Z_psid_household_incidence.csv"))
+    psid_path <- if (file.exists(file.path(PATHS$out, "upstream", "Z_psid_household_incidence.csv"))) {
+      file.path(PATHS$out, "upstream", "Z_psid_household_incidence.csv")
+    } else {
+      file.path(PATHS$out, "Z_psid_household_incidence.csv")
+    }
+    psid_inc <- fread(psid_path)
     pi1  <- psid_inc[grepl("^Income", ranking) & decile == 1L][1L]
     pi10 <- psid_inc[grepl("^Income", ranking) & decile == 10L][1L]
     pw1  <- psid_inc[grepl("^Net worth", ranking) & decile == 1L][1L]
