@@ -2,7 +2,7 @@
 """
 run_build.py -- Master Python driver for Stage 1 (raw-to-built panels).
 
-Paper:   Do House Prices Measure Housing Services?
+Paper:   Do House Prices and Rents Measure the Same Housing Services?
 Authors: Francesco Nicolai and Simona Risteska
 
 Usage (from replication_package/build/):
@@ -48,7 +48,7 @@ def main() -> int:
     cfg = SourceFileLoader("pkg_cfg", str(PKG_ROOT / "code" / "00_config.py")).load_module()
 
     print("=" * 68)
-    print("Do House Prices Measure Housing Services? - Build Driver")
+    print("Do House Prices and Rents Measure the Same Housing Services? - Build Driver")
     print(f"HPM_RAW:   {cfg.RAW_DIR}")
     print(f"HPM_BUILT: {cfg.BUILT_DIR}")
     print(f"HPM_STD:   {cfg.STD_DIR}")

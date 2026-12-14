@@ -42,12 +42,14 @@ python check_paper_sync.py
 
 - **Open public portals (no account required):** Taiwan PLVR (`plvr.land.moi.gov.tw`), NYC FirstMover + DOF Rolling Sales, Seoul RTMS (`data.seoul.go.kr`, `rt.molit.go.kr`), Singapore HDB (`data.gov.sg`), Dubai DLD/Ejari, US AHS (`www2.census.gov/programs-surveys/ahs/`), US BLS CE, US Census RHFS, US Federal Reserve SCF, US SEC EDGAR ABS-EE CMBS (`efts.sec.gov`), Italy SHIW (`bancaditalia.it`), Mexico ENVI/ENFIH (`inegi.org.mx`), Uruguay ECH/EFHU, Georgia IHS (`geostat.ge`), historical Paris & Amsterdam (Korevaar CC BY 4.0), and open national registers/grids in Australia (NSW/SA/Vic), New Zealand, Finland, France, Germany, Hong Kong, Ireland, Israel, Luxembourg, Norway, Portugal, Spain, and the 160-city global grid.
 - **Free registration portals:** US PSID (`simba.isr.umich.edu`), Singapore URA API (`eservice.ura.gov.sg`), Spain EFF (`bde.es`), Chile EFH (`efhweb.cl`), Indonesia IFLS (`rand.org`), South Africa NIDS (`datafirst.uct.ac.za`), India MoSPI NSS 76 & NSS 77 AIDIS (`microdata.gov.in`), and World Bank Microdata surveys for Bulgaria, Gambia, Palestine, and Tajikistan (`microdata.worldbank.org`).
+- **Standardized corpus scope (45 headline vs. 55 total in `ALL_STD.csv`):** The standardized engine processes 55 datasets (`build/std/adapters/`). Ten are excluded from the 45-dataset residential headline corpus for documented data-quality, scope, or licence reasons (`iceland_hms` benefit-selected leases and unconfirmed LMI boundary terms; `slovenia_gurs_etn` under-reported rents and weak IV; `us_sec_absee` commercial CMBS used in Section 6.4 only; `ca_cma_statcan_crea` CREA consent requirement; `bg_sofiaplan` pending licence confirmation; and five flagged/index-only area series `national_us_metro`, `anz_area_vic`, `at_statistik`, `us_safmr_uad_zip`, `us_zillow_metro`). See [DATA.md Section 2.4](DATA.md#24-why-10-of-the-55-standardized-datasets-are-excluded-from-the-45-dataset-headline-corpus) for full details.
 - **Exact URLs, dataset slugs, and folder paths for every single source** are documented in [DATA.md](DATA.md).
 
 ### D. Section 7 US Consequences Data
 
 - **US Census AHS (1985--2023 National & 1998--2011 Metropolitan PUFs):** Open at https://www2.census.gov/programs-surveys/ahs/ (`$HPM_RAW/us_census_ahs/raw/`).
 - **US Census ACS 5-year PUMS (2010--14, 2020--24) & Decennial Census PUMS (1980, 1990, 2000):** Open at https://www2.census.gov/programs-surveys/acs/data/pums/ and IPUMS/Census (`$HPM_RAW/us_census_acs/`, `$HPM_RAW/us_census_decennial_pums/`).
+- **US BEA NIPA Table 7.12 (Owner-Occupied Imputed Rent):** Open at https://apps.bea.gov and https://fred.stlouisfed.org/series/DOWNRC1A027NBEA.
 - **Federal Reserve SCF (2004--2022) & NBER TAXSIM 35:** Open at https://www.federalreserve.gov/econres/scfindex.htm and https://taxsim.nber.org/taxsim35/.
 - **Saiz (2010) Land Unavailability & WRLURI:** Open replication archive (`$HPM_RAW/us_saiz_supply/raw/saiz_supply.dta`).
 
@@ -95,10 +97,10 @@ $env:HPM_PYTHON         = "py"
 
 Run all commands from the `replication_package/` root directory:
 
-1. **Obtain raw data and build analysis Parquet panels (Python).** Follow [build/README.md](build/README.md) for exact release versions (including the UBDC/CDRC Zoopla `uk-listings-2013to2021` release) and [DATA.md](DATA.md) for download URLs across all 48 global datasets. Then build and verify:
+1. **Obtain raw data and build analysis Parquet panels (Python).** Follow [build/README.md](build/README.md) for exact release versions (including the UBDC/CDRC Zoopla `uk-listings-2013to2021` release) and [DATA.md](DATA.md) for download URLs across all 55 standardized global datasets (45 in the headline corpus). Then build and verify:
    ```bash
    python build/run_build.py --dry-run      # preview raw-to-built steps
-   python build/run_build.py --stage=all    # build England & Wales + 48 standardized datasets
+   python build/run_build.py --stage=all    # build England & Wales + 55 standardized datasets
    python build/verify_build.py             # verify row counts & means against build/DATA_MANIFEST.md
    ```
 2. **Run core empirical analyses, generate all figures and tables, and compile the PDF (R + LaTeX).**
@@ -141,7 +143,7 @@ Run all commands from the `replication_package/` root directory:
 | `HPM_ZOOPLA_RAW` | `Dropbox/Work/Datasets/Zoopla/Dataset` | Raw Zoopla 139 CSV chunks (safeguarded) |
 | `HPM_LINK` | `D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031` | Frozen listing-to-UPRN linkage directory |
 | `HPM_BUILT` | `D:/Housing Analysis/HOUSING_YIELDS_20261104/data` | Built England and Wales Parquet files |
-| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Standardized engine Parquet records (48 files) |
+| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Standardized engine Parquet records (55 files) |
 | `HPM_CTBANDS` | `../council-tax-bands-ew/combined_council_tax_bands.parquet` | Property-level England and Wales Council Tax bands |
 | `HPM_THREADS` | `min(8, cores - 2)` | `data.table`, `fixest`, and `collapse` threads |
 | `HPM_DUCKDB_THREADS` | `min(12, cores)` | DuckDB worker threads |
@@ -213,7 +215,7 @@ replication_package/
 |   |-- run_build.py          # Master build driver (--stage=gb|std|all, --dry-run, --force)
 |   |-- verify_build.py       # Verifies local HPM_BUILT, HPM_STD, and HPM_CTBANDS vs. DATA_MANIFEST.md
 |   |-- gb_build/             # England & Wales raw-to-built builders (01..13)
-|   `-- std/                  # Standardized global engine (engine.py, SPEC.md, 48 adapters)
+|   `-- std/                  # Standardized global engine (engine.py, SPEC.md, 55 adapters)
 |-- paper/
 |   |-- Do_House_Prices_Measure_Housing_Services.{tex,pdf}
 |   |-- refs.bib, chadstyle.sty, aernobold.{bst,sty}
@@ -226,7 +228,7 @@ replication_package/
     |-- 00_config.py          # Central Python paths and seed
     |-- run_all.R             # Staged master driver (--stage=build|analysis|consequences|exhibits|paper|all)
     |-- lib/                  # helpers.R (IV, Bayesian bootstrap, LaTeX writer), paperfig.R (Okabe-Ito theme)
-    |-- 02_analysis/          # Stage 2 (R): 14 empirical analysis scripts (Sections 3-6 & App A-C)
+    |-- 02_analysis/          # Stage 2 (R): 17 empirical analysis scripts (Sections 3-6 & App A-C)
     |-- 03_consequences/      # Stage 3 (R): Section 7 Economic Consequences scripts + helpers
     `-- 04_exhibits/          # Stage 4 (R): Figures 1-5 and LaTeX table fragment exporters
 ```

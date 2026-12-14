@@ -1,6 +1,6 @@
 # Build Layer (Python): Data Acquisition, Linking, and Panel Construction
 
-**Paper:** *Do House Prices Measure Housing Services?*  
+**Paper:** *Do House Prices and Rents Measure the Same Housing Services?*  
 **Authors:** Francesco Nicolai (BI Norwegian Business School) and Simona Risteska (Warwick Business School)
 
 This folder documents how to obtain every raw dataset used in the paper (exact release versions, study numbers, download URLs, and licence conditions), explains how dwellings are linked across sources, and constructs the analysis Parquet files consumed by the R replication layer (`../code/run_all.R`).
@@ -17,7 +17,7 @@ Set these environment variables before running any build or verification script 
 | `HPM_ZOOPLA_RAW` | `Dropbox/Work/Datasets/Zoopla/Dataset` | Raw Zoopla 139 CSV chunks (safeguarded) |
 | `HPM_LINK` | `D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031` | Frozen listing-to-UPRN linkage directory |
 | `HPM_BUILT` | `D:/Housing Analysis/HOUSING_YIELDS_20261104/data` | Output folder for built England and Wales Parquet files |
-| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Output folder for the 48 standardized global Parquet files |
+| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Output folder for the 55 standardized global Parquet files |
 | `HPM_CTBANDS` | `../council-tax-bands-ew/combined_council_tax_bands.parquet` | Property-level England and Wales Council Tax bands Parquet |
 
 Python requirements (Python >= 3.11): `pip install -r ../requirements.txt` (`duckdb`, `numpy`, `pandas`, `pyarrow`, `pyfixest`, `scipy`, `statsmodels`, `openpyxl`, `pyyaml`).
@@ -68,18 +68,22 @@ Python requirements (Python >= 3.11): `pip install -r ../requirements.txt` (`duc
 | HMLR CCOD & OCOD | Quarterly vintages 2014-17, change files 2017-26, full 2021-01 & 2026-07, monthly OCOD 2017-11 to 2026-11 | **Registration** (HMLR Use Land and Property Data; no unit records published) | https://use-land-property-data.service.gov.uk/ | `gb_ccod/`, `gb_ocod/` |
 | Verisk UKBuildings | Edition 19 (data version October 2025, 31 BNG tiles covering E&W except GB11, 18.5M UPRNs) | **Licence** (EDINA Digimap educational; no sharing, destroy when access ends) | Order GeoPackage tiles via EDINA Digimap | `gb_digimap/raw/verisk/` |
 | Public Lease Extensions (BHM) | `experiments_public.csv` from Baecker-Peral, Hazell, and Mian (AER 2026) | Open | Public AER replication archive | `gb_lease_extensions/` |
+| First-tier Tribunal (Property Chamber) Rents | 6,754 rent determinations linked to addresses | Open (OGL v3) | https://www.gov.uk/residential-property-tribunal-decisions | `uk_extra/raw/tribunal_rents/` |
 | Census 2021, INSPIRE, ASHE, UK HPI, FRED | Census Table 11b (Nomis), INSPIRE 35 LAs, ASHE wages, UK HPI, FRED (`IRLTLT01GBM156N`, `SPASTT01GBM661N`, `GBRPFCEQDSNAQ`) | Open (OGL v3 / FRED) | ONS Nomis, HMLR, FRED | `uk_extra/raw/`, `gb_ukhpi_realtime_vintages/` |
 
 ---
 
-## 3. Global Standardized Corpus (48 Datasets Across Tiers 1-3)
+## 3. Global Standardized Corpus (55 Datasets Across Tiers 1-3; 45 Headline)
 
-All 48 international datasets (39 open-publication datasets reported in the main tables plus 9 restricted/auxiliary datasets) are ingested by the adapters in `build/std/adapters/<slug>.py` into a common Parquet schema (`HPM_STD/<slug>.parquet`) and estimated by `build/std/engine.py` under the protocol in `build/std/SPEC.md`.
+All 55 international datasets (45 datasets across 58 countries in the paper's headline global corpus plus 10 non-headline/excluded datasets retained for transparency) are ingested by the adapters in `build/std/adapters/<slug>.py` into a common Parquet schema (`HPM_STD/<slug>.parquet`) and estimated by `build/std/engine.py` under the protocol in `build/std/SPEC.md`.
 
-See `../DATA.md` for the complete table of download URLs, licences, and raw folders for all 11 Tier 1 unit/block registers, 13 Tier 2 household surveys, and 24 Tier 3 area aggregates. Key publication conditions to note:
-- **Canada (`ca_cma_statcan_crea`):** CREA requires prior written consent before publishing results derived from the MLS Home Price Index.
-- **Iceland (`iceland_hms`):** HMS purchase and lease registers permit reuse with attribution; ancillary LMI small-area boundary terms remain unconfirmed.
-- **Registration-gated international sources:** Singapore URA API (`sg_ura`), Spain EFF (`es_bde_eff`), Chile EFH (`chile_efh`), Indonesia IFLS (`indonesia_ifls`), and South Africa NIDS (`south_africa_nids`) require free user registration and forbid redistribution of unit records.
+See `../DATA.md` (including Section 2.4 on the 10 excluded datasets) for the complete table of download URLs, licences, and raw folders for all 12 Tier 1 unit/block registers (9 headline), 19 Tier 2 household surveys (all 19 headline), and 24 Tier 3 area aggregates (17 headline). Key exclusions and publication conditions to note:
+- **Iceland (`iceland_hms`):** Excluded from the headline corpus because HMS lease registrations are heavily selected toward housing-benefit eligibility (yielding anomalous non-market estimates) and ancillary LMI small-area boundary terms remain unconfirmed.
+- **Slovenia (`slovenia_gurs_etn`):** Excluded from the headline corpus due to documented under-reporting of registered private rents, sparse repeat-sale matches, and weak municipality-by-quarter instruments.
+- **US CMBS Multifamily (`us_sec_absee`):** Commercial institutional apartment buildings; excluded from the residential headline corpus and used directly in Section 6.4 (Table 9 and Appendix Table C.5).
+- **Canada (`ca_cma_statcan_crea`):** CREA requires prior written consent before publishing results derived from the MLS Home Price Index; excluded from all published exhibits.
+- **Bulgaria SofiaPlan (`bg_sofiaplan`):** Excluded pending licence confirmation and concept documentation; Bulgaria is represented at the dwelling level by `bulgaria_ihs` in Tier 2.
+- **Registration-gated international sources:** US PSID (`us_psid`), Singapore URA API (`sg_ura`), Spain EFF (`es_bde_eff`), Chile EFH (`chile_efh`), Indonesia IFLS (`indonesia_ifls`), South Africa NIDS (`south_africa_nids`), India MoSPI NSS 76/77, and World Bank Microdata surveys (`bulgaria_ihs`, `gambia_ihs`, `palestine_pecs`, `tajikistan_tlss`) require free user registration and forbid redistribution of unit records.
 - **Browser-only open downloads:** US BLS Consumer Expenditure PUMD (`us_ce`), Victoria DFFH (`anz_area_vic`), and HUD FMR/SAFMR history block automated scripts and must be downloaded in a browser.
 
 ---
@@ -91,7 +95,7 @@ Run all commands from `replication_package/build/`:
 ```bash
 python run_build.py --dry-run          # preview all build steps
 python run_build.py --stage=gb         # build England & Wales core Parquets (HPM_BUILT)
-python run_build.py --stage=std        # run standardized engine across all 48 datasets (HPM_STD)
+python run_build.py --stage=std        # run standardized engine across all 55 datasets (HPM_STD)
 python run_build.py --stage=all        # run both stages
 python verify_build.py                 # verify local Parquets against DATA_MANIFEST.md
 ```

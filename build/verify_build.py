@@ -80,14 +80,14 @@ def main() -> int:
         con.execute(f"SELECT COUNT(*) FROM read_parquet('{p.as_posix()}')").fetchone()[0]
         for p in std_files
     )
-    std_ok = (len(std_files) == 53 and tot_std == 73_946_139)
+    std_ok = (len(std_files) == 55 and tot_std == 73_986_739)
     if not std_ok:
         ok = False
-    print(f"\nChecking HPM_STD: {len(std_files)}/53 files, {tot_std:,d} rows (expected 73,946,139) -> {'OK' if std_ok else 'DIFF'}")
+    print(f"\nChecking HPM_STD: {len(std_files)}/55 files, {tot_std:,d} rows (expected 73,986,739) -> {'OK' if std_ok else 'DIFF'}")
 
     if cfg.CTBANDS_PARQUET.exists():
         n_ct = con.execute(f"SELECT COUNT(*) FROM read_parquet('{cfg.CTBANDS_PARQUET.as_posix()}')").fetchone()[0]
-        print(f"Checking HPM_CTBANDS: {n_ct:,d} rows -> {'OK' if n_ct == 22_296_172 else 'DIFF'}")
+        print(f"Checking HPM_CTBANDS: {n_ct:,d} rows -> {'OK' if n_ct == 22_789_509 else 'DIFF'}")
     else:
         print(f"Checking HPM_CTBANDS: MISSING ({cfg.CTBANDS_PARQUET})")
         ok = False

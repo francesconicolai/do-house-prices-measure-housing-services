@@ -1,6 +1,6 @@
 # Data Manifest and Verification Benchmarks
 
-**Paper:** *Do House Prices Measure Housing Services?*  
+**Paper:** *Do House Prices and Rents Measure the Same Housing Services?*  
 **Authors:** Francesco Nicolai and Simona Risteska
 
 Generated from the reference data store (`HPM_BUILT`, `HPM_STD`, `HPM_CTBANDS`). After building the datasets with `python run_build.py`, run `python verify_build.py` to check that local row counts, file sizes, and key variable distributions match these benchmarks.
@@ -15,7 +15,7 @@ Generated from the reference data store (`HPM_BUILT`, `HPM_STD`, `HPM_CTBANDS`).
 | HM Land Registry Price Paid Data | `pp-complete.csv`, July 2026 vintage (deeds 1995-01-01 to 2026-05-29) | 1 | 31,346,259 | 1.58 GB (Parquet) |
 | UBDC PPD-to-UPRN Lookup | 2024 release (1995 to January 2022; 0 ambiguous UPRNs) | 1 | 25,921,909 | 498.0 MB |
 | Domestic EPCs & Recommendations | GOV.UK bulk download (2008 to 2026) | bulk ZIPs | 23,636,414 | -- |
-| Council Tax Bands (E&W) | 318 billing authorities (`combined_council_tax_bands.parquet`, 10.63M conflict-free UPRNs) | 1 | 22,296,172 | 1,159.8 MB |
+| Council Tax Bands (E&W) | 318 billing authorities (`combined_council_tax_bands.parquet`, 10.63M conflict-free UPRNs) | 1 | 22,789,509 | 1,159.8 MB |
 
 ---
 
@@ -58,7 +58,7 @@ Generated from the reference data store (`HPM_BUILT`, `HPM_STD`, `HPM_CTBANDS`).
 
 ---
 
-## 4. Standardized Global Parquet Files (`HPM_STD`, 48 Files, 73,884,231 Rows)
+## 4. Standardized Global Parquet Files (`HPM_STD`, 55 Files, 73,986,739 Rows)
 
 | File | Rows | Size (MB) | File | Rows | Size (MB) |
 |---|---:|---:|---|---:|---:|
@@ -69,20 +69,24 @@ Generated from the reference data store (`HPM_BUILT`, `HPM_STD`, `HPM_CTBANDS`).
 | `anz_area_vic.parquet` | 48,828 | 0.8 | `mexico_envi_enfih.parquet` | 93,488 | 2.8 |
 | `at_statistik.parquet` | 6,191 | 0.2 | `national_us_metro.parquet` | 14,581 | 0.4 |
 | `bg_sofiaplan.parquet` | 13,190 | 0.4 | `no_ssb.parquet` | 26,649 | 0.7 |
+| `bulgaria_ihs.parquet` | 9,138 | 0.2 | `palestine_pecs.parquet` | 7,068 | 0.1 |
 | `ca_cma_statcan_crea.parquet` | 27,551 | 0.5 | `pt_ine.parquet` | 55,598 | 1.4 |
 | `chile_efh.parquet` | 46,281 | 1.5 | `sg_hdb.parquet` | 1,206,445 | 21.3 |
 | `es_bde_eff.parquet` | 33,602 | 1.2 | `sg_ura.parquet` | 583,269 | 12.4 |
 | `fi_statfin.parquet` | 97,774 | 1.6 | `slovenia_gurs_etn.parquet` | 422,492 | 12.5 |
 | `fr_carte_loyers.parquet` | 1,312,336 | 55.7 | `south_africa_nids.parquet` | 53,782 | 2.0 |
-| `gb_ehs.parquet` | 33,389 | 1.3 | `spain_area.parquet` | 1,082,611 | 36.0 |
-| `gb_mvs2024.parquet` | 19,907 | 0.8 | `taiwan.parquet` | 2,521,108 | 100.8 |
+| `gambia_ihs.parquet` | 19,058 | 0.2 | `spain_area.parquet` | 1,082,611 | 36.0 |
+| `gb_ehs.parquet` | 33,389 | 1.3 | `taiwan.parquet` | 2,521,108 | 100.8 |
+| `gb_mvs2024.parquet` | 19,907 | 0.8 | `tajikistan_tlss.parquet` | 1,690 | 0.0 |
 | `gb_was.parquet` | 7,179 | 0.3 | `us_acs_puma.parquet` | 5,843,145 | 136.6 |
 | `gb_zoopla_lr.parquet` | 28,607,516 | 1,542.9 | `us_ahs.parquet` | 927,042 | 31.9 |
-| `germany_rwi_redx.parquet` | 870,784 | 24.8 | `us_ce.parquet` | 529,554 | 17.1 |
-| `global_grid_liotta.parquet` | 237,670 | 19.2 | `us_nyc_firstmover.parquet` | 1,257,069 | 34.4 |
+| `georgia_ihs.parquet` | 24,954 | 0.4 | `us_ce.parquet` | 529,554 | 17.1 |
+| `germany_rwi_redx.parquet` | 870,784 | 24.8 | `us_nyc_firstmover.parquet` | 1,257,069 | 34.4 |
+| `global_grid_liotta.parquet` | 237,670 | 19.2 | `us_psid.parquet` | 35,646 | 0.6 |
 | `hist_paris_amsterdam.parquet` | 100,906 | 2.3 | `us_rhfs2024.parquet` | 6,278 | 0.3 |
 | `hk_rvd.parquet` | 9,923 | 0.2 | `us_safmr_uad_zip.parquet` | 2,948,363 | 52.2 |
 | `iceland_hms.parquet` | 257,928 | 6.7 | `us_scf_hist.parquet` | 77,099 | 1.6 |
-| `ie_rtb_ppr.parquet` | 137,291 | 6.4 | `us_sf_rentboard.parquet` | 247,632 | 14.9 |
-| `indonesia_ifls.parquet` | 77,114 | 1.8 | `us_zillow_metro.parquet` | 3,571,848 | 92.6 |
-| `israel_cbs.parquet` | 8,406 | 0.3 | `uy_efhu.parquet` | 9,311 | 0.3 |
+| `ie_rtb_ppr.parquet` | 137,291 | 6.4 | `us_sec_absee.parquet` | 4,954 | 0.2 |
+| `indonesia_ifls.parquet` | 77,114 | 1.8 | `us_sf_rentboard.parquet` | 247,632 | 14.9 |
+| `israel_cbs.parquet` | 8,406 | 0.3 | `us_zillow_metro.parquet` | 3,571,848 | 92.6 |
+| `uy_efhu.parquet` | 9,311 | 0.3 | | | |

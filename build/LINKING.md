@@ -1,6 +1,6 @@
 # How the data are linked
 
-"Do House Prices Measure Housing Services?", Francesco Nicolai and Simona Risteska.
+"Do House Prices and Rents Measure the Same Housing Services?", Francesco Nicolai and Simona Risteska.
 
 The paper's main estimate compares the rent and the price of the same home. This file explains how a rental listing, a
 sale and the home's characteristics are attached to one dwelling in England and Wales. It also explains how the

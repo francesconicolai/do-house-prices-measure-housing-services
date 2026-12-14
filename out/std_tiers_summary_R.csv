@@ -71,14 +71,14 @@ Statistics Finland: rents of non-subsidised rental flats (asvu 13eb) and prices 
 "Zoopla rental (and sale) listings x HM Land Registry Price Paid x EPC, same home (UPRN)",E1,136,0.477675,0.25533,0.66671,0.42808,,,,,
 "Zoopla rental (and sale) listings x HM Land Registry Price Paid x EPC, same home (UPRN)",E1b,64,0.399145,0.19649,0.69815,0.189195,,,,,
 "Zoopla rental (and sale) listings x HM Land Registry Price Paid x EPC, same home (UPRN)",E2,136,0.49781,0.20708,0.69278,0.56572,,,,,
-bulgaria_ihs,E1,66,0.44442,-373.76788,3.13968,0.15086,,,,,
-bulgaria_ihs,E1b,30,0.52754,-1.14911,2.26277,0.06058,,,,,
-bulgaria_ihs,E2,60,0.841135,-8.78455,93.13371,0.977625,,,,,
-gambia_ihs,E1,12,0.304635,0.24097,0.36784,0.171395,,,,,
-georgia_ihs,E1,18,0.49784,0.44137,0.55641,0.31265,,,,,
-palestine_pecs,E1,18,0.20711,0.20491,0.34711,0.17384,,,,,
-tajikistan_tlss,E1,18,0.20411,0.13863,0.27173,0.0599,,,,,
-us_psid,E1,32,0.559905,0.51783,0.5959,0.621315,,,,,
-us_psid,E1b,20,0.54955,0.52085,0.57532,0.54188,,,,,
-us_psid,E2,28,0.564,0.52085,0.59855,0.69929,,,,,
-us_sec_absee,E1,12,0.684055,0.68042,0.68749,0.87805,,,,,
+us_sec_absee,E1,12,0.684055,0.68042,0.68749,0.87805,1,United States (CMBS Multifamily),same commercial property,commercial multifamily NOI/revenue,appraisal
+bulgaria_ihs,E1,66,0.44442,-373.76788,3.13968,0.15086,2,Bulgaria,same survey dwelling,owner hypothetical,self-report value
+bulgaria_ihs,E1b,30,0.52754,-1.14911,2.26277,0.06058,2,Bulgaria,same survey dwelling,owner hypothetical,self-report value
+bulgaria_ihs,E2,60,0.841135,-8.78455,93.13371,0.977625,2,Bulgaria,same survey dwelling,owner hypothetical,self-report value
+gambia_ihs,E1,12,0.304635,0.24097,0.36784,0.171395,2,Gambia,same survey dwelling,owner hypothetical,self-report value
+georgia_ihs,E1,18,0.49784,0.44137,0.55641,0.31265,2,Georgia,same survey dwelling,owner hypothetical,self-report value
+palestine_pecs,E1,18,0.20711,0.20491,0.34711,0.17384,2,Palestine,same survey dwelling,owner hypothetical,self-report value
+tajikistan_tlss,E1,18,0.20411,0.13863,0.27173,0.0599,2,Tajikistan,same survey dwelling,owner hypothetical,self-report value
+us_psid,E1,32,0.559905,0.51783,0.5959,0.621315,2,United States,same survey dwelling,owner hypothetical,self-report value
+us_psid,E1b,20,0.54955,0.52085,0.57532,0.54188,2,United States,same survey dwelling,owner hypothetical,self-report value
+us_psid,E2,28,0.564,0.52085,0.59855,0.69929,2,United States,same survey dwelling,owner hypothetical,self-report value
