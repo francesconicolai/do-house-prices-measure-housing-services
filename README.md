@@ -7,6 +7,8 @@ Self-contained replication package for Tables 1-15, Appendix Tables A.1-C.6, Fig
 
 ![Global Data Coverage by Tier](paper/figures/figureA1_data_coverage_map.png)
 
+If you know of additional rent-and-price datasets (especially unit-level registers, household surveys, or sub-national area panels) that you would suggest adding to this database, please email [Francesco Nicolai](mailto:francesco.nicolai@bi.no) (`francesco.nicolai@bi.no`) or [Simona Risteska](mailto:simona.risteska@wbs.ac.uk) (`simona.risteska@wbs.ac.uk`).
+
 ---
 
 ## 1. How to Obtain the Data
