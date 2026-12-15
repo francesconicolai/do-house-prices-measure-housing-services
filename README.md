@@ -3,7 +3,9 @@
 **Authors:** Francesco Nicolai (BI Norwegian Business School) and Simona Risteska (Warwick Business School)  
 **Manuscript:** `paper/Do_House_Prices_Measure_Housing_Services.tex` (`paper/Do_House_Prices_Measure_Housing_Services.pdf`, December 2026)
 
-Self-contained replication package for Tables 1-15, Appendix Tables A.1-C.6, Figures 1-5, and all empirical statistics in the paper. All analysis, consequences, and exhibit scripts outside Stage 1 (`build/`) are written in **R**.
+Self-contained replication package for Tables 1-15, Appendix Tables A.1-C.6, Figures 1-5, Appendix Figure A.1, and all empirical statistics in the paper. All analysis, consequences, and exhibit scripts outside Stage 1 (`build/`) and Figure A.1 are written in **R**.
+
+![Global Data Coverage by Tier](paper/figures/figureA1_data_coverage_map.png)
 
 ---
 

@@ -121,13 +121,14 @@ STEPS <- list(
   step("consequences", "R", "code/03_consequences/16_us_diamond_supply.R",         output = p_out("consequences", "diamond_supply_compare.csv")),
   step("consequences", "R", "code/03_consequences/16b_us_regulation_1980_2023.R",  output = p_out("consequences", "regulation_capitalisation_iv.csv")),
 
-  # ---- Stage 4: Figures 1-5 and LaTeX table fragments (R) --------------------
+  # ---- Stage 4: Figures 1-5, Appendix Figure A.1, and LaTeX table fragments --
   step("exhibits", "R", "code/04_exhibits/01_figure1_uk_binscatter.R",     output = p_fig("figure1_uk_binscatter.pdf")),
   step("exhibits", "R", "code/04_exhibits/02_figure2_global_forward.R",    output = p_fig("figure_global_forward.pdf")),
   step("exhibits", "R", "code/04_exhibits/03_figure3_scale_ladder.R",      output = p_fig("figure2_scale_ladder.pdf")),
   step("exhibits", "R", "code/04_exhibits/04_figures4_5_mechanisms.R",     output = c(p_fig("figure4_appreciation.pdf"), p_fig("figure5_passthrough.pdf"))),
   step("exhibits", "R", "code/04_exhibits/05_export_journal_tables.R",     output = p_tab("tab2_uk_main.tex")),
-  step("exhibits", "R", "code/04_exhibits/06_export_consequences_tables.R", output = p_tab("tab12_cons_na.tex"))
+  step("exhibits", "R", "code/04_exhibits/06_export_consequences_tables.R", output = p_tab("tab12_cons_na.tex")),
+  step("exhibits", "python", "code/04_exhibits/07_figureA1_data_coverage_map.py", output = p_fig("figureA1_data_coverage_map.pdf"))
 )
 
 # ---- Execute Selected Steps --------------------------------------------------

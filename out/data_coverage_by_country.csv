@@ -1,0 +1,65 @@
+iso3,country,highest_tier,datasets
+FRA,France,1,hist_paris_amsterdam (hist.); fr_carte_loyers; global_grid_liotta
+ISL,Iceland,1,iceland_hms
+NLD,Netherlands,1,hist_paris_amsterdam (hist.); global_grid_liotta
+SGP,Singapore,1,sg_hdb; sg_ura; global_grid_liotta
+SVN,Slovenia,1,slovenia_gurs_etn
+KOR,South Korea,1,korea_seoul
+TWN,Taiwan,1,taiwan
+ARE,United Arab Emirates,1,ae_dubai
+GBR,United Kingdom,1,gb_zoopla_lr; gb_ehs; gb_mvs2024; gb_was; global_grid_liotta
+USA,United States,1,us_nyc_firstmover; us_ahs; us_sec_absee; us_ce; us_psid; us_rhfs2024; us_scf_hist; us_sf_rentboard; us_acs_puma
+BGR,Bulgaria,2,bulgaria_ihs; bg_sofiaplan; global_grid_liotta
+CHL,Chile,2,chile_efh; global_grid_liotta
+COL,Colombia,2,co_dane_ecv_2024; global_grid_liotta
+GMB,Gambia,2,gambia_ihs
+GEO,Georgia,2,georgia_ihs
+IDN,Indonesia,2,indonesia_ifls; global_grid_liotta
+ITA,Italy,2,italy_shiw; global_grid_liotta
+KEN,Kenya,2,ke_knbs_kihbs
+KGZ,Kyrgyz Republic,2,kg_wb_kpms
+MWI,Malawi,2,mw_wb_ihs
+MEX,Mexico,2,mexico_envi_enfih; global_grid_liotta
+MMR,Myanmar,2,mm_wb_mplcs
+NGA,Nigeria,2,ng_wb_ghsp
+PSE,Palestine,2,palestine_pecs
+ZAF,South Africa,2,south_africa_nids; global_grid_liotta
+ESP,Spain,2,es_bde_eff; spain_area; global_grid_liotta
+TJK,Tajikistan,2,tajikistan_tlss
+TZA,Tanzania,2,tz_wb_nps_sdd
+URY,Uruguay,2,uy_efhu; global_grid_liotta
+ARG,Argentina,3,latam_listings; global_grid_liotta
+ARM,Armenia,3,global_grid_liotta
+AUS,Australia,3,anz_area_nsw; anz_area_sa; anz_area_vic; global_grid_liotta
+AUT,Austria,3,at_statistik
+BEL,Belgium,3,global_grid_liotta
+BRA,Brazil,3,global_grid_liotta
+CAN,Canada,3,ca_cma_statcan_crea
+CHN,China,3,global_grid_liotta
+HRV,Croatia,3,global_grid_liotta
+CZE,Czech Republic,3,global_grid_liotta
+FIN,Finland,3,fi_statfin; global_grid_liotta
+DEU,Germany,3,germany_rwi_redx; global_grid_liotta
+GRC,Greece,3,global_grid_liotta
+HKG,Hong Kong,3,hk_rvd; global_grid_liotta
+HUN,Hungary,3,global_grid_liotta
+IND,India,3,in_mospi (NSS 76+77); global_grid_liotta
+IRL,Ireland,3,ie_rtb_ppr; global_grid_liotta
+ISR,Israel,3,israel_cbs
+JPN,Japan,3,jp_mlit_estat
+LVA,Latvia,3,global_grid_liotta
+LUX,Luxembourg,3,lu_observatoire
+MNG,Mongolia,3,global_grid_liotta
+MAR,Morocco,3,global_grid_liotta
+NZL,New Zealand,3,anz_area_nz; global_grid_liotta
+NOR,Norway,3,no_ssb; global_grid_liotta
+PAK,Pakistan,3,global_grid_liotta
+PER,Peru,3,global_grid_liotta
+POL,Poland,3,global_grid_liotta
+PRT,Portugal,3,pt_ine; global_grid_liotta
+ROU,Romania,3,global_grid_liotta
+RUS,Russia,3,global_grid_liotta
+SWE,Sweden,3,se_scb_bo0406_bo0501
+CHE,Switzerland,3,global_grid_liotta
+THA,Thailand,3,global_grid_liotta
+TUN,Tunisia,3,global_grid_liotta
