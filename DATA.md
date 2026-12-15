@@ -46,7 +46,7 @@ Access categories:
 
 ## 2. Global Standardized Corpus (55 Standardized Datasets Across 3 Tiers; 45 in Headline Corpus)
 
-All 55 datasets below have adapters in `build/std/adapters/` and standardized estimation rows in `out/ALL_STD.csv`. The paper's headline global corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) comprises **45 datasets across 58 countries**: **9** Tier 1 datasets, **19** Tier 2 datasets, and **17** Tier 3 datasets. The remaining **10** standardized datasets are marked `[Non-headline]` in the tables below and documented individually in Section 2.4.
+All 55 datasets below have adapters in `build/std/adapters/`. Derived standardized estimates for the 52 datasets cleared for public sharing appear in `out/ALL_STD.csv` (estimates for `ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms` are omitted from public outputs due to unconfirmed or consent-gated publication terms). The paper's headline global corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) comprises **45 datasets across 58 countries**: **9** Tier 1 datasets, **19** Tier 2 datasets, and **17** Tier 3 datasets. The remaining **10** standardized datasets are marked `[Non-headline]` in the tables below and documented individually in Section 2.4.
 
 ### 2.1 Tier 1: Unit-Level and Block or Project Microdata (12 Standardized; 9 Headline, Appendix Table A.2)
 
@@ -120,7 +120,7 @@ All 55 datasets below have adapters in `build/std/adapters/` and standardized es
 
 ### 2.4 Why 10 of the 55 Standardized Datasets Are Excluded from the 45-Dataset Headline Corpus
 
-All 55 datasets are retained in `build/std/adapters/` and `out/ALL_STD.csv` for transparency. Ten are excluded from the 45-dataset residential headline corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) for documented data-quality, scope, or publication-licence reasons:
+All 55 datasets are retained as adapter code in `build/std/adapters/` for transparency, and the 52 datasets cleared for public sharing are published in `out/ALL_STD.csv` (derived estimates for `ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms` are omitted from public outputs). Ten are excluded from the 45-dataset residential headline corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) for documented data-quality, scope, or publication-licence reasons:
 
 | Slug | Tier | Reason Excluded from the 45-Dataset Headline Corpus |
 |---|---|---|
