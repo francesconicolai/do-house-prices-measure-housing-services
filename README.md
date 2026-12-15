@@ -13,7 +13,7 @@ If you know of additional rent-and-price datasets (especially unit-level registe
 
 ## 1. How to Obtain the Data
 
-**No confidential or restricted microdata are stored in this repository.** Every dataset falls into one of three access categories: **Open** (direct public download, no account), **Registration** (free academic/public account; microdata may not be redistributed), or **Licence** (signed safeguarded or institutional licence; only aggregate outputs may be published). Full URLs, release vintages, and exact folder names under `HPM_RAW` for all datasets are listed in [DATA.md](DATA.md) and [build/README.md](build/README.md).
+**No confidential or restricted microdata is stored in this repository.** Every dataset falls into one of three access categories: **Open** (direct public download, no account), **Registration** (free academic/public account; microdata may not be redistributed), or **Licence** (signed safeguarded or institutional licence; only aggregate outputs may be published). Full URLs, release vintages, and exact folder names under `HPM_RAW` for all datasets are listed in [DATA.md](DATA.md) and [build/README.md](build/README.md).
 
 ### A. What Runs Immediately Without External Downloads
 
