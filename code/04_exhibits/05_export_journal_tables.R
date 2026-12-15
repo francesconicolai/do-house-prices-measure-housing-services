@@ -622,6 +622,7 @@ tabB_glob_lines <- c(
   g_row("kenya_kihbs",       "Kenya (KIHBS 2015--16, owner cross-section)","Owner eq.\\ / Self-rep."),
   g_row("kyrgyz_kpms",       "Kyrgyzstan (KPMS 1997--98, owner OLS)",      "Owner eq.\\ / Self-rep."),
   g_row("myanmar_mplcs",     "Myanmar (MPLCS 2015, owner cross-section)",  "Owner eq.\\ / Self-rep."),
+  g_row("uganda_unps",       "Uganda (UNPS, owner panel IV)",              "Owner eq.\\ / Self-rep."),
   "\t\t\\midrule",
   "\t\t\\multicolumn{6}{@{}l}{\\textit{Panel B. Tier 3: Open-publication fine and intermediate area aggregates}} \\\\",
   g_row("fr_carte_loyers",   "France (communes, split-half IV)",           "Asking / Deed"),

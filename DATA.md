@@ -95,6 +95,7 @@ All 62 datasets below have adapters in `build/std/adapters/`. Derived standardiz
 | `kenya_kihbs` | Kenya | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (KIHBS 2015-16) | `ke_knbs_kihbs/raw/` |
 | `kyrgyz_kpms` | Kyrgyz Republic | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (KPMS 1997-98) | `kg_wb_kpms/raw/` |
 | `myanmar_mplcs` | Myanmar | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (MPLCS 2015) | `mm_wb_mplcs/raw/` |
+| `uganda_unps` | Uganda | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (UNPS 6 waves, 2010-20) | `ug_wb_unps/raw/` |
 
 ### 2.3 Tier 3: Area Aggregates and Spatial Grids (25 Standardized; 18 Headline, Appendix Table A.4)
 

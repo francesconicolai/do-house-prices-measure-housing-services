@@ -69,6 +69,7 @@ TIER2_COUNTRIES = {
     "MWI": ("Malawi", "malawi_ihs"),
     "MMR": ("Myanmar", "myanmar_mplcs"),
     "NGA": ("Nigeria", "nigeria_ghsp"),
+    "UGA": ("Uganda", "uganda_unps"),
 }
 
 TIER3_COUNTRIES = {

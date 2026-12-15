@@ -1,0 +1,50 @@
+{
+  "slug": "uganda_unps",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "dwelling",
+  "cell_levels": [
+    "geo_district",
+    "geo_region",
+    "geo_national"
+  ],
+  "cluster": "object_id",
+  "admin_levels": [
+    "geo_district",
+    "geo_region",
+    "geo_national"
+  ],
+  "type_values": [
+    "house"
+  ],
+  "controls": {
+    "C1": [
+      "x_urban"
+    ],
+    "C2": [
+      "x_urban"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": true,
+    "split_half": false
+  },
+  "pair_window_days": 365,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "yes: same-dwelling owner-imputed rent on self-reported house value (OLS and panel other-wave IV across 6 waves 2010-2020)",
+    "E2": "yes: same-dwelling panel both-way IV across waves",
+    "E3": "yes: districts within region and districts nationally",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Uganda National Panel Survey (UNPS, World Bank LSMS-ISA, 6 waves 2010-11, 2011-12, 2013-14, 2015-16, 2018-19, 2019-20). Pairs owner-occupied house estimated current value (GSEC14 asset code 1) with annualized owner-imputed monthly rent (GSEC15C item code 302 * 12) for the same household across panel waves.",
+  "weight_variable": "weight"
+}

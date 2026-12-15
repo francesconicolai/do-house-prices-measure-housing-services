@@ -1,5 +1,5 @@
 concept_f,y_num,n_ds,med_bf,p25_bf,p75_bf,min_bf,max_bf
-Owner equivalence,1,19,0.353,0.2625,0.4755,0.139,0.694
+Owner equivalence,1,20,0.368,0.27325,0.512,0.139,0.694
 Landlord receipts,2,4,0.5995,0.48875,0.69,0.368,0.75
 Tenant paid rents,3,4,0.4315,0.39075,0.475,0.312,0.562
 Asking rents,4,8,0.581,0.468,0.7995,0.392,0.925

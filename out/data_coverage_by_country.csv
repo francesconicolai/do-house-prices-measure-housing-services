@@ -26,6 +26,7 @@ PSE,Palestine,2,palestine_pecs
 ZAF,South Africa,2,south_africa_nids; global_grid_liotta
 ESP,Spain,2,es_bde_eff; spain_area; global_grid_liotta
 TJK,Tajikistan,2,tajikistan_tlss
+UGA,Uganda,2,uganda_unps
 URY,Uruguay,2,uy_efhu; global_grid_liotta
 ARG,Argentina,3,latam_listings; global_grid_liotta
 ARM,Armenia,3,global_grid_liotta

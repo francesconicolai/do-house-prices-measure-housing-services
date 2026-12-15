@@ -25,6 +25,7 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 2,georgia_ihs,georgia_ihs,owner_hypothetical,self-report,house,geo_region_ur,E1,none,0.441,0.024,0.389,0.482,12157,22,,,,,,,,FALSE
 2,us_psid,us_psid,owner_hypothetical,self-report,house,geo_state,E1,IV other sale,0.55,0.008,0.533,0.566,9705,4599,1.266,0.017,0.699,0.011,0.676,0.72,14379,FALSE
 2,gambia_ihs,gambia_ihs,owner_hypothetical,self-report,house,geo_ea,E1,none,0.241,0.01,0.221,0.261,9179,644,,,,,,,,FALSE
+2,uganda_unps,uganda_unps,owner_hypothetical,self-report,house,geo_district,E1,IV other sale,0.57,0.014,0.544,0.598,4938,2844,1.524,0.034,0.861,0.019,0.824,0.897,7706,FALSE
 2,nigeria_ghsp,nigeria_ghsp,owner_hypothetical,self-report,house,geo_ea,E1,IV other sale,0.694,0.081,0.538,0.877,4024,410,1.006,0.087,0.742,0.084,0.593,0.923,6709,FALSE
 2,kyrgyz_kpms,kyrgyz_kpms,owner_hypothetical,self-report,house,geo_psu,E1,none,0.316,0.021,0.275,0.357,3966,410,,,,,,,,FALSE
 2,palestine_pecs,palestine_pecs,owner_hypothetical,self-report,house,geo_psu,E1,none,0.205,0.012,0.197,0.243,3430,2,,,,,,,,FALSE
