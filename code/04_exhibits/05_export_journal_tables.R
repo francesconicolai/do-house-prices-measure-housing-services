@@ -641,6 +641,7 @@ tabB_glob_lines <- c(
   g_row("germany_rwi_redx",  "Germany (RWI-GEO-REDX, 1 km)",               "Asking / Asking"),
   g_row("global_grid_liotta","Global 1 km grid (160 cities, 49 countries)","Asking / Asking"),
   g_row("latam_listings",    "Argentina (cities, OLS)",                    "Asking / Asking"),
+  g_row("br_fipezap",        "Brazil (FipeZAP cities, lag IV)",            "Asking / Asking"),
   g_row("us_acs_puma",       "United States (ACS PUMAs, split-half IV)",   "Paid / Self-rep."),
   "\t\t\\bottomrule",
   "\t\\end{tabular*}",

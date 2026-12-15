@@ -1,0 +1,44 @@
+{
+  "slug": "br_fipezap",
+  "tier": 3,
+  "record_type": "area",
+  "object_level": "cell",
+  "cell_levels": [
+    "geo_city"
+  ],
+  "cluster": "geo_city",
+  "admin_levels": [
+    "geo_city",
+    "geo_state",
+    "geo_national"
+  ],
+  "type_values": [
+    "all"
+  ],
+  "controls": {
+    "C1": [],
+    "C2": []
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": true,
+    "split_half": false
+  },
+  "pair_window_days": 365,
+  "rent_concepts_main": [
+    "asking"
+  ],
+  "price_concepts_main": [
+    "asking"
+  ],
+  "estimand_menu": {
+    "E1": "no: area panel",
+    "E2": "no: area panel",
+    "E3": "yes: cities within state and cities nationally (2019-2025) with 2-year non-overlapping lag IV",
+    "E4": "yes: 2019-2025 city long differences",
+    "E5": "no"
+  },
+  "notes": "Brazil FipeZAP residential asking sale prices (R$/m2) and asking rents (annualized R$/m2) across 36-50 Brazilian cities, 2019-2025, from fipezap-serieshistoricas.xlsx (Fipe/ZAP).",
+  "weight_variable": null
+}

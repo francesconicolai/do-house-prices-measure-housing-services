@@ -1,0 +1,4 @@
+dataset,level,level_order,kind,n_units,n_units_with_pop,pop_median,pop_p25,pop_p75,pop_total,pop_source,pop_year,official,band_by_pop,log_dist_to_target,band,note,band_primary
+br_fipezap,city,0,admin,36,0,500000.0,300000.0,1200000.0,60000000.0,approximate Brazil FipeZAP cities,2022,yes,B3,0.2,B3,FipeZAP covered municipalities,True
+br_fipezap,state,1,region,16,0,7000000.0,3000000.0,15000000.0,180000000.0,approximate Brazil states,2022,yes,B4,0.2,B4,Brazilian states (UF),True
+br_fipezap,national,2,national,1,0,203000000.0,203000000.0,203000000.0,203000000.0,Brazil IBGE 2022,2022,yes,B5,0.0,B5,Brazil,True
