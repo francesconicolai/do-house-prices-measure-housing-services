@@ -292,6 +292,7 @@ tab4_bw_lines <- c(
   bw_ml_row("us_ce",       "Same dwelling",                   "United States (CE same dwelling, panel IV)"),
   bw_std_row("us_psid",    "house", "geo_state",              "United States (PSID same dwelling, panel IV)"),
   bw_ml_row("italy_shiw",  "Same dwelling",                   "Italy (SHIW same dwelling, panel IV)"),
+  bw_std_row("nigeria_ghsp","house", "geo_ea",                "Nigeria (GHS-Panel same dwelling, panel IV)"),
   "\t\t\\bottomrule",
   "\t\\end{tabular*}",
   "\t\\caption{\\label{tab:uk_bothway}{\\bfseries Dwelling-level forward and reverse IV elasticities.}\\\\",
@@ -615,6 +616,12 @@ tabB_glob_lines <- c(
   g_row("gambia_ihs",        "Gambia (IHS, owner cross-section)",          "Owner eq.\\ / Self-rep."),
   g_row("palestine_pecs",    "Palestine (PECS, owner cross-section)",      "Owner eq.\\ / Self-rep."),
   g_row("tajikistan_tlss",   "Tajikistan (TLSS, owner cross-section)",     "Owner eq.\\ / Self-rep."),
+  g_row("colombia_ecv",      "Colombia (ECV 2024, owner cross-section)",   "Owner eq.\\ / Self-rep."),
+  g_row("nigeria_ghsp",      "Nigeria (GHS-Panel, owner panel IV)",        "Owner eq.\\ / Self-rep."),
+  g_row("malawi_ihs",        "Malawi (IHS3--6, owner cross-section)",      "Owner eq.\\ / Self-rep."),
+  g_row("kenya_kihbs",       "Kenya (KIHBS 2015--16, owner cross-section)","Owner eq.\\ / Self-rep."),
+  g_row("kyrgyz_kpms",       "Kyrgyzstan (KPMS 1997--98, owner OLS)",      "Owner eq.\\ / Self-rep."),
+  g_row("myanmar_mplcs",     "Myanmar (MPLCS 2015, owner cross-section)",  "Owner eq.\\ / Self-rep."),
   "\t\t\\midrule",
   "\t\t\\multicolumn{6}{@{}l}{\\textit{Panel B. Tier 3: Open-publication fine and intermediate area aggregates}} \\\\",
   g_row("fr_carte_loyers",   "France (communes, split-half IV)",           "Asking / Deed"),
@@ -626,6 +633,7 @@ tabB_glob_lines <- c(
   g_row("spain_area",        "Spain, Barcelona (barris, lag IV)",          "New contr.\\ / Deed"),
   g_row("us_sf_rentboard",   "United States, SF (nbhds., split-half IV)",  "New contr.\\ / Deed"),
   g_row("fi_statfin",        "Finland (postal codes, OLS)",                "Contr.\\ stock / Deed"),
+  g_row("jp_mlit_estat",     "Japan (MLIT $\\times$ e-Stat muni., IV)",    "Contr.\\ stock / Deed"),
   g_row("israel_cbs",        "Israel (cities, lag IV)",                    "Contr.\\ stock / Deed"),
   g_row("no_ssb",            "Norway (municipalities, lag IV)",            "Contr.\\ stock / Deed"),
   g_row("hk_rvd",            "Hong Kong (regions, OLS)",                   "Contr.\\ / Deed"),
@@ -697,6 +705,10 @@ tabB2_lines <- c(
   ml_row("indonesia_ifls",    "Kabupaten nationally",              "\\quad Kabupaten nationally",               "Year only"),
   ml_row("georgia_ihs",       "Urban/rural within region",         "Georgia (IHS): urban/rural within region",  "Region $\\times$ year"),
   ml_row("georgia_ihs",       "Regions nationally",                "\\quad Regions nationally",                 "Year only"),
+  ml_row("nigeria_ghsp",      "Same dwelling",                     "Nigeria (GHS-Panel): same dwelling",        "EA $\\times$ wave"),
+  ml_row("nigeria_ghsp",      "States nationally",                 "\\quad States nationally",                  "Year only"),
+  ml_row("colombia_ecv",      "Municipalities within department",  "Colombia (ECV): municipalities",            "Dept.\\ $\\times$ year"),
+  ml_row("colombia_ecv",      "Departments nationally",            "\\quad Departments nationally",             "Year only"),
   "\t\t\\bottomrule",
   "\t\\end{tabular*}",
   "\t\\caption{\\label{tab:app_scale_full}{\\bfseries Complete micro-to-aggregate spatial scale ladders across Tier~1 and Tier~2 microdata.}\\\\",
@@ -738,6 +750,28 @@ tabB3_lines <- c(
   sc_row("Portugal (INE tax records)",   "levels", "parishes within municipality x quarter", "parishes within municipality x quarter", "Portugal: parishes within municipality","Muni.\\ $\\times$ qtr."),
   sc_row("Portugal (INE tax records)",   "levels", "municipalities within NUTS3 x quarter",  "municipalities within NUTS3 x quarter",  "\\quad Municipalities within NUTS3",    "NUTS3 $\\times$ qtr."),
   sc_row("Portugal (INE tax records)",   "levels", "parishes, quarter effects only",         "parishes, quarter effects only",         "\\quad Parishes nationally",            "Quarter only"),
+  {
+    jp_r <- function(adm, comp_pat, label, fe_label) {
+      r <- std_all[slug == "jp_mlit_estat" & estimand == "E3" & admin_level == adm &
+                     grepl(comp_pat, comparison, fixed = TRUE) &
+                     grepl("other-period value", noise_correction, fixed = TRUE) &
+                     headline %in% c(TRUE, "True")][1L]
+      se_f <- se_from_ci(r$beta_f_se, r$beta_f_lo, r$beta_f_hi)
+      se_r <- se_from_ci(r$beta_r_se, r$beta_r_lo, r$beta_r_hi)
+      se_p <- se_from_ci(NA_real_, r$product_lo, r$product_hi)
+      c(
+        sprintf("\t\t%s & %s & %s & %s & %s & %s \\\\",
+                label, fe_label, fmt_int(r$N),
+                fmt_coef(r$beta_f, se_f, 3), fmt_coef(r$beta_r, se_r, 3), fmt_coef(r$product, se_p, 3)),
+        sprintf("\t\t & & & %s & %s & %s \\\\", fmt_se(se_f, 3), fmt_se(se_r, 3), fmt_se(se_p, 3))
+      )
+    }
+    c(
+      jp_r("municipality", "municipality within prefecture", "Japan: municipalities within prefecture", "Pref.\\ $\\times$ wave"),
+      jp_r("municipality", "municipality, period x segment", "\\quad Municipalities nationally",          "Wave only"),
+      jp_r("prefecture",   "prefecture, period x segment",   "\\quad Prefectures nationally",             "Wave only")
+    )
+  },
   "\t\t\\bottomrule",
   "\t\\end{tabular*}",
   "\t\\caption{\\label{tab:app_area_scale}{\\bfseries Spatial scale ladders in micro-backed and contract-rent area panels.}\\\\",

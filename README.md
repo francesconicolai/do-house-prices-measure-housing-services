@@ -42,11 +42,11 @@ python check_paper_sync.py
 | **Property-Level Council Tax Bands** (318 councils) | **Public lookups / FOI** | Compiled from official VOA/council public band lookups and FOI disclosures; aggregate VOA CTSOP 1.1 band counts are open at https://www.gov.uk/government/collections/valuation-office-agency-council-tax-statistics. | `HPM_CTBANDS` |
 | **Open UK Geography & Macro Series** (ONSPD, Census 2021, ASHE, INSPIRE, UK HPI, ONS PIPR) | **Open** (OGL v3) | https://geoportal.statistics.gov.uk, https://www.nomisweb.co.uk, https://use-land-property-data.service.gov.uk/, https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads. | See [DATA.md](DATA.md#1-england-and-wales-core-and-auxiliary-sources) |
 
-### C. Global 45-Dataset Corpus (58 Countries, Sections 4.3, 5 & 6)
+### C. Global 52-Dataset Corpus (64 Countries, Sections 4.3, 5 & 6)
 
-- **Open public portals (no account required):** Taiwan PLVR (`plvr.land.moi.gov.tw`), NYC FirstMover + DOF Rolling Sales, Seoul RTMS (`data.seoul.go.kr`, `rt.molit.go.kr`), Singapore HDB (`data.gov.sg`), Dubai DLD/Ejari, US AHS (`www2.census.gov/programs-surveys/ahs/`), US BLS CE, US Census RHFS, US Federal Reserve SCF, US SEC EDGAR ABS-EE CMBS (`efts.sec.gov`), Italy SHIW (`bancaditalia.it`), Mexico ENVI/ENFIH (`inegi.org.mx`), Uruguay ECH/EFHU, Georgia IHS (`geostat.ge`), historical Paris & Amsterdam (Korevaar CC BY 4.0), and open national registers/grids in Australia (NSW/SA/Vic), New Zealand, Finland, France, Germany, Hong Kong, Ireland, Israel, Luxembourg, Norway, Portugal, Spain, and the 160-city global grid.
-- **Free registration portals:** US PSID (`simba.isr.umich.edu`), Singapore URA API (`eservice.ura.gov.sg`), Spain EFF (`bde.es`), Chile EFH (`efhweb.cl`), Indonesia IFLS (`rand.org`), South Africa NIDS (`datafirst.uct.ac.za`), India MoSPI NSS 76 & NSS 77 AIDIS (`microdata.gov.in`), and World Bank Microdata surveys for Bulgaria, Gambia, Palestine, and Tajikistan (`microdata.worldbank.org`).
-- **Standardized corpus scope (45 headline vs. 55 adapters; 52 in public `ALL_STD.csv`):** The standardized engine has 55 adapters (`build/std/adapters/`). Ten are excluded from the 45-dataset residential headline corpus for documented data-quality, scope, or licence reasons (`iceland_hms` benefit-selected leases and unconfirmed LMI boundary terms; `slovenia_gurs_etn` under-reported rents and weak IV; `us_sec_absee` commercial CMBS used in Section 6.4 only; `ca_cma_statcan_crea` CREA consent requirement; `bg_sofiaplan` pending licence confirmation; and five flagged/index-only area series `national_us_metro`, `anz_area_vic`, `at_statistik`, `us_safmr_uad_zip`, `us_zillow_metro`). Derived estimates for the three licence-restricted or unconfirmed datasets (`ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms`) are omitted from all public output CSVs in `out/` (52 datasets published in `out/ALL_STD.csv`). See [DATA.md Section 2.4](DATA.md#24-why-10-of-the-55-standardized-datasets-are-excluded-from-the-45-dataset-headline-corpus) for full details.
+- **Open public portals (no account required):** Taiwan PLVR (`plvr.land.moi.gov.tw`), NYC FirstMover + DOF Rolling Sales, Seoul RTMS (`data.seoul.go.kr`, `rt.molit.go.kr`), Singapore HDB (`data.gov.sg`), Dubai DLD/Ejari, US AHS (`www2.census.gov/programs-surveys/ahs/`), US BLS CE, US Census RHFS, US Federal Reserve SCF, US SEC EDGAR ABS-EE CMBS (`efts.sec.gov`), Italy SHIW (`bancaditalia.it`), Mexico ENVI/ENFIH (`inegi.org.mx`), Colombia DANE ECV (`microdatos.dane.gov.co`), Uruguay ECH/EFHU, Georgia IHS (`geostat.ge`), historical Paris & Amsterdam (Korevaar CC BY 4.0), and open national registers/grids in Australia (NSW/SA/Vic), New Zealand, Finland, France, Germany, Hong Kong, Ireland, Israel, Japan (MLIT ReinfoLib + e-Stat HLS), Luxembourg, Norway, Portugal, Spain, and the 160-city global grid.
+- **Free registration portals:** US PSID (`simba.isr.umich.edu`), Singapore URA API (`eservice.ura.gov.sg`), Spain EFF (`bde.es`), Chile EFH (`efhweb.cl`), Indonesia IFLS (`rand.org`), South Africa NIDS (`datafirst.uct.ac.za`), India MoSPI NSS 76 & NSS 77 AIDIS (`microdata.gov.in`), and World Bank Microdata surveys for Bulgaria, Gambia, Kenya, Kyrgyz Republic, Malawi, Myanmar, Nigeria, Palestine, and Tajikistan (`microdata.worldbank.org`).
+- **Standardized corpus scope (52 headline vs. 62 adapters; 59 in public `ALL_STD.csv`):** The standardized engine has 62 adapters (`build/std/adapters/`). Ten are excluded from the 52-dataset residential headline corpus for documented data-quality, scope, or licence reasons (`iceland_hms` benefit-selected leases and unconfirmed LMI boundary terms; `slovenia_gurs_etn` under-reported rents and weak IV; `us_sec_absee` commercial CMBS used in Section 6.4 only; `ca_cma_statcan_crea` CREA consent requirement; `bg_sofiaplan` pending licence confirmation; and five flagged/index-only area series `national_us_metro`, `anz_area_vic`, `at_statistik`, `us_safmr_uad_zip`, `us_zillow_metro`). Derived estimates for the three licence-restricted or unconfirmed datasets (`ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms`) are omitted from all public output CSVs in `out/` (59 datasets published in `out/ALL_STD.csv`). See [DATA.md Section 2.4](DATA.md#24-why-10-of-the-62-standardized-datasets-are-excluded-from-the-52-dataset-headline-corpus) for full details.
 - **Exact URLs, dataset slugs, and folder paths for every single source** are documented in [DATA.md](DATA.md).
 
 ### D. Section 7 US Consequences Data
@@ -101,10 +101,10 @@ $env:HPM_PYTHON         = "py"
 
 Run all commands from the `replication_package/` root directory:
 
-1. **Obtain raw data and build analysis Parquet panels (Python).** Follow [build/README.md](build/README.md) for exact release versions (including the UBDC/CDRC Zoopla `uk-listings-2013to2021` release) and [DATA.md](DATA.md) for download URLs across all 55 standardized global datasets (45 in the headline corpus). Then build and verify:
+1. **Obtain raw data and build analysis Parquet panels (Python).** Follow [build/README.md](build/README.md) for exact release versions (including the UBDC/CDRC Zoopla `uk-listings-2013to2021` release) and [DATA.md](DATA.md) for download URLs across all 62 standardized global datasets (52 in the headline corpus). Then build and verify:
    ```bash
    python build/run_build.py --dry-run      # preview raw-to-built steps
-   python build/run_build.py --stage=all    # build England & Wales + 55 standardized datasets
+   python build/run_build.py --stage=all    # build England & Wales + 62 standardized datasets
    python build/verify_build.py             # verify row counts & means against build/DATA_MANIFEST.md
    ```
 2. **Run core empirical analyses, generate all figures and tables, and compile the PDF (R + LaTeX).**
@@ -147,7 +147,7 @@ Run all commands from the `replication_package/` root directory:
 | `HPM_ZOOPLA_RAW` | `Dropbox/Work/Datasets/Zoopla/Dataset` | Raw Zoopla 139 CSV chunks (safeguarded) |
 | `HPM_LINK` | `D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031` | Frozen listing-to-UPRN linkage directory |
 | `HPM_BUILT` | `D:/Housing Analysis/HOUSING_YIELDS_20261104/data` | Built England and Wales Parquet files |
-| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Standardized engine Parquet records (55 files) |
+| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Standardized engine Parquet records (62 files) |
 | `HPM_CTBANDS` | `../council-tax-bands-ew/combined_council_tax_bands.parquet` | Property-level England and Wales Council Tax bands |
 | `HPM_THREADS` | `min(8, cores - 2)` | `data.table`, `fixest`, and `collapse` threads |
 | `HPM_DUCKDB_THREADS` | `min(12, cores)` | DuckDB worker threads |
@@ -219,7 +219,7 @@ replication_package/
 |   |-- run_build.py          # Master build driver (--stage=gb|std|all, --dry-run, --force)
 |   |-- verify_build.py       # Verifies local HPM_BUILT, HPM_STD, and HPM_CTBANDS vs. DATA_MANIFEST.md
 |   |-- gb_build/             # England & Wales + auxiliary Parquet builders (01..21)
-|   |-- std/                  # Standardized global engine (engine.py, SPEC.md, 55 adapters)
+|   |-- std/                  # Standardized global engine (engine.py, SPEC.md, 62 adapters)
 |   `-- upstream/             # Upstream intermediate CSV producers (01..23 -> out/upstream/)
 |-- paper/
 |   |-- Do_House_Prices_Measure_Housing_Services.{tex,pdf}

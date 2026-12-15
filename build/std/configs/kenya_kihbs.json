@@ -1,0 +1,52 @@
+{
+  "slug": "kenya_kihbs",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_cluster",
+    "geo_county",
+    "geo_national"
+  ],
+  "cluster": "geo_cluster",
+  "admin_levels": [
+    "geo_cluster",
+    "geo_county",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "rooms"
+    ],
+    "C2": [
+      "rooms"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS within sampling cluster",
+    "E2": "partial: reverse OLS on same pairs",
+    "E3": "yes: split-half area estimates across clusters and counties",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Kenya Integrated Household Budget Survey (KIHBS) 2015-16 (KNBS). Owner-occupiers (i02 = 1) reporting dwelling sale value (i07, KES) and hypothetical monthly rent (i08 x 12, KES).",
+  "weight_variable": "weight"
+}

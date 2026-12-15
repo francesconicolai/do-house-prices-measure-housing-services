@@ -1,0 +1,52 @@
+{
+  "slug": "malawi_ihs",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_ea",
+    "geo_district",
+    "geo_national"
+  ],
+  "cluster": "geo_ea",
+  "admin_levels": [
+    "geo_ea",
+    "geo_district",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "rooms"
+    ],
+    "C2": [
+      "rooms"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS within EA x wave across IHS3-IHS6 (2010-2024)",
+    "E2": "partial: reverse OLS on same pairs",
+    "E3": "yes: split-half area estimates across EAs and districts",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Malawi Integrated Household Surveys IHS3 (2010), IHS4 (2016), IHS5 (2019), and IHS6 (2024-25) (NSO / World Bank LSMS-ISA). Owner-occupiers (hh_f01 in {1,2}) reporting sale proceeds (hh_f02, MWK) and hypothetical rent (hh_f03a/b annualised, MWK).",
+  "weight_variable": "hh_wgt"
+}

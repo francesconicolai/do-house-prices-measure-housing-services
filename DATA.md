@@ -44,9 +44,9 @@ Access categories:
 
 ---
 
-## 2. Global Standardized Corpus (55 Standardized Datasets Across 3 Tiers; 45 in Headline Corpus)
+## 2. Global Standardized Corpus (62 Standardized Datasets Across 3 Tiers; 52 in Headline Corpus)
 
-All 55 datasets below have adapters in `build/std/adapters/`. Derived standardized estimates for the 52 datasets cleared for public sharing appear in `out/ALL_STD.csv` (estimates for `ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms` are omitted from public outputs due to unconfirmed or consent-gated publication terms). The paper's headline global corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) comprises **45 datasets across 58 countries**: **9** Tier 1 datasets, **19** Tier 2 datasets, and **17** Tier 3 datasets. The remaining **10** standardized datasets are marked `[Non-headline]` in the tables below and documented individually in Section 2.4.
+All 62 datasets below have adapters in `build/std/adapters/`. Derived standardized estimates for the 59 datasets cleared for public sharing appear in `out/ALL_STD.csv` (estimates for `ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms` are omitted from public outputs due to unconfirmed or consent-gated publication terms). The paper's headline global corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) comprises **52 datasets across 64 countries**: **9** Tier 1 datasets, **25** Tier 2 datasets, and **18** Tier 3 datasets. The remaining **10** standardized datasets are marked `[Non-headline]` in the tables below and documented individually in Section 2.4.
 
 ### 2.1 Tier 1: Unit-Level and Block or Project Microdata (12 Standardized; 9 Headline, Appendix Table A.2)
 
@@ -65,7 +65,7 @@ All 55 datasets below have adapters in `build/std/adapters/`. Derived standardiz
 | `iceland_hms` | Iceland | Non-headline (excluded; Sec. 2.4) | Open (HMS attribution; LMI map terms open) | Purchases: https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/kaupskra-fasteigna ; Leases: https://hms.is/gogn-og-maelabord/grunngogntilnidurhals/leiguskra-thinglystra-leigusamninga-ibudarhusnaedis | `is_hms_kaupskra/`, `is_hms_kaupskra_20261114/` |
 | `slovenia_gurs_etn` | Slovenia | Non-headline (excluded; Sec. 2.4) | Open (CC BY 4.0) | https://ipi.eprostor.gov.si/jgp/ | `si_gurs_etn/raw/` |
 
-### 2.2 Tier 2: Household and Landlord Surveys on the Same Dwelling (19 Standardized; all 19 Headline, Appendix Table A.3)
+### 2.2 Tier 2: Household and Landlord Surveys on the Same Dwelling (25 Standardized; all 25 Headline, Appendix Table A.3)
 
 | Slug | Market | Access | Official Download / Portal Link(s) | Raw Folder |
 |---|---|---|---|---|
@@ -88,8 +88,14 @@ All 55 datasets below have adapters in `build/std/adapters/`. Derived standardiz
 | `gambia_ihs` | Gambia | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (IHS 2020-21) | `gm_ihs/raw/` |
 | `palestine_pecs` | Palestine | **Registration** (PCBS / World Bank) | https://microdata.worldbank.org (PECS 2016-17) | `ps_pecs/raw/` |
 | `tajikistan_tlss` | Tajikistan | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (TLSS 2007-09) | `tj_tlss/raw/` |
+| `colombia_ecv` | Colombia | Open (DANE microdata) | https://microdatos.dane.gov.co/index.php/catalog/867 (ECV 2024) | `co_dane_ecv_2024/raw/` |
+| `nigeria_ghsp` | Nigeria | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (GHS-Panel W1-W3, 2010-16) | `ng_wb_ghsp/raw/` |
+| `malawi_ihs` | Malawi | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (IHS3-IHS6, 2010-25) | `mw_wb_ihs/raw/` |
+| `kenya_kihbs` | Kenya | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (KIHBS 2015-16) | `ke_knbs_kihbs/raw/` |
+| `kyrgyz_kpms` | Kyrgyz Republic | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (KPMS 1997-98) | `kg_wb_kpms/raw/` |
+| `myanmar_mplcs` | Myanmar | **Registration** (World Bank Microdata) | https://microdata.worldbank.org (MPLCS 2015) | `mm_wb_mplcs/raw/` |
 
-### 2.3 Tier 3: Area Aggregates and Spatial Grids (24 Standardized; 17 Headline, Appendix Table A.4)
+### 2.3 Tier 3: Area Aggregates and Spatial Grids (25 Standardized; 18 Headline, Appendix Table A.4)
 
 | Slug | Market | Corpus Role | Access & Conditions | Official Download / Portal Link(s) | Raw Folder |
 |---|---|---|---|---|---|
@@ -103,6 +109,7 @@ All 55 datasets below have adapters in `build/std/adapters/`. Derived standardiz
 | `hk_rvd` | Hong Kong | Headline | Open (non-commercial govt. copyright) | https://www.rvd.gov.hk/en/publications/property_market_statistics.html | `aggregate_intl/raw/hk_rvd/`, `worldwide_rent_price_20261113/raw/RP158/` |
 | `ie_rtb_ppr` | Ireland | Headline | Open (CC BY 4.0 / PSRA acknowledgement) | RTB/CSO `RIH02`: https://rtb.ie/data-insights/rtb-data-hub/rtb-esri-rent-index-data-set/ ; PSRA PPR: https://www.propertypriceregister.ie/website/npsra/pprweb.nsf/PPRDownloads?OpenForm | `ie_ppr/raw/` |
 | `israel_cbs` | Israel | Headline | Open (cite CBS) | https://www.cbs.gov.il/en/subjects/Pages/Prices-Indices.aspx (Tables 4.9 and 2.2) | `worldwide_rent_price_20261113/raw/RP164/`, `il_cbs_price_tables_20261114/raw/` |
+| `jp_mlit_estat` | Japan | Headline | **Registration** (MLIT API key) + Open (e-Stat) | Transactions: https://www.reinfolib.mlit.go.jp/ ; Rents: https://www.e-stat.go.jp/ (Housing and Land Survey 2018 & 2023) | `jp_mlit/raw/`, `jp_estat_rents/raw/` |
 | `latam_listings` | Argentina / LatAm | Headline | Open (Aptologia CC BY 4.0 / TuLugar attribution) | https://aptologia.com/ar/datos-abiertos ; https://tulugar.com/es/datos | `worldwide_rent_price_20261113/raw/RP041/`, `RP038/` |
 | `lu_observatoire` | Luxembourg | Headline | Open (CC0) | https://data.public.lu/en/datasets/prix-de-vente-des-appartements-par-commune/ and Observatoire de l'Habitat rental tables on https://data.public.lu | `worldwide_rent_price_20261113/raw/RP278/`, `lu_observatoire_20261114/raw/` |
 | `no_ssb` | Norway | Headline | Open (CC BY 4.0) | Statistics Norway StatBank (rental market survey & dwelling prices): https://www.ssb.no/en/statbank | `nordic_stats/raw/no/` |
@@ -118,11 +125,11 @@ All 55 datasets below have adapters in `build/std/adapters/`. Derived standardiz
 | `us_safmr_uad_zip` | United States (ZCTAs) | Non-headline (excluded; Sec. 2.4) | Open (public domain; history via browser) | HUD SAFMR: https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html ; FHFA UAD: https://www.fhfa.gov/data/uad-aggregate-statistics | `us_indices/raw/hud_safmr/`, `us_indices/raw/fhfa_uad_aggregates/` |
 | `us_zillow_metro` | United States (metros) | Non-headline (excluded; Sec. 2.4) | Open (academic non-commercial, cite Zillow) | Zillow ZORI & ZHVI: https://www.zillow.com/research/data/ ; HUD FMR: https://www.huduser.gov/portal/datasets/fmr.html | `us_zillow_20261114/raw/`, `worldwide_rent_price_20261113/raw/RP114/` |
 
-### 2.4 Why 10 of the 55 Standardized Datasets Are Excluded from the 45-Dataset Headline Corpus
+### 2.4 Why 10 of the 62 Standardized Datasets Are Excluded from the 52-Dataset Headline Corpus
 
-All 55 datasets are retained as adapter code in `build/std/adapters/` for transparency, and the 52 datasets cleared for public sharing are published in `out/ALL_STD.csv` (derived estimates for `ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms` are omitted from public outputs). Ten are excluded from the 45-dataset residential headline corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) for documented data-quality, scope, or publication-licence reasons:
+All 62 datasets are retained as adapter code in `build/std/adapters/` for transparency, and the 59 datasets cleared for public sharing are published in `out/ALL_STD.csv` (derived estimates for `ca_cma_statcan_crea`, `bg_sofiaplan`, and `iceland_hms` are omitted from public outputs). Ten are excluded from the 52-dataset residential headline corpus (Figure 2, Table 4, Appendix Tables A.2-A.4, and Appendix Table B.3) for documented data-quality, scope, or publication-licence reasons:
 
-| Slug | Tier | Reason Excluded from the 45-Dataset Headline Corpus |
+| Slug | Tier | Reason Excluded from the 52-Dataset Headline Corpus |
 |---|---|---|
 | `iceland_hms` | 1 | Registered leases in Iceland's HMS register are filed primarily for housing-benefit eligibility, so the rental sample is heavily selected toward non-market/subsidized leases (yielding an anomalous flat elasticity of 0.154 and persistent product of 0.049, with floor area correlating 0.79 with price versus 0.53 with rent). In addition, ancillary LMI small-area boundary terms remain unconfirmed for publication. |
 | `slovenia_gurs_etn` | 1 | Registered private rents in Slovenia's GURS ETN suffer from documented under-reporting and sparse repeat-sale matches, producing imprecise forward estimates (0.324) and no strong price or rent instrument at the municipality-by-quarter level (weak reverse IV; product 0.03). |

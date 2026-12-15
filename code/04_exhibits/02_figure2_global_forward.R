@@ -2,7 +2,7 @@
 # Builds Figure 2 (Section 4.3): Rent-to-value elasticity across global markets
 # and rent measures under the standardized engine:
 #   Panel A: Microdata estimates (unit-level, building-cell, and same-dwelling surveys; 95% CIs)
-#   Panel B: All 45 open-publication standardized datasets grouped by rent measure
+#   Panel B: All 52 open-publication standardized datasets grouped by rent measure
 #            (individual datasets + median & interquartile range)
 
 source("code/00_config.R")

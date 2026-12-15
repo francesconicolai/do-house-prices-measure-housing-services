@@ -1,0 +1,54 @@
+{
+  "slug": "myanmar_mplcs",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_ea",
+    "geo_region",
+    "geo_national"
+  ],
+  "cluster": "geo_ea",
+  "admin_levels": [
+    "geo_ea",
+    "geo_region",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "rooms",
+      "type"
+    ],
+    "C2": [
+      "rooms",
+      "type"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS within EA",
+    "E2": "partial: reverse OLS on same pairs",
+    "E3": "yes: split-half area estimates across EAs and regions",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Myanmar Poverty and Living Conditions Survey (MPLCS) 2015 (CSO / World Bank / UNDP). Owner-occupiers (q6_10 = 1) reporting dwelling sale value (q6_12d apartments, q6_14 houses with saleable plot right; MMK) and hypothetical monthly rent (q6_16 x 12, MMK).",
+  "weight_variable": "hh_wt"
+}

@@ -17,7 +17,7 @@ Set these environment variables before running any build or verification script 
 | `HPM_ZOOPLA_RAW` | `Dropbox/Work/Datasets/Zoopla/Dataset` | Raw Zoopla 139 CSV chunks (safeguarded) |
 | `HPM_LINK` | `D:/Housing Analysis/LISTING_TRANSACTION_MECHANISMS_20261031` | Frozen listing-to-UPRN linkage directory |
 | `HPM_BUILT` | `D:/Housing Analysis/HOUSING_YIELDS_20261104/data` | Output folder for built England and Wales Parquet files |
-| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Output folder for the 55 standardized global Parquet files |
+| `HPM_STD` | `D:/Housing Analysis/STD_20261114/records` | Output folder for the 62 standardized global Parquet files |
 | `HPM_CTBANDS` | `../council-tax-bands-ew/combined_council_tax_bands.parquet` | Property-level England and Wales Council Tax bands Parquet |
 
 Python requirements (Python >= 3.11): `pip install -r ../requirements.txt` (`duckdb`, `numpy`, `pandas`, `pyarrow`, `pyfixest`, `scipy`, `statsmodels`, `openpyxl`, `pyyaml`).
@@ -73,11 +73,11 @@ Python requirements (Python >= 3.11): `pip install -r ../requirements.txt` (`duc
 
 ---
 
-## 3. Global Standardized Corpus (55 Datasets Across Tiers 1-3; 45 Headline)
+## 3. Global Standardized Corpus (62 Datasets Across Tiers 1-3; 52 Headline)
 
-All 55 international datasets (45 datasets across 58 countries in the paper's headline global corpus plus 10 non-headline/excluded datasets retained for transparency) are ingested by the adapters in `build/std/adapters/<slug>.py` into a common Parquet schema (`HPM_STD/<slug>.parquet`) and estimated by `build/std/engine.py` under the protocol in `build/std/SPEC.md`.
+All 62 international datasets (52 datasets across 64 countries in the paper's headline global corpus plus 10 non-headline/excluded datasets retained for transparency) are ingested by the adapters in `build/std/adapters/<slug>.py` into a common Parquet schema (`HPM_STD/<slug>.parquet`) and estimated by `build/std/engine.py` under the protocol in `build/std/SPEC.md`.
 
-See `../DATA.md` (including Section 2.4 on the 10 excluded datasets) for the complete table of download URLs, licences, and raw folders for all 12 Tier 1 unit/block registers (9 headline), 19 Tier 2 household surveys (all 19 headline), and 24 Tier 3 area aggregates (17 headline). Key exclusions and publication conditions to note:
+See `../DATA.md` (including Section 2.4 on the 10 excluded datasets) for the complete table of download URLs, licences, and raw folders for all 12 Tier 1 unit/block registers (9 headline), 25 Tier 2 household surveys (all 25 headline), and 25 Tier 3 area aggregates (18 headline). Key exclusions and publication conditions to note:
 - **Iceland (`iceland_hms`):** Excluded from the headline corpus because HMS lease registrations are heavily selected toward housing-benefit eligibility (yielding anomalous non-market estimates) and ancillary LMI small-area boundary terms remain unconfirmed.
 - **Slovenia (`slovenia_gurs_etn`):** Excluded from the headline corpus due to documented under-reporting of registered private rents, sparse repeat-sale matches, and weak municipality-by-quarter instruments.
 - **US CMBS Multifamily (`us_sec_absee`):** Commercial institutional apartment buildings; excluded from the residential headline corpus and used directly in Section 6.4 (Table 9 and Appendix Table C.5).
@@ -95,7 +95,7 @@ Run all commands from `replication_package/build/`:
 ```bash
 python run_build.py --dry-run          # preview all build steps
 python run_build.py --stage=gb         # build England & Wales + auxiliary Parquets (HPM_BUILT, 20 scripts)
-python run_build.py --stage=std        # run standardized engine across all 55 datasets (HPM_STD)
+python run_build.py --stage=std        # run standardized engine across all 62 datasets (HPM_STD)
 python run_build.py --stage=upstream   # regenerate all 23 upstream intermediate CSVs (out/upstream/)
 python run_build.py --stage=all        # run all build stages end-to-end
 python verify_build.py                 # verify local Parquets against DATA_MANIFEST.md

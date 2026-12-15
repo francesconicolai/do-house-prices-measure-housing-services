@@ -1,0 +1,55 @@
+{
+  "slug": "kyrgyz_kpms",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_psu",
+    "geo_oblast",
+    "geo_national"
+  ],
+  "cluster": "geo_psu",
+  "admin_levels": [
+    "geo_psu",
+    "geo_oblast",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "floor_area_m2",
+      "rooms"
+    ],
+    "C2": [
+      "floor_area_m2",
+      "rooms",
+      "built_year"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS within PSU x year",
+    "E2": "partial: reverse OLS on same pairs",
+    "E3": "yes: split-half area estimates across PSUs and oblasts",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Kyrgyz Poverty Monitoring Survey (KPMS), 1997 and 1998 (NATSTATCOM / World Bank). Owner-occupiers (Q1 = 1) reporting dwelling sale value (KGS) and hypothetical rent (converted to annual KGS using World Bank unit and FX rules).",
+  "weight_variable": "expfact"
+}

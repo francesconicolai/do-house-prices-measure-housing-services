@@ -1,0 +1,46 @@
+{
+  "slug": "jp_mlit_estat",
+  "tier": 3,
+  "record_type": "area",
+  "object_level": "cell",
+  "cell_levels": [
+    "geo_municipality",
+    "geo_prefecture"
+  ],
+  "cluster": "geo_prefecture",
+  "admin_levels": [
+    "geo_municipality",
+    "geo_prefecture",
+    "geo_national"
+  ],
+  "type_values": [],
+  "controls": {
+    "C1": [
+      "unit_of_measure"
+    ],
+    "C2": [
+      "unit_of_measure"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": true,
+    "split_half": false
+  },
+  "pair_window_days": 365,
+  "rent_concepts_main": [
+    "contract_stock"
+  ],
+  "price_concepts_main": [
+    "transaction"
+  ],
+  "estimand_menu": {
+    "E1": "no: area aggregates at municipality/ward and prefecture levels",
+    "E2": "yes: forward and reverse with other-wave (2018 vs 2023) IV on both sides",
+    "E3": "yes: municipalities/wards within prefecture (B2) and prefectures nationally (B4)",
+    "E4": "yes: 5-year changes (2018 to 2023) across municipalities and prefectures",
+    "E5": "partial: price-level quintiles yes; condo and house price segments available as non-main checks"
+  },
+  "notes": "Japan Tier 3 area records combining MLIT ReinfoLib residential transaction prices per m2 of floor space (trans_raw.parquet, 2018 and 2023) with Statistics Bureau of Japan e-Stat Housing and Land Survey private-rented average rent per m2 of floor space (2018 Table 123-4 and 2023 Table 122-4, Excl. 0 yen, annualised x12). Matched on exact 5-digit JIS municipality/ward codes (excluding designated-city aggregates where wards are reported) and 2-digit prefecture codes. Main segment is 'all' residential dwellings; condo ('flat') and detached ('house') price segments are retained as x_main False checks."
+}

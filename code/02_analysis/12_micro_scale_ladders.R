@@ -415,6 +415,18 @@ ge_rows <- rbindlist(list(
   pick_std_row("georgia_ihs", "E3", "house", "geo_region, year effects only")[, `:=`(stage_id = 4L, rung_label = "Regions nationally", effects = "Year only")]
 ))[, `:=`(market = "Georgia (IHS)", tier = 2L)]
 
+# Nigeria GHS-Panel (Tier 2 survey panel)
+ng_rows <- rbindlist(list(
+  pick_std_row("nigeria_ghsp", "E2", "house", "within geo_ea x period", "^1/99")[, `:=`(stage_id = 1L, rung_label = "Same dwelling", effects = "EA x wave")],
+  pick_std_row("nigeria_ghsp", "E3", "house", "geo_state, year effects only")[, `:=`(stage_id = 4L, rung_label = "States nationally", effects = "Year only")]
+))[, `:=`(market = "Nigeria (GHS-Panel)", tier = 2L)]
+
+# Colombia ECV (Tier 2 survey microdata)
+co_rows <- rbindlist(list(
+  pick_std_row("colombia_ecv", "E3", "house", "geo_municipality within geo_department x year")[, `:=`(stage_id = 3L, rung_label = "Municipalities within department", effects = "Department x year")],
+  pick_std_row("colombia_ecv", "E3", "house", "geo_department, year effects only")[, `:=`(stage_id = 4L, rung_label = "Departments nationally", effects = "Year only")]
+))[, `:=`(market = "Colombia (ECV)", tier = 2L)]
+
 # Italy SHIW (Tier 2 survey microdata): combine E2 same-dwelling + direct E3 rows
 it_e2 <- pick_std_row("italy_shiw", "E2", "pooled", "within geo_region_x_size x period", "^1/99")[, `:=`(
   stage_id = 1L, rung_label = "Same dwelling", effects = "Region x size x wave",
@@ -464,7 +476,7 @@ sf_rows <- t_sc[market == "San Francisco (Rent Board x Prop 13)", .(
 
 all_ladders <- rbindlist(list(
   gb_h_rows, gb_f_rows, tw_rows, kr_rows, ura_rows, hdb_rows,
-  nyc_rows, ae_rows, ahs_rows, ce_rows, psid_rows, it_rows, id_rows, ge_rows,
+  nyc_rows, ae_rows, ahs_rows, ce_rows, psid_rows, it_rows, id_rows, ge_rows, ng_rows, co_rows,
   nsw_f_rows, nsw_h_rows, acs_f_rows, acs_h_rows, sf_rows
 ), use.names = TRUE, fill = TRUE)
 all_ladders[is.na(fig_pick), fig_pick := TRUE]

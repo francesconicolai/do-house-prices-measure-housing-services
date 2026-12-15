@@ -66,6 +66,15 @@ Statistics Finland: rents of non-subsidised rental flats (asvu 13eb) and prices 
 "Zoopla rental (and sale) listings x HM Land Registry Price Paid x EPC, same home (UPRN)",E1,136,0.477675,0.25533,0.66671,0.42808,,,,,
 "Zoopla rental (and sale) listings x HM Land Registry Price Paid x EPC, same home (UPRN)",E1b,64,0.399145,0.19649,0.69815,0.189195,,,,,
 "Zoopla rental (and sale) listings x HM Land Registry Price Paid x EPC, same home (UPRN)",E2,136,0.49781,0.20708,0.69278,0.56572,,,,,
+colombia_ecv,E1,48,0.468915,0.21759,0.5314,0.415515,,,,,
+jp_mlit_estat,E2,9,0.42749,0.40305,0.49168,0.81334,,,,,
+kenya_kihbs,E1,24,0.43083,0.40309,0.52897,0.3976,,,,,
+kyrgyz_kpms,E1,24,0.46901,0.31558,0.83393,0.19545,,,,,
+malawi_ihs,E1,24,0.385475,0.35255,0.47249,0.26312,,,,,
+myanmar_mplcs,E1,24,0.44966,0.38165,0.62581,0.37212,,,,,
+nigeria_ghsp,E1,68,0.693915,0.41345,0.83834,0.26429,,,,,
+nigeria_ghsp,E1b,20,0.69402,0.4016,0.81608,0.17529,,,,,
+nigeria_ghsp,E2,64,0.73769,0.4016,0.83261,0.74047,,,,,
 us_sec_absee,E1,12,0.684055,0.68042,0.68749,0.87805,1,United States (CMBS Multifamily),same commercial property,commercial multifamily NOI/revenue,appraisal
 bulgaria_ihs,E1,66,0.44442,-373.76788,3.13968,0.15086,2,Bulgaria,same survey dwelling,owner hypothetical,self-report value
 bulgaria_ihs,E1b,30,0.52754,-1.14911,2.26277,0.06058,2,Bulgaria,same survey dwelling,owner hypothetical,self-report value

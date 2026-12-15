@@ -1,0 +1,55 @@
+{
+  "slug": "nigeria_ghsp",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_ea",
+    "geo_lga",
+    "geo_state",
+    "geo_national"
+  ],
+  "cluster": "geo_ea",
+  "admin_levels": [
+    "geo_ea",
+    "geo_lga",
+    "geo_state",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "rooms"
+    ],
+    "C2": [
+      "rooms",
+      "built_year"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": true,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "yes: EA x wave OLS and other-wave IV on non-mover owner dwellings (W1-W3)",
+    "E2": "yes: reverse OLS and other-wave IV on same non-mover dwellings",
+    "E3": "yes: split-half area estimates across EAs, LGAs, and states",
+    "E4": "yes: non-mover dwelling changes across W1-W2 and W2-W3",
+    "E5": "partial: value quintiles"
+  },
+  "notes": "Nigeria General Household Survey-Panel (NBS / World Bank LSMS-ISA, NUPD 2010-2019, Waves 1-3). Owner-occupiers (hv_02 = 1) reporting sale proceeds (hv_03, NGN) and hypothetical rent (hv_04a/b annualised, NGN). Non-movers share object_id across waves for other-wave IV; tracked/moved households start a new object_id.",
+  "weight_variable": "wt_w1v2 / wt_w2v2 / wt_w3v1"
+}

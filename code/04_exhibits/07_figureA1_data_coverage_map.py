@@ -63,13 +63,12 @@ TIER2_COUNTRIES = {
     "GMB": ("Gambia", "gambia_ihs"),
     "PSE": ("Palestine", "palestine_pecs"),
     "TJK": ("Tajikistan", "tajikistan_tlss"),
-    "COL": ("Colombia", "co_dane_ecv_2024; global_grid_liotta"),
-    "KEN": ("Kenya", "ke_knbs_kihbs"),
-    "KGZ": ("Kyrgyz Republic", "kg_wb_kpms"),
-    "MWI": ("Malawi", "mw_wb_ihs"),
-    "MMR": ("Myanmar", "mm_wb_mplcs"),
-    "NGA": ("Nigeria", "ng_wb_ghsp"),
-    "TZA": ("Tanzania", "tz_wb_nps_sdd"),
+    "COL": ("Colombia", "colombia_ecv; global_grid_liotta"),
+    "KEN": ("Kenya", "kenya_kihbs"),
+    "KGZ": ("Kyrgyz Republic", "kyrgyz_kpms"),
+    "MWI": ("Malawi", "malawi_ihs"),
+    "MMR": ("Myanmar", "myanmar_mplcs"),
+    "NGA": ("Nigeria", "nigeria_ghsp"),
 }
 
 TIER3_COUNTRIES = {
@@ -97,6 +96,7 @@ TIER3_COUNTRIES = {
     "GRC": ("Greece", "global_grid_liotta"),
     "HUN": ("Hungary", "global_grid_liotta"),
     "IND": ("India", "in_mospi (NSS 76+77); global_grid_liotta"),
+    "IRN": ("Iran", "global_grid_liotta"),
     "LVA": ("Latvia", "global_grid_liotta"),
     "MNG": ("Mongolia", "global_grid_liotta"),
     "MAR": ("Morocco", "global_grid_liotta"),

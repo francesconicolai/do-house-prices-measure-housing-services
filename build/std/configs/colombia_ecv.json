@@ -1,0 +1,54 @@
+{
+  "slug": "colombia_ecv",
+  "tier": 2,
+  "record_type": "micro",
+  "object_level": "survey_dwelling",
+  "cell_levels": [
+    "geo_municipality",
+    "geo_department",
+    "geo_region",
+    "geo_national"
+  ],
+  "cluster": "geo_municipality",
+  "admin_levels": [
+    "geo_municipality",
+    "geo_department",
+    "geo_region",
+    "geo_national"
+  ],
+  "type_values": [
+    "house",
+    "flat",
+    "other"
+  ],
+  "controls": {
+    "C1": [
+      "type"
+    ],
+    "C2": [
+      "type"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": true
+  },
+  "pair_window_days": 0,
+  "rent_concepts_main": [
+    "owner_hypothetical"
+  ],
+  "price_concepts_main": [
+    "self_report"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-dwelling OLS within municipality and department",
+    "E2": "partial: reverse OLS on same pairs",
+    "E3": "yes: split-half area estimates across municipalities, departments, and regions",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Colombia DANE Encuesta Nacional de Calidad de Vida (ECV) 2024. Owner-occupiers reporting minimum acceptable sale price (P5110, COP) and hypothetical monthly rent (P5130 x 12, COP), merged with Datos de la vivienda for municipality, department, region, urban/rural class, and dwelling type (P1070).",
+  "weight_variable": "FEX_C"
+}

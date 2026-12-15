@@ -15,16 +15,22 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 2,gb_was,"GB (England, Wales, Scotland south of the Caledonian Canal)",landlord_reported,self-report,pooled,geo_region,E1,IV other sale,0.75,0.064,0.627,0.893,517,388,1.106,0.088,0.759,0.083,0.597,0.921,832,FALSE
 2,us_rhfs2024,US,landlord_reported,self-report,house,geo_national,E1,none,0.368,0.034,0.298,0.43,305,305,,,,,,,,FALSE
 2,us_ce,US,owner_hypothetical,self-report,house,geo_psu,E1,IV other sale,0.51,0.005,0.5,0.52,45389,20707,1.041,0.011,0.532,0.007,0.517,0.546,62866,FALSE
+2,malawi_ihs,malawi_ihs,owner_hypothetical,self-report,house,geo_ea,E1,none,0.353,0.005,0.343,0.362,34146,2734,,,,,,,,FALSE
 2,mexico_envi_enfih,Mexico,owner_hypothetical,self-report,house,geo_upm,E1,none,0.215,0.006,0.203,0.227,23959,5353,,,,,,,,FALSE
+2,colombia_ecv,colombia_ecv,owner_hypothetical,self-report,house,geo_municipality,E1,none,0.409,0.009,0.393,0.426,23012,613,,,,,,,,FALSE
 2,italy_shiw,Italy,owner_hypothetical,self-report,pooled,geo_region_x_size,E1,IV other sale,0.518,0.014,0.492,0.546,20674,9136,0.877,0.021,0.46,0.015,0.432,0.489,31501,FALSE
 2,indonesia_ifls,Indonesia,owner_hypothetical,self-report,house,geo_community_ea,E1,IV other sale,0.347,0.04,0.28,0.422,15296,553,1.029,0.122,0.38,0.058,0.284,0.512,18385,FALSE
+2,kenya_kihbs,kenya_kihbs,owner_hypothetical,self-report,house,geo_cluster,E1,none,0.403,0.007,0.39,0.416,14072,1867,,,,,,,,FALSE
 2,georgia_ihs,georgia_ihs,owner_hypothetical,self-report,house,geo_region_ur,E1,none,0.441,0.024,0.389,0.482,12157,22,,,,,,,,FALSE
 2,us_psid,us_psid,owner_hypothetical,self-report,house,geo_state,E1,IV other sale,0.55,0.008,0.533,0.566,9705,4599,1.266,0.017,0.699,0.011,0.676,0.72,14379,FALSE
 2,gambia_ihs,gambia_ihs,owner_hypothetical,self-report,house,geo_ea,E1,none,0.241,0.01,0.221,0.261,9179,644,,,,,,,,FALSE
+2,nigeria_ghsp,nigeria_ghsp,owner_hypothetical,self-report,house,geo_ea,E1,IV other sale,0.694,0.081,0.538,0.877,4024,410,1.006,0.087,0.742,0.084,0.593,0.923,6709,FALSE
+2,kyrgyz_kpms,kyrgyz_kpms,owner_hypothetical,self-report,house,geo_psu,E1,none,0.316,0.021,0.275,0.357,3966,410,,,,,,,,FALSE
 2,palestine_pecs,palestine_pecs,owner_hypothetical,self-report,house,geo_psu,E1,none,0.205,0.012,0.197,0.243,3430,2,,,,,,,,FALSE
 2,south_africa_nids,South Africa,owner_hypothetical,self-report,house,geo_w1_cluster,E1,IV other sale,0.237,0.136,-0.041,0.508,2776,313,1.194,0.227,0.595,0.236,0.234,1.161,3561,FALSE
 2,uy_efhu,Uruguay,owner_hypothetical,self-report,house,geo_section,E1,none,0.339,0.022,0.293,0.381,2180,286,,,,,,,,FALSE
 2,tajikistan_tlss,tajikistan_tlss,owner_hypothetical,self-report,house,geo_psu,E1,none,0.139,0.03,0.086,0.205,804,100,,,,,,,,FALSE
+2,myanmar_mplcs,myanmar_mplcs,owner_hypothetical,self-report,house,geo_ea,E1,none,0.383,0.028,0.334,0.442,693,147,,,,,,,,FALSE
 2,bulgaria_ihs,bulgaria_ihs,owner_hypothetical,self-report,other,geo_psu,E1,none,0.284,0.059,0.168,0.4,448,132,0.276,0.054,0.061,0.021,0.026,0.108,922,FALSE
 2,chile_efh,Chile,owner_hypothetical,self-report,house,geo_macrozona,E1,IV other sale,0.68,0.094,0.523,0.89,412,412,1.139,0.089,0.738,0.072,0.597,0.88,766,FALSE
 2,gb_mvs2024,England,tenant_reported,valuation,house,geo_region,E1,none,0.446,0.026,0.39,0.494,1180,1180,,,,,,,,FALSE
@@ -43,6 +49,7 @@ tier,slug,country,rent_class,price_class,type,admin_level,estimand_f,noise_corr_
 3,spain_area,Spain,contract_new,transaction,"",barcelona_barri,E2,"time halves (other-period values, 11.2)",0.462,0.044,0.378,0.55,68,68,1.723,0.195,0.797,0.053,0.703,0.909,68,FALSE
 3,us_sf_rentboard,United States (San Francisco),contract_new,transaction,flat,geo_analysis_neighbourhood,E3,split-half,0.691,0.081,0.576,0.893,60,8,0.978,0.168,0.676,0.072,0.554,0.836,60,FALSE
 3,fi_statfin,Finland,contract_stock,transaction,"",postal_code,E2,none,0.285,0.01,0.263,0.302,8356,18,2.585,0.101,0.737,0.012,0.713,0.76,8356,FALSE
+3,jp_mlit_estat,jp_mlit_estat,contract_stock,transaction,"",municipality,E2,price split halves; rent other-period lag,0.426,0.036,0.357,0.496,1117,47,1.9,0.126,0.809,0.021,0.768,0.849,1117,FALSE
 3,israel_cbs,Israel,contract_stock,transaction,"",big_city,E2,other-period value of the same area (non-overlapping lag),0.631,0.036,0.565,0.706,894,18,1.489,0.082,0.94,0.021,0.888,0.97,894,FALSE
 3,no_ssb,Norway,contract_stock,transaction,"",municipality,E2,other-period value of the same area (non-overlapping lag),0.558,0.057,0.49,0.713,67,10,1.668,0.163,0.93,0.029,0.855,0.969,67,FALSE
 3,us_acs_puma,United States,tenant_reported,self-report,flat,geo_puma,E3,split-half,0.562,0.049,0.424,0.616,2044,34,1.265,0.069,0.712,0.086,0.469,0.806,2044,FALSE
