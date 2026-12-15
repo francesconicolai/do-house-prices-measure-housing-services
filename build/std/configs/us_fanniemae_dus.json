@@ -1,0 +1,50 @@
+{
+  "slug": "us_fanniemae_dus",
+  "tier": 1,
+  "record_type": "micro",
+  "object_level": "dwelling",
+  "cell_levels": [
+    "geo_zip3",
+    "geo_state"
+  ],
+  "cluster": "geo_zip3",
+  "admin_levels": [
+    "geo_zip3",
+    "geo_state"
+  ],
+  "type_values": [
+    "flat"
+  ],
+  "controls": {
+    "C1": [
+      "x_log_units"
+    ],
+    "C2": [
+      "x_log_units",
+      "year_built",
+      "x_occ_uw"
+    ]
+  },
+  "instruments": {
+    "price_other_sale": false,
+    "rent_other_letting": false,
+    "other_wave": false,
+    "split_half": false
+  },
+  "pair_window_days": 365,
+  "rent_concepts_main": [
+    "landlord_reported"
+  ],
+  "price_concepts_main": [
+    "appraisal"
+  ],
+  "estimand_menu": {
+    "E1": "partial: same-property descriptive OLS of annual underwritten gross rental revenue (EGI) per unit on appraised valuation per unit within ZIP3 x year and state x year cells (Fannie Mae DUS Disclose multifamily MBS; commercial investor-priced benchmark)",
+    "E2": "partial: reverse OLS on the same sample; full repeat-loan both-way IV and NCF estimates in upstream/24_fanniemae_dus_multifamily.py",
+    "E3": "yes: ZIP3 and state aggregations",
+    "E4": "no",
+    "E5": "no"
+  },
+  "notes": "Fannie Mae DUS Disclose historical MBS export (2001-2026), strict market-rate Multifamily properties (excluding affordable/rent-restricted, seniors, student, military, cooperative, manufactured housing). Commercial institutional-investor benchmark used in Section 6.4 alongside us_sec_absee CMBS (excluded from residential headline corpus).",
+  "weight_variable": null
+}
